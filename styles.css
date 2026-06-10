@@ -255,7 +255,12 @@ h3 { font-size: 1.35rem; }
 .section-heading h2 { max-width: 820px; }
 .lane-grid { grid-template-columns: repeat(4, 1fr); }
 .lane-card p { min-height: 6.5rem; }
-.general-application { text-align: center; }
+.general-application {
+  margin-top: -8rem;
+  padding-top: 0;
+  padding-bottom: clamp(10rem, 18vw, 16rem);
+  text-align: center;
+}
 .team-section {
   min-height: 100vh;
   display: flex;
