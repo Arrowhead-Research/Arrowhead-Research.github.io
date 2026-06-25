@@ -187,17 +187,32 @@ h3 { font-size: 1.35rem; }
   text-align: center;
 }
 .partner-section .eyebrow { margin-bottom: 1.5rem; }
+.partner-logo-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(2rem, 7vw, 6rem);
+}
 .partner-logo-link {
   display: block;
-  width: min(560px, 78vw);
   cursor: pointer;
-  transform: translateX(-10%);
   transition: transform 180ms ease, filter 180ms ease;
 }
-.partner-logo-link:hover,
-.partner-logo-link:focus-visible {
+.partner-logo-link-codemetal {
+  width: min(560px, 78vw);
+  transform: translateX(-10%);
+}
+.partner-logo-link-irongate { width: min(230px, 46vw); }
+.partner-logo-link-codemetal:hover,
+.partner-logo-link-codemetal:focus-visible {
   filter: drop-shadow(0 18px 48px rgba(0, 0, 0, 0.42));
   transform: translateX(-10%) scale(1.04);
+}
+.partner-logo-link-irongate:hover,
+.partner-logo-link-irongate:focus-visible {
+  filter: drop-shadow(0 18px 48px rgba(0, 0, 0, 0.42));
+  transform: scale(1.04);
 }
 .partner-logo {
   display: block;
