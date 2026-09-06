@@ -238,6 +238,23 @@ h3 { font-size: 1.35rem; }
 .subtitle { max-width: 760px; color: var(--text); font-size: clamp(1.35rem, 3vw, 2.25rem); }
 .lede { max-width: 670px; font-size: 1.1rem; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 2rem; }
+.signup-note {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 38rem;
+  margin: 1.15rem 0 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid rgba(141, 255, 178, 0.44);
+  border-left: 4px solid var(--accent);
+  background: rgba(141, 255, 178, 0.09);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+.signup-note strong {
+  color: var(--accent);
+  font-size: 1.12rem;
+  letter-spacing: 0.01em;
+}
+.signup-note span { color: var(--text); line-height: 1.55; }
 .button {
   display: inline-flex;
   align-items: center;
@@ -483,6 +500,7 @@ ul { padding-left: 1.1rem; color: var(--muted); line-height: 1.8; }
     justify-content: center;
     margin-top: 0;
   }
+  .intro-hero .signup-note { order: 3; margin-inline: auto; }
   .title-hero, .intro-hero, .team-section { min-height: auto; }
   .section-heading { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .lane-card p { min-height: auto; }
