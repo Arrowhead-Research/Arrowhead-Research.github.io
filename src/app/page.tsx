@@ -78,6 +78,12 @@ export default function Home() {
               Join Arrowhead Research for our next field-focused engineering
               competition.
             </p>
+            <p className="mt-3 border-l-2 border-white/70 pl-3 text-sm leading-relaxed text-white">
+              <strong>It&apos;s not too late to sign up!</strong>
+              <br />
+              Although the event has already begun, we are accepting rolling
+              sign ups throughout the event.
+            </p>
           </div>
           <a
             href="https://arrowheadresearch.org/black-relay/"
