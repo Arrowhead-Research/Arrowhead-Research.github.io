@@ -1,16 +1,19 @@
+import type { ReactElement } from "react";
 import Image from "next/image";
 
 interface ProgramCardProps {
   title: string;
   description: string;
   image?: string;
+  href?: string;
 }
 
 export function ProgramCard({
   title,
   description,
   image = "/images/placeholder.jpg",
-}: ProgramCardProps) {
+  href,
+}: ProgramCardProps): ReactElement {
   return (
     <article className="hover-lift group overflow-hidden rounded-lg border border-gray-200 bg-white dark:border-gray-700 dark:bg-dark-gray-light">
       <div className="relative aspect-video overflow-hidden">
@@ -31,6 +34,15 @@ export function ProgramCard({
         <p className="mt-3 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
           {description}
         </p>
+        {href && (
+          <a
+            href={href}
+            aria-label={`Learn more about ${title}`}
+            className="mt-4 inline-flex items-center rounded-md bg-jade-green-dark px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-jade-green-dark/90"
+          >
+            Learn more
+          </a>
+        )}
       </div>
     </article>
   );

@@ -17,12 +17,14 @@ const PROGRAMS = [
     description:
       "A high-intensity engineering sprint where teams of servicemembers design, build, and demonstrate functional prototypes in a compressed timeline. Participants tackle real-world defense challenges, working from concept through fabrication to live demonstration. Moonshot Rodeo pushes teams beyond their comfort zone and into the realm of rapid, mission-driven innovation.",
     image: "/images/moonshot-rodeo.webp",
+    href: "https://arrowheadresearch.org/moonshot-rodeo/",
   },
   {
     title: "Black Relay",
     description:
       "A multi-phase technical challenge that tests teams across a spectrum of engineering disciplines. Black Relay combines hardware fabrication, software development, systems integration, and field testing into a single competitive event. Teams must collaborate under pressure, adapt to unexpected constraints, and deliver working solutions that prove capability beyond the whiteboard.",
     image: "/images/black-relay.webp",
+    href: "https://arrowheadresearch.org/black-relay/",
   },
   {
     title: "Technical Competitions",
@@ -58,6 +60,7 @@ export default function ProgrammingPage() {
                 title={program.title}
                 description={program.description}
                 image={program.image}
+                href={program.href}
               />
             ))}
           </div>
