@@ -252,8 +252,8 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .venue-layout{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
 .venue-layout h2{font-size:clamp(32px,3.8vw,48px)}
 .venue-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
-.host-logo{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font-size:14px;font-weight:600;line-height:1.35;color:var(--ink)}
-.host-logo img{width:80px}
+.host-logo{display:inline-block;width:min(100%,320px)}
+.host-logo img{display:block;width:100%;height:auto}
 .map-frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
 .map-frame iframe{display:block;width:100%;height:100%;border:0}
 
@@ -396,6 +396,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .hero-partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .hero-partner-grid a{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;padding:14px;background:var(--card);color:#23384a;border-radius:var(--radius);font-weight:700;font-size:.9rem}
 .hero-partner-grid img{width:auto;height:auto;max-width:50%;max-height:48px;object-fit:contain}
+.hero-partner-grid .boeing-center-logo{width:min(100%,320px);max-width:100%}
 .arena-logo{background:#fff}
 .arena-logo img{height:82px}
 .tenaxiom-logo img{height:60px}
