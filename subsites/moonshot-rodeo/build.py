@@ -95,6 +95,8 @@ for source, destination, site_prefix in PAGES:
         page = page.replace('src="' + relative + '"', 'src="data:' + mime + ';base64,' + encoded + '"')
     # Resolve site links relative to the page for root and project-site hosting.
     page = re.sub(r'href="/(?!/)', 'href="' + site_prefix, page)
+    # This link belongs to the parent site, outside the project-site prefix.
+    page = page.replace('{{PROGRAMS_PATH}}', '/programming/')
     unresolved = re.findall(r'\{\{[A-Z_]+\}\}|<!-- [A-Z_]+ -->', page)
     assert not unresolved, f'{source}: unresolved placeholders {unresolved}'
     output = Path(destination)

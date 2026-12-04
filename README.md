@@ -21,6 +21,6 @@ Moonshot Rodeo lives in `subsites/moonshot-rodeo/`. Edit its templates in `src/`
 
 ## Deploy
 
-GitHub Actions builds and uploads `out/` to GitHub Pages on pushes to `main`. The Cloudflare Pages preview uses `npm run build` and the same output directory.
+GitHub Actions builds and uploads `out/` to GitHub Pages on pushes to `main`. The Cloudflare Pages preview uses `npm run build` and the same output directory. Cloudflare Pages redirects explicit `index.html` requests to directory URLs. The static HTML includes canonical URLs for hosts that serve both paths. The build writes the combined sitemap to `out/sitemap.xml` and references it from `out/robots.txt`.
 
 To enable Google Analytics for the main site, set `PUBLIC_GA_MEASUREMENT_ID` in your build environment or local `.env`. The build also accepts the previous `NEXT_PUBLIC_GA_MEASUREMENT_ID` name.

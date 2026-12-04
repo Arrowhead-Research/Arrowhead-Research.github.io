@@ -2,7 +2,7 @@
 import { getCollection, render } from "astro:content";
 
 import Layout from "@/layouts/Layout.astro";
-import { createPageMetadata } from "@/lib/metadata";
+import { ORGANIZATION_ID } from "@/lib/metadata";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -12,20 +12,42 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { data: meta } = post;
 const { Content } = await render(post);
-const metadata = createPageMetadata({
+const image = meta.image ?? "/images/writing.webp";
+const metadata = {
   title: meta.title,
   description: meta.summary,
-  ogImage: meta.image,
-  type: "article",
-});
+  ogImage: image,
+  article: { published: meta.date, tags: meta.tags },
+};
+const url = new URL(Astro.url.pathname, Astro.site);
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: meta.title,
+  description: meta.summary,
+  mainEntityOfPage: url.href,
+  datePublished: meta.date,
+  image: new URL(image, Astro.site).href,
+  author: {
+    "@type": meta.author === "Arrowhead Team" ? "Organization" : "Person",
+    name: meta.author,
+  },
+  publisher: { "@id": ORGANIZATION_ID },
+};
 ---
 
 <Layout {...metadata}>
+  <script
+    slot="head"
+    type="application/ld+json"
+    is:inline
+    set:html={JSON.stringify(structuredData).replaceAll("<", "\u003c")}
+  />
   <article class="px-4 py-16 sm:py-20 dark:bg-dark-gray">
     <div class="mx-auto max-w-3xl">
       <a
         href="/blog/"
-        class="mb-8 inline-flex items-center gap-1 text-sm text-gray-500 transition-colors hover:text-jade-green dark:text-gray-400 dark:hover:text-jade-green"
+        class="mb-8 inline-flex items-center gap-1 text-sm text-gray-500 transition-colors hover:text-brand-text-hover dark:text-gray-400"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -49,7 +71,7 @@ const metadata = createPageMetadata({
           meta.tags && meta.tags.length > 0 && (
             <div class="mb-4 flex flex-wrap gap-2">
               {meta.tags.map((tag) => (
-                <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-jade-green">
+                <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-brand-text">
                   {tag}
                 </span>
               ))}
@@ -67,6 +89,7 @@ const metadata = createPageMetadata({
           <time datetime={meta.date}>
             {
               new Date(meta.date).toLocaleDateString("en-US", {
+                timeZone: "UTC",
                 year: "numeric",
                 month: "long",
                 day: "numeric",
@@ -80,7 +103,7 @@ const metadata = createPageMetadata({
       </header>
 
       <div
-        class="prose prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-gray-900 prose-p:text-gray-600 prose-li:text-gray-600 prose-strong:text-gray-900 prose-a:text-jade-green prose-a:underline prose-a:underline-offset-2 hover:prose-a:text-jade-green-dark dark:prose-headings:text-white dark:prose-p:text-gray-300 dark:prose-li:text-gray-300 dark:prose-strong:text-white dark:prose-a:text-jade-green dark:hover:prose-a:text-jade-green-light"
+        class="prose prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-gray-900 prose-p:text-gray-600 prose-li:text-gray-600 prose-strong:text-gray-900 prose-a:text-brand-text prose-a:underline prose-a:underline-offset-2 hover:prose-a:text-brand-text-hover dark:prose-headings:text-white dark:prose-p:text-gray-300 dark:prose-li:text-gray-300 dark:prose-strong:text-white"
       >
         <Content />
       </div>
@@ -91,13 +114,13 @@ const metadata = createPageMetadata({
         >
           <a
             href="/blog/"
-            class="text-sm font-semibold text-jade-green underline underline-offset-4 transition-colors hover:text-jade-green-dark dark:hover:text-jade-green-light"
+            class="text-sm font-semibold text-brand-text underline underline-offset-4 transition-colors hover:text-brand-text-hover"
           >
             Read more posts
           </a>
           <a
             href="/contact/"
-            class="text-sm text-gray-500 transition-colors hover:text-jade-green dark:text-gray-400 dark:hover:text-jade-green"
+            class="text-sm text-gray-500 transition-colors hover:text-brand-text-hover dark:text-gray-400"
           >
             Questions? Get in touch
           </a>

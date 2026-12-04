@@ -6,13 +6,15 @@ import WrenchIcon from "@/components/WrenchIcon.astro";
 import Layout from "@/layouts/Layout.astro";
 import DonateButton from "@/components/DonateButton.astro";
 import Hero from "@/components/Hero.astro";
-import { createPageMetadata, getOrganizationJsonLd } from "@/lib/metadata";
+import { getOrganizationJsonLd } from "@/lib/metadata";
 
-const metadata = createPageMetadata({
-  title: "Home",
+const metadata = {
+  title: "Engineering Nonprofit for Military Servicemembers",
   description:
     "Arrowhead Research empowers military servicemembers to build, break, and deploy real-world technology. Hands-on engineering for those closest to the fight.",
-});
+};
+
+const HERO_POSTER = "/videos/banner_video_1-poster.webp";
 
 const VERTICALS = [
   {
@@ -52,19 +54,62 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
 ---
 
 <Layout {...metadata}>
+  <link
+    slot="head"
+    rel="preload"
+    as="image"
+    href={HERO_POSTER}
+    fetchpriority="high"
+  />
   <script
+    slot="head"
     type="application/ld+json"
     is:inline
     set:html={JSON.stringify(jsonLd)}
   />
 
   <Hero
-    title="BUILD. BREAK. HACK. REPEAT."
+    title="An Engineering Nonprofit for Military Servicemembers"
     subtitle="We give military servicemembers the tools, training, and community to engineer solutions at the speed of relevance."
     primaryCta={{ label: "Get Involved", href: "/contact/" }}
     secondaryCta={{ label: "See Our Programs", href: "/programming/" }}
     videoSrc="/videos/banner_video_1.mp4"
+    responsiveVideo={{
+      poster: HERO_POSTER,
+      sources: [
+        {
+          src: "/videos/banner_video_1-mobile.webm",
+          type: 'video/webm; codecs="av01.0.01M.08"',
+          media: "(max-width: 767px)",
+        },
+        {
+          src: "/videos/banner_video_1-mobile.mp4",
+          type: "video/mp4",
+          media: "(max-width: 767px)",
+        },
+        {
+          src: "/videos/banner_video_1.webm",
+          type: 'video/webm; codecs="av01.0.05M.08"',
+        },
+      ],
+    }}
   />
+
+  <section class="bg-slate-dark px-4 py-6 text-white">
+    <h2 class="mx-auto max-w-5xl text-center">
+      <a
+        href="/moonshot-rodeo/"
+        class="inline-flex flex-col items-center gap-x-4 gap-y-1 rounded-sm sm:flex-row"
+      >
+        <span class="text-lg font-bold underline underline-offset-4"
+          >Moonshot Rodeo</span
+        >
+        <span class="text-sm font-normal text-gray-300">
+          <time datetime="2027-02-04">Feb 4, 2027</time> · Alexandria, VA
+        </span>
+      </a>
+    </h2>
+  </section>
 
   <section
     class="border-y border-gray-200 bg-white dark:border-gray-800 dark:bg-dark-gray-light"
@@ -75,10 +120,10 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       {
         STATS.map((stat) => (
           <div class="text-center">
-            <p class="text-2xl font-bold text-jade-green sm:text-3xl">
+            <p class="text-2xl font-bold text-brand-text sm:text-3xl">
               {stat.value}
             </p>
-            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-gray-600 dark:text-gray-300">
               {stat.label}
             </p>
           </div>
@@ -110,7 +155,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
         <div class="mt-8">
           <a
             href="/mission/"
-            class="text-sm font-semibold text-jade-green underline underline-offset-4 transition-colors hover:text-jade-green-dark dark:hover:text-jade-green-light"
+            class="text-sm font-semibold text-brand-text underline underline-offset-4 transition-colors hover:text-brand-text-hover"
           >
             Read our full mission
           </a>
@@ -137,7 +182,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
         {
           VERTICALS.map(({ icon: Icon, title, description }) => (
             <div class="hover-lift group rounded-lg border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-dark-gray-light">
-              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-jade-green/10 text-jade-green transition-colors group-hover:bg-jade-green group-hover:text-white">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-jade-green/10 text-brand-text transition-colors group-hover:bg-jade-green-dark group-hover:text-white">
                 <Icon class="h-6 w-6" />
               </div>
               <h3 class="mt-4 text-lg font-bold text-gray-900 dark:text-white">
@@ -153,7 +198,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       <div class="mt-10 text-center">
         <a
           href="/programming/"
-          class="inline-flex items-center rounded-md bg-jade-green px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-dark"
+          class="inline-flex items-center rounded-md bg-jade-green-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
           Explore All Programs
         </a>
@@ -198,7 +243,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       >
         <a
           href="/contact/"
-          class="inline-flex items-center rounded-md bg-jade-green px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-jade-green-dark"
+          class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
           Get Involved
         </a>

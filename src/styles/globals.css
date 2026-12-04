@@ -12,6 +12,9 @@
   --color-dark-gray-lighter: #484948;
   --color-jade-green: #2c8753;
   --color-jade-green-dark: #1f6b3f;
+  --color-jade-green-strong: #165631;
+  --color-brand-text: var(--brand-text);
+  --color-brand-text-hover: var(--brand-text-hover);
   --color-jade-green-light: #34a064;
   --color-sand: #c4b59a;
   --color-sand-light: #d4c8b0;
@@ -19,6 +22,23 @@
 
   /* Typography */
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --brand-text: #1f6b3f;
+  --brand-text-hover: #165631;
+  scroll-padding-top: 6rem;
+}
+
+.dark {
+  --brand-text: #75d89c;
+  --brand-text-hover: #9ce9b8;
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #165631;
 }
 
 body {

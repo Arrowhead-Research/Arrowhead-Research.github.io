@@ -34,21 +34,21 @@ const { post } = Astro.props;
       post.tags && post.tags.length > 0 && (
         <div class="mb-3 flex flex-wrap gap-2">
           {post.tags.map((tag) => (
-            <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-jade-green">
+            <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-brand-text">
               {tag}
             </span>
           ))}
         </div>
       )
     }
-    <h3 class="text-lg font-bold text-gray-900 dark:text-white">
+    <h2 class="text-lg font-bold text-gray-900 dark:text-white">
       <a
         href={`/blog/${post.slug}/`}
-        class="transition-colors hover:text-jade-green dark:hover:text-jade-green"
+        class="transition-colors hover:text-brand-text-hover"
       >
         {post.title}
       </a>
-    </h3>
+    </h2>
     <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
       {post.summary}
     </p>
@@ -59,6 +59,7 @@ const { post } = Astro.props;
         <time datetime={post.date}>
           {
             new Date(post.date).toLocaleDateString("en-US", {
+              timeZone: "UTC",
               year: "numeric",
               month: "short",
               day: "numeric",
@@ -70,7 +71,7 @@ const { post } = Astro.props;
       </div>
       <a
         href={`/blog/${post.slug}/`}
-        class="font-medium text-jade-green transition-colors hover:text-jade-green-dark"
+        class="font-medium text-brand-text transition-colors hover:text-brand-text-hover"
       >
         Read
       </a>

@@ -1,5 +1,6 @@
 ---
 import DonateButton from "@/components/DonateButton.astro";
+import ProgramNavigation from "@/components/ProgramNavigation.astro";
 import MenuIcon from "@/components/MenuIcon.astro";
 import ThemeToggle from "@/components/ThemeToggle.astro";
 import Wordmark from "@/components/Wordmark.astro";
@@ -34,13 +35,16 @@ const { pathname } = Astro.url;
             link.href === "/"
               ? pathname === "/"
               : pathname.startsWith(link.href);
+          if (link.href === "/programming/") {
+            return <ProgramNavigation active={isActive} />;
+          }
           return (
             <a
               href={link.href}
               aria-current={isActive ? "page" : undefined}
               class={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                 isActive
-                  ? "text-jade-green"
+                  ? "text-brand-text"
                   : "text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"
               }`}
             >
@@ -84,6 +88,13 @@ const { pathname } = Astro.url;
             link.href === "/"
               ? pathname === "/"
               : pathname.startsWith(link.href);
+          if (link.href === "/programming/") {
+            return (
+              <li>
+                <ProgramNavigation active={isActive} mobile />
+              </li>
+            );
+          }
           return (
             <li>
               <a
@@ -91,7 +102,7 @@ const { pathname } = Astro.url;
                 aria-current={isActive ? "page" : undefined}
                 class={`block rounded-md px-3 py-2.5 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-jade-green/10 text-jade-green"
+                    ? "bg-jade-green/10 text-brand-text"
                     : "text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-dark-gray-light"
                 }`}
               >
@@ -112,10 +123,17 @@ const { pathname } = Astro.url;
   const menu = document.querySelector<HTMLElement>("#mobile-navigation");
 
   if (toggle && menu) {
-    toggle.addEventListener("click", () => {
-      const isOpen = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!isOpen));
-      menu.hidden = isOpen;
+    function setMenuOpen(open: boolean): void {
+      toggle?.setAttribute("aria-expanded", String(open));
+      if (menu) menu.hidden = !open;
+    }
+
+    toggle.addEventListener("click", () => setMenuOpen(menu.hidden));
+    menu.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        toggle.focus();
+      }
     });
   }
 </script>

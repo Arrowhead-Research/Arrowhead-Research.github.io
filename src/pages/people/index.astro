@@ -2,13 +2,12 @@
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
 import PeopleSection from "@/components/PeopleSection.astro";
-import { createPageMetadata } from "@/lib/metadata";
 
-const metadata = createPageMetadata({
+const metadata = {
   title: "People",
   description:
     "Meet the team behind Arrowhead Research and the people driving our mission forward.",
-});
+};
 
 const LEADERSHIP_MEMBERS = [
   {
@@ -115,7 +114,7 @@ const BOARD_MEMBERS = [
       <div class="mt-8">
         <a
           href="/contact/"
-          class="inline-flex items-center rounded-md bg-jade-green px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-jade-green-dark hover:shadow-xl"
+          class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-jade-green-strong hover:shadow-xl"
         >
           Get in Touch
         </a>

@@ -1,24 +1,11 @@
-# Black Relay 2026 Landing Page Prototype
+# Black Relay 2026 archive
 
-Static prototype based on `PRD.md`.
+This static site documents the 2026 Safehouse Systems event, its teams, and photos from previous Black Relay events.
 
 ## View locally
 
-Open `index.html` directly in a browser, or serve the directory:
+Open `index.html` directly or serve the directory with `python3 -m http.server 8080` and visit <http://localhost:8080>. To follow the shared Programs and Moonshot Rodeo links locally, preview the combined build from the parent repository.
 
-```bash
-python3 -m http.server 8080
-```
+## Edit the archive
 
-Then visit <http://localhost:8080>.
-
-## Configure CTA links
-
-Edit `CTA_LINKS` in `site.js` when the official application, advisor, or contact URLs are available.
-
-## Files
-
-- `index.html` — semantic single-page landing page
-- `styles.css` — responsive dark technical visual design
-- `site.js` — CTA constants and mobile navigation
-- `PRD.md` — source requirements
+Edit event content and links in `index.html`. The original project requirements are in `PRD.md`.

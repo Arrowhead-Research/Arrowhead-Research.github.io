@@ -6,6 +6,10 @@ interface Props {
   secondaryCta?: { label: string; href: string };
   compact?: boolean;
   videoSrc: string;
+  responsiveVideo?: {
+    poster: string;
+    sources: { src: string; type: string; media?: string }[];
+  };
 }
 
 const {
@@ -15,6 +19,7 @@ const {
   secondaryCta,
   compact = false,
   videoSrc,
+  responsiveVideo,
 } = Astro.props;
 ---
 
@@ -22,14 +27,30 @@ const {
   class={`relative px-4 text-center text-white ${
     compact ? "py-16 sm:py-20" : "py-20 sm:py-28 lg:py-36"
   }`}
+  data-controlled-hero-video={responsiveVideo ? "" : undefined}
 >
   <video
-    src={videoSrc}
-    autoplay
+    src={responsiveVideo ? undefined : videoSrc}
+    poster={responsiveVideo?.poster}
+    autoplay={!responsiveVideo}
+    preload={responsiveVideo ? "none" : undefined}
     loop
     muted
     playsinline
-    class="absolute inset-0 h-full w-full object-cover"></video>
+    aria-hidden="true"
+    class="absolute inset-0 h-full w-full object-cover"
+  >
+    {
+      responsiveVideo && (
+        <>
+          {responsiveVideo.sources.map((source) => (
+            <source {...source} />
+          ))}
+          <source src={videoSrc} type="video/mp4" />
+        </>
+      )
+    }
+  </video>
 
   <div
     class="absolute inset-0 bg-gradient-to-b from-dark-gray/80 via-dark-gray/70 to-dark-gray/80"
@@ -59,7 +80,7 @@ const {
           {primaryCta && (
             <a
               href={primaryCta.href}
-              class="inline-flex items-center rounded-md bg-jade-green px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-jade-green-dark hover:shadow-xl"
+              class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-jade-green-strong hover:shadow-xl"
             >
               {primaryCta.label}
             </a>
@@ -76,4 +97,57 @@ const {
       )
     }
   </div>
+  {
+    responsiveVideo && (
+      <button
+        type="button"
+        data-hero-video-toggle
+        hidden
+        class="absolute right-4 bottom-4 min-h-11 rounded-md border border-white/60 bg-dark-gray px-3 text-sm font-medium text-white hover:bg-slate-dark focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
+      >
+        Play video
+      </button>
+    )
+  }
 </section>
+
+<script>
+  const motionPreference = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  );
+
+  for (const hero of document.querySelectorAll(
+    "[data-controlled-hero-video]",
+  )) {
+    const video = hero.querySelector("video");
+    const toggle = hero.querySelector<HTMLButtonElement>(
+      "[data-hero-video-toggle]",
+    );
+    if (!video || !toggle) continue;
+
+    const playVideo = async (): Promise<void> => {
+      try {
+        await video.play();
+      } catch (error) {
+        console.warn("Could not play the hero video.", error);
+      }
+    };
+
+    const updateLabel = () => {
+      toggle.textContent = video.paused ? "Play video" : "Pause video";
+    };
+
+    video.addEventListener("play", updateLabel);
+    video.addEventListener("pause", updateLabel);
+    toggle.addEventListener("click", () => {
+      if (video.paused) void playVideo();
+      else video.pause();
+    });
+    motionPreference.addEventListener("change", ({ matches }) => {
+      if (matches) video.pause();
+    });
+
+    toggle.hidden = false;
+    if (!motionPreference.matches) void playVideo();
+  }
+</script>

@@ -1,0 +1,82 @@
+---
+interface Props {
+  active: boolean;
+  mobile?: boolean;
+}
+
+const { active, mobile = false } = Astro.props;
+const links = [
+  { href: "/programming/", label: "All programs" },
+  { href: "/moonshot-rodeo/", label: "Moonshot Rodeo" },
+  { href: "/black-relay/", label: "Black Relay" },
+];
+---
+
+<details class="relative" data-program-navigation>
+  <summary
+    class:list={[
+      "flex cursor-pointer list-none items-center justify-between gap-2 rounded-md text-sm font-medium [&::-webkit-details-marker]:hidden",
+      mobile ? "px-3 py-2.5" : "px-3 py-2",
+      active
+        ? "text-brand-text"
+        : "text-gray-700 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white",
+    ]}
+  >
+    Programs
+    <svg
+      viewBox="0 0 16 16"
+      width="12"
+      height="12"
+      fill="none"
+      aria-hidden="true"
+    >
+      <path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5"></path>
+    </svg>
+  </summary>
+  <ul
+    class:list={[
+      "rounded-md bg-white p-1 dark:bg-dark-gray",
+      mobile
+        ? "pl-4"
+        : "absolute left-0 top-full z-10 mt-1 w-44 border border-gray-200 shadow-lg dark:border-gray-700",
+    ]}
+  >
+    {
+      links.map(({ href, label }) => (
+        <li>
+          <a
+            href={href}
+            aria-current={
+              active && href === "/programming/" ? "page" : undefined
+            }
+            class="block rounded-md px-3 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-dark-gray-light"
+          >
+            {label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>
+
+<script>
+  const disclosures = document.querySelectorAll<HTMLDetailsElement>(
+    "[data-program-navigation]",
+  );
+  for (const disclosure of disclosures) {
+    const summary = disclosure.querySelector("summary");
+    disclosure.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && disclosure.open) {
+        event.preventDefault();
+        event.stopPropagation();
+        disclosure.open = false;
+        summary?.focus();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (event.target instanceof Node && !disclosure.contains(event.target)) {
+        disclosure.open = false;
+      }
+    });
+  }
+</script>

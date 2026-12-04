@@ -1,13 +1,12 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
-import { createPageMetadata } from "@/lib/metadata";
 
-const metadata = createPageMetadata({
+const metadata = {
   title: "Mission",
   description:
     "Arrowhead Research bridges the gap between military operators and technical innovation through hands-on engineering, mentorship, and real-world challenges.",
-});
+};
 
 const APPROACH_ITEMS = [
   {
@@ -96,7 +95,7 @@ const APPROACH_ITEMS = [
         {
           APPROACH_ITEMS.map((item, i) => (
             <div class="flex gap-4 rounded-lg border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-dark-gray-light">
-              <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-jade-green text-sm font-bold text-white">
+              <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-jade-green-dark text-sm font-bold text-white">
                 {i + 1}
               </div>
               <div>
@@ -140,13 +139,13 @@ const APPROACH_ITEMS = [
       <div class="mt-10 flex flex-col gap-4 sm:flex-row">
         <a
           href="/programming/"
-          class="inline-flex items-center justify-center rounded-md bg-jade-green px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-dark"
+          class="inline-flex items-center justify-center rounded-md bg-jade-green-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
           See Our Programs
         </a>
         <a
           href="/contact/"
-          class="inline-flex items-center justify-center rounded-md border-2 border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-jade-green hover:text-jade-green dark:border-gray-600 dark:text-gray-300 dark:hover:border-jade-green dark:hover:text-jade-green"
+          class="inline-flex items-center justify-center rounded-md border-2 border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-jade-green hover:text-brand-text-hover dark:border-gray-600 dark:text-gray-300 dark:hover:border-jade-green"
         >
           Get in Touch
         </a>

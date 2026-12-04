@@ -3,13 +3,12 @@ import Layout from "@/layouts/Layout.astro";
 import BlogCard from "@/components/BlogCard.astro";
 import Hero from "@/components/Hero.astro";
 import { getCollection } from "astro:content";
-import { createPageMetadata } from "@/lib/metadata";
 
-const metadata = createPageMetadata({
+const metadata = {
   title: "Blog",
   description:
     "News, updates, and insights from Arrowhead Research — engineering, competitions, and the future of defense innovation.",
-});
+};
 
 const posts = (await getCollection("blog"))
   .map(({ id, data }) => ({ slug: id, ...data }))
@@ -34,7 +33,7 @@ const posts = (await getCollection("blog"))
             </p>
             <a
               href="/contact/"
-              class="mt-4 inline-block text-sm font-semibold text-jade-green underline underline-offset-4 hover:text-jade-green-dark"
+              class="mt-4 inline-block text-sm font-semibold text-brand-text underline underline-offset-4 hover:text-brand-text-hover"
             >
               Get notified when we publish
             </a>

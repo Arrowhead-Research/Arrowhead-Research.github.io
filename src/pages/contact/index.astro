@@ -1,13 +1,12 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
-import { createPageMetadata } from "@/lib/metadata";
 
-const metadata = createPageMetadata({
+const metadata = {
   title: "Contact",
   description:
     "Get in touch with Arrowhead Research. Reach out about programs, partnerships, or general inquiries.",
-});
+};
 ---
 
 <Layout {...metadata}>
@@ -33,7 +32,7 @@ const metadata = createPageMetadata({
             </p>
             <a
               href="mailto:info@arrowheadresearch.org"
-              class="mt-1 block text-jade-green underline underline-offset-2 transition-colors hover:text-jade-green-dark dark:hover:text-jade-green-light"
+              class="mt-1 block text-brand-text underline underline-offset-2 transition-colors hover:text-brand-text-hover"
             >
               info@arrowheadresearch.org
             </a>

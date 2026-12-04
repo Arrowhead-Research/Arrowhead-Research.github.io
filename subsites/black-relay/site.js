@@ -1,15 +1,3 @@
-const CTA_LINKS = {
-  // Replace these placeholders when official application/contact URLs are available.
-  apply: "mailto:contact@example.com?subject=Black%20Relay%202026%20Participant%20Interest",
-  advisor: "mailto:contact@example.com?subject=Black%20Relay%202026%20Advisor%20Interest",
-  contact: "mailto:contact@example.com?subject=Black%20Relay%202026",
-};
-
-for (const anchor of document.querySelectorAll("[data-link]")) {
-  const key = anchor.dataset.link;
-  if (CTA_LINKS[key]) anchor.href = CTA_LINKS[key];
-}
-
 const typewriterTitle = document.querySelector(".typewriter-title");
 const eventDates = document.querySelector(".event-dates");
 
