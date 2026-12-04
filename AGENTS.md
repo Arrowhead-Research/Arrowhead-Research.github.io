@@ -4,75 +4,42 @@ Guidelines for AI agents working in this repository.
 
 ## Project Overview
 
-Arrowhead Research website — a Next.js (App Router) static export site with TypeScript, Tailwind CSS, and MDX-powered blog. Deployed on GitHub Pages.
+Arrowhead Research website — an Astro static site with TypeScript, Tailwind CSS, and MDX-powered blog. Deployed on GitHub Pages.
 
-- **Framework:** Next.js (App Router) with static export (`output: "export"`)
+- **Framework:** Astro with static output (`output: "static"`)
 - **Language:** TypeScript (strict)
 - **Styling:** Tailwind CSS (utility classes only, no custom CSS besides `globals.css`)
-- **Content:** MDX files in `content/blog/` rendered with `@next/mdx`
+- **Content:** MDX files in `content/blog/` rendered with `@astrojs/mdx`
 - **Hosting:** GitHub Pages (auto-deploy from `main` via `.github/workflows/deploy.yml`)
 
 ## Build / Lint / Test Commands
 
 ```bash
-# Install dependencies
-npm install
-
-# Development server
-npm run dev
-
-# Production static export (also runs type checking)
-npm run build
-
-# Serve exported site locally after npm run build
-npm start
-
-# Linting
-npm run lint            # ESLint
-npx prettier --check .  # Prettier check
-npx prettier --write .  # Prettier auto-fix
-
-# Type checking only
-npx tsc --noEmit
-
-# Run all tests
-npm test
-
-# Run a single test file
-npx jest path/to/file.test.ts
-npx jest --testPathPattern="Header"
-
-# Run tests matching a pattern
-npx jest -t "should submit form"
-```
-
-If the project migrates to Vitest, replace `jest` with `vitest`:
-
-```bash
-npx vitest run path/to/file.test.ts
-npx vitest run -t "test name"
+npm ci
+npm run dev          # Main-site development server
+npm run build        # Build all three sites to out/
+npm start            # Preview the combined build
+npm run check        # Astro and TypeScript diagnostics
+npm run lint         # ESLint
+npm run format:check # Prettier
 ```
 
 ## Project Structure
 
-```
-website-frontend/
-  public/images/          # Static assets (logos, photos, placeholder.jpg)
-  content/blog/           # MDX blog posts with frontmatter
-  src/
-    app/                  # Next.js App Router pages
-      layout.tsx          # Root layout (Header, Footer, theme init)
-      page.tsx            # Home page
-      mission/page.tsx
-      programming/page.tsx
-      contact/page.tsx
-      blog/page.tsx       # Blog index
-      blog/[slug]/page.tsx
-    components/           # Reusable React components
-    lib/                  # Utility modules (mdx.ts, metadata.ts, theme.ts)
-    app/globals.css       # Tailwind directives, brand tokens, base styles
-  next.config.ts
-  tsconfig.json
+```text
+content/blog/                 # MDX blog posts with frontmatter
+public/                       # Main-site static assets
+src/
+  pages/                      # Astro routes
+  components/                 # Shared Astro templates
+  layouts/                    # Root page layout
+  lib/                        # Shared TypeScript utilities
+  styles/globals.css          # Tailwind, brand tokens, base styles
+  content.config.ts           # Blog collection
+subsites/
+  moonshot-rodeo/              # Static site and Python builder
+  black-relay/                # Static site
+astro.config.ts
 ```
 
 ## Code Style
@@ -86,51 +53,36 @@ website-frontend/
 
 ### Naming Conventions
 
-| Kind                | Convention                             | Example                       |
-| ------------------- | -------------------------------------- | ----------------------------- |
-| Components          | PascalCase `.tsx`                      | `Header.tsx`, `BlogCard.tsx`  |
-| Utility/lib files   | camelCase `.ts`                        | `mdx.ts`, `metadata.ts`       |
-| Pages (App Router)  | `page.tsx` / `layout.tsx` / `route.ts` | `app/blog/page.tsx`           |
-| MDX content files   | kebab-case with date prefix            | `2026-02-22-post-slug.mdx`    |
-| Interfaces/Types    | PascalCase                             | `BlogPost`, `Program`         |
-| Functions/variables | camelCase                              | `getPostBySlug`, `isDarkMode` |
-| Constants           | UPPER_SNAKE_CASE                       | `MAX_POSTS_PER_PAGE`          |
-| CSS classes         | Tailwind utility classes only          | —                             |
+| Kind                | Convention                    | Example                          |
+| ------------------- | ----------------------------- | -------------------------------- |
+| Components          | PascalCase `.astro`           | `Header.astro`, `BlogCard.astro` |
+| Utility/lib files   | camelCase `.ts`               | `mdx.ts`, `metadata.ts`          |
+| Pages (Astro)       | `index.astro` or named route  | `pages/blog/index.astro`         |
+| MDX content files   | kebab-case with date prefix   | `2026-02-22-post-slug.mdx`       |
+| Interfaces/Types    | PascalCase                    | `BlogPost`, `Program`            |
+| Functions/variables | camelCase                     | `getPostBySlug`, `isDarkMode`    |
+| Constants           | UPPER_SNAKE_CASE              | `MAX_POSTS_PER_PAGE`             |
+| CSS classes         | Tailwind utility classes only | —                                |
 
 ### Imports
 
 Order imports in this sequence, separated by blank lines:
 
-1. React / Next.js built-ins (`react`, `next/*`)
-2. Third-party packages (`@next/mdx`, etc.)
+1. Astro runtime imports (`astro:content`, `astro:assets`)
+2. Third-party packages (`@astrojs/mdx`, etc.)
 3. Internal aliases (`@/components/*`, `@/lib/*`)
 4. Relative imports (siblings, types)
 
-```typescript
-import { Metadata } from "next";
-import Image from "next/image";
-
-import matter from "gray-matter";
-
-import { Header } from "@/components/Header";
-import { getPostBySlug } from "@/lib/mdx";
-
-import type { BlogPost } from "./types";
-```
-
 ### Components
 
-- Use named exports for components (not default exports).
-- Use function declarations for components: `export function Header() {}`.
-- Props interfaces are named `ComponentNameProps` and defined directly above the component.
-- Keep components focused — extract subcomponents when a file exceeds ~150 lines.
-- Use Next.js `<Image>` for all images (not `<img>`).
+- Keep Astro components focused.
+- Use Astro's `<Image>` for main-site images.
 - All images must have descriptive `alt` text.
 
 ### Styling
 
 - Use Tailwind CSS utility classes exclusively. Do not write custom CSS except in `globals.css`.
-- Tailwind v4 — config is CSS-based in `src/app/globals.css` using `@theme` (no `tailwind.config.ts`).
+- Tailwind v4 — config is CSS-based in `src/styles/globals.css` using `@theme` (no `tailwind.config.ts`).
 - Brand tokens defined via `@theme inline` in `globals.css`:
   - `--color-dark-gray: #2d2e2d` (use as `bg-dark-gray`, `text-dark-gray`, etc.)
   - `--color-jade-green: #2c8753` (use as `bg-jade-green`, `text-jade-green`, etc.)
@@ -140,8 +92,6 @@ import type { BlogPost } from "./types";
 
 ### Error Handling
 
-- API routes (`route.ts`): return proper HTTP status codes with JSON error bodies. Wrap handler logic in try/catch.
-- Client components: use error boundaries where appropriate. Display user-friendly error messages.
 - Form validation: validate on both client and server side. Show inline field-level errors.
 - Never swallow errors silently. At minimum, log them with `console.error`.
 
@@ -154,7 +104,7 @@ import type { BlogPost } from "./types";
 
 ## SEO & Metadata
 
-- Every page must export a `metadata` object or `generateMetadata` function.
+- Main-site pages pass page metadata to the shared Astro layout.
 - Include `title`, `description`, Open Graph tags, and canonical URL.
 - Home page includes Organization structured data (JSON-LD).
 
@@ -168,18 +118,17 @@ import type { BlogPost } from "./types";
 ## Performance
 
 - Target Lighthouse 90+ in all categories (Performance, Accessibility, Best Practices, SEO).
-- All pages use static export — no server-side rendering, API routes, or request-time server features.
-- Use Next.js `<Image>` with proper `width`, `height`, and responsive `sizes`.
-- Minimize client-side JavaScript. Prefer Server Components; use `"use client"` only when required (interactivity, hooks, browser APIs).
+- All pages use static output — no server-side rendering, API routes, or request-time server features.
+- Use Astro `<Image>` with intrinsic dimensions and responsive sizing where supported.
+- Minimize client-side JavaScript. Use scripts for interactions that need browser APIs.
 
 ## Key Dependencies
 
-| Package               | Purpose                               |
-| --------------------- | ------------------------------------- |
-| `next`                | Framework (App Router, static export) |
-| `react` / `react-dom` | UI library                            |
-| `tailwindcss`         | Utility-first CSS                     |
-| `@next/mdx`           | MDX rendering                         |
-| `typescript`          | Type safety                           |
-| `eslint`              | Linting                               |
-| `prettier`            | Code formatting                       |
+| Package        | Purpose                    |
+| -------------- | -------------------------- |
+| `astro`        | Framework and static build |
+| `tailwindcss`  | Utility-first CSS          |
+| `@astrojs/mdx` | MDX rendering              |
+| `typescript`   | Type safety                |
+| `eslint`       | Linting                    |
+| `prettier`     | Code formatting            |

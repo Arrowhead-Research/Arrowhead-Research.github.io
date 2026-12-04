@@ -1,0 +1,52 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import BlogCard from "@/components/BlogCard.astro";
+import Hero from "@/components/Hero.astro";
+import { getCollection } from "astro:content";
+import { createPageMetadata } from "@/lib/metadata";
+
+const metadata = createPageMetadata({
+  title: "Blog",
+  description:
+    "News, updates, and insights from Arrowhead Research — engineering, competitions, and the future of defense innovation.",
+});
+
+const posts = (await getCollection("blog"))
+  .map(({ id, data }) => ({ slug: id, ...data }))
+  .sort((a, b) => b.date.localeCompare(a.date));
+---
+
+<Layout {...metadata}>
+  <Hero
+    title="From the Field"
+    subtitle="Event recaps, technical write-ups, and lessons learned from the people doing the work."
+    compact
+    videoSrc="/videos/banner_video_2.mp4"
+  />
+
+  <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
+    <div class="mx-auto max-w-7xl">
+      {
+        posts.length === 0 ? (
+          <div class="text-center">
+            <p class="text-gray-600 dark:text-gray-400">
+              No posts yet. Check back soon.
+            </p>
+            <a
+              href="/contact/"
+              class="mt-4 inline-block text-sm font-semibold text-jade-green underline underline-offset-4 hover:text-jade-green-dark"
+            >
+              Get notified when we publish
+            </a>
+          </div>
+        ) : (
+          <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {posts.map((post) => (
+              <BlogCard post={post} />
+            ))}
+          </div>
+        )
+      }
+    </div>
+  </section>
+</Layout>

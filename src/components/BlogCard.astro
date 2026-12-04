@@ -1,0 +1,79 @@
+---
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+
+type BlogPostMeta = CollectionEntry<"blog">["data"] & { slug: string };
+
+interface Props {
+  post: BlogPostMeta;
+}
+
+const { post } = Astro.props;
+---
+
+<article
+  class="hover-lift group overflow-hidden rounded-lg border border-gray-200 bg-white dark:border-gray-700 dark:bg-dark-gray-light"
+>
+  {
+    post.image && (
+      <a href={`/blog/${post.slug}/`} class="block overflow-hidden">
+        <div class="relative aspect-video">
+          <Image
+            src={post.image}
+            alt={post.title}
+            width={640}
+            height={360}
+            class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+        </div>
+      </a>
+    )
+  }
+  <div class="p-6">
+    {
+      post.tags && post.tags.length > 0 && (
+        <div class="mb-3 flex flex-wrap gap-2">
+          {post.tags.map((tag) => (
+            <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-jade-green">
+              {tag}
+            </span>
+          ))}
+        </div>
+      )
+    }
+    <h3 class="text-lg font-bold text-gray-900 dark:text-white">
+      <a
+        href={`/blog/${post.slug}/`}
+        class="transition-colors hover:text-jade-green dark:hover:text-jade-green"
+      >
+        {post.title}
+      </a>
+    </h3>
+    <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+      {post.summary}
+    </p>
+    <div
+      class="mt-4 flex items-center justify-between text-xs text-gray-500 dark:text-gray-400"
+    >
+      <div class="flex items-center gap-2">
+        <time datetime={post.date}>
+          {
+            new Date(post.date).toLocaleDateString("en-US", {
+              year: "numeric",
+              month: "short",
+              day: "numeric",
+            })
+          }
+        </time>
+        <span aria-hidden="true">&middot;</span>
+        <span>{post.author}</span>
+      </div>
+      <a
+        href={`/blog/${post.slug}/`}
+        class="font-medium text-jade-green transition-colors hover:text-jade-green-dark"
+      >
+        Read
+      </a>
+    </div>
+  </div>
+</article>
