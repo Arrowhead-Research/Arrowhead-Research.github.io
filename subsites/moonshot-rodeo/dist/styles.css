@@ -375,7 +375,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 
 
 .hero-inner > .hero-partners{max-width:none;margin-top:26px}
-.hero-partners h2{margin:0 0 10px}
+.hero-partners h2{margin:0 0 10px;color:var(--on-dark-muted)}
 .hero-partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .hero-partner-grid a{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;padding:14px;background:var(--card);color:#23384a;border-radius:var(--radius);font-weight:700;font-size:.9rem}
 .hero-partner-grid img{width:auto;height:auto;max-width:50%;max-height:48px;object-fit:contain}
