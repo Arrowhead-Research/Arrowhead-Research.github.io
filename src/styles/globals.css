@@ -1,0 +1,114 @@
+@import "tailwindcss" source(none);
+@source "../";
+@source "../../content";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  /* Brand colors */
+  --color-dark-gray: #2d2e2d;
+  --color-dark-gray-light: #3a3b3a;
+  --color-dark-gray-lighter: #484948;
+  --color-jade-green: #2c8753;
+  --color-jade-green-dark: #1f6b3f;
+  --color-jade-green-strong: #165631;
+  --color-brand-text: var(--brand-text);
+  --color-brand-text-hover: var(--brand-text-hover);
+  --color-jade-green-light: #34a064;
+  --color-sand: #c4b59a;
+  --color-sand-light: #d4c8b0;
+  --color-slate-dark: #1a1b1a;
+
+  /* Typography */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --brand-text: #1f6b3f;
+  --brand-text-hover: #165631;
+  scroll-padding-top: 6rem;
+}
+
+.dark {
+  --brand-text: #75d89c;
+  --brand-text-hover: #9ce9b8;
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #165631;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+/* Subtle fade-in for sections */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* Staggered delay utilities */
+.delay-100 {
+  animation-delay: 100ms;
+}
+.delay-200 {
+  animation-delay: 200ms;
+}
+.delay-300 {
+  animation-delay: 300ms;
+}
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+/* Gradient text utility */
+.text-gradient {
+  background: linear-gradient(135deg, #2c8753, #34a064);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Subtle hover lift */
+.hover-lift {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgb(0 0 0 / 0.15);
+}
+
+/* Green accent border animation */
+@keyframes border-pulse {
+  0%,
+  100% {
+    border-color: #2c8753;
+  }
+  50% {
+    border-color: #34a064;
+  }
+}
+
+/* Horizontal rule accent */
+.accent-rule {
+  width: 60px;
+  height: 3px;
+  background: #2c8753;
+  border: none;
+}

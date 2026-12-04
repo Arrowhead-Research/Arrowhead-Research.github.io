@@ -1,0 +1,25 @@
+---
+interface Props {
+  variant?: "header" | "footer" | "inline";
+}
+
+const DONATE_URL = "https://donorbox.org/arrowhead-research-inc";
+const STYLES = {
+  header:
+    "rounded-md bg-jade-green-dark px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong",
+  footer:
+    "text-brand-text underline underline-offset-2 transition-colors hover:text-brand-text-hover",
+  inline:
+    "inline-flex items-center rounded-md border-2 border-green-300/70 bg-transparent px-6 py-3 text-sm font-semibold text-green-300 transition-all hover:bg-jade-green-strong hover:text-white",
+};
+const { variant = "header" } = Astro.props;
+---
+
+<a
+  href={DONATE_URL}
+  target="_blank"
+  rel="noopener noreferrer"
+  class={STYLES[variant]}
+>
+  {variant === "inline" ? "Support Our Mission" : "Donate"}
+</a>

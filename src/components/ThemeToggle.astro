@@ -1,0 +1,49 @@
+---
+import MoonIcon from "@/components/MoonIcon.astro";
+import SunIcon from "@/components/SunIcon.astro";
+---
+
+<button
+  id="theme-toggle"
+  type="button"
+  aria-label="Switch to dark mode"
+  class="rounded-md p-2 text-gray-600 transition-colors dark:text-gray-300 hover:bg-gray-200 hover:text-gray-900 dark:hover:bg-dark-gray-light dark:hover:text-white"
+>
+  <SunIcon class="hidden h-5 w-5 dark:block" />
+  <MoonIcon class="h-5 w-5 dark:hidden" />
+</button>
+
+<script>
+  import {
+    applyTheme,
+    getStoredTheme,
+    setThemeOnClient,
+  } from "@/lib/theme-client";
+
+  const button = document.querySelector<HTMLButtonElement>("#theme-toggle");
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+  function syncLabel(): void {
+    const isDark = document.documentElement.classList.contains("dark");
+    button?.setAttribute(
+      "aria-label",
+      `Switch to ${isDark ? "light" : "dark"} mode`,
+    );
+  }
+
+  button?.addEventListener("click", () => {
+    setThemeOnClient(
+      document.documentElement.classList.contains("dark") ? "light" : "dark",
+    );
+    syncLabel();
+  });
+
+  systemTheme.addEventListener("change", ({ matches }) => {
+    if (!getStoredTheme()) {
+      applyTheme(matches ? "dark" : "light");
+      syncLabel();
+    }
+  });
+
+  syncLabel();
+</script>
