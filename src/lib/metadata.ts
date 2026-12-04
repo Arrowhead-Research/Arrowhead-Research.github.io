@@ -4,7 +4,7 @@ const SITE_URL = "https://arrowheadresearch.org";
 const SITE_NAME = "Arrowhead Research";
 const DEFAULT_DESCRIPTION =
   "Arrowhead Research empowers military servicemembers with hands-on engineering experience, mentorship, and real-world technical challenges. Build. Break. Hack. Repeat.";
-const DEFAULT_OG_IMAGE = `${SITE_URL}/images/logo-large.jpg`;
+const DEFAULT_OG_IMAGE = `${SITE_URL}/images/arrowhead-social-share-1200x630.png`;
 
 interface PageMetadataOptions {
   title: string;
@@ -63,7 +63,7 @@ export function getOrganizationJsonLd(): Record<string, unknown> {
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/images/logo-large.jpg`,
+    logo: `${SITE_URL}/images/arrowhead-wordmark-horizontal-fullcolor.svg`,
     description: DEFAULT_DESCRIPTION,
     email: "info@arrowheadresearch.org",
     sameAs: ["https://donorbox.org/arrowhead-research-inc"],

@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { DonateButton } from "@/components/DonateButton";
+import { Wordmark } from "@/components/Wordmark";
 
 const FOOTER_NAV = [
   { href: "/mission", label: "Mission" },
@@ -19,9 +20,7 @@ export function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {/* Brand column */}
           <div>
-            <p className="text-lg font-bold text-gray-900 dark:text-white">
-              Arrowhead Research
-            </p>
+            <Wordmark />
             <p className="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
               Empowering military servicemembers to transform technical
               curiosity into real-world capability.

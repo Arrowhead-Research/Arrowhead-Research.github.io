@@ -41,18 +41,11 @@ export const metadata: Metadata = {
     "Arrowhead Research empowers military servicemembers with hands-on engineering experience, mentorship, and real-world technical challenges. Build. Break. Hack. Repeat.",
   metadataBase: new URL("https://arrowheadresearch.org"),
   icons: {
-    icon: [
-      {
-        url: "/images/favicon/favicon-32x32.png",
-        sizes: "32x32",
-        type: "image/png",
-      },
-      {
-        url: "/images/favicon/favicon-16x16.png",
-        sizes: "16x16",
-        type: "image/png",
-      },
-    ],
+    icon: {
+      url: "/images/favicon/icon.svg",
+      type: "image/svg+xml",
+      sizes: "any",
+    },
     apple: "/images/favicon/apple-touch-icon.png",
   },
   manifest: "/manifest.webmanifest",
