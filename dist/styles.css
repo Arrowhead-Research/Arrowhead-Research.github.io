@@ -75,7 +75,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .footer-brand .lasso-wrap{fill:var(--paper)}
 .brand-name{font:800 19px/1 var(--display);font-variation-settings:'wdth' 80;letter-spacing:-.01em;text-transform:uppercase}
 .brand-by{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-muted);padding-left:12px;margin-left:2px;border-left:1px solid var(--night-line)}
-.brand-by img{width:96px;height:auto;filter:invert(1) hue-rotate(180deg) brightness(1.15)}
+.brand-by img{width:120px;height:auto}
 #site-nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
 #site-nav a:not(.btn){text-decoration:none;color:var(--on-dark-muted);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
 #site-nav a:not(.btn):hover,#site-nav a[aria-current=page]{color:var(--on-dark);border-color:var(--signal)}
