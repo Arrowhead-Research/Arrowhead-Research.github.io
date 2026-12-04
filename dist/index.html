@@ -206,11 +206,11 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .stats>div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column-reverse;justify-content:flex-end}
 .stats dt{font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .stats dd{margin:0 0 4px;font:800 64px/1 var(--display);font-variation-settings:'wdth' 70;color:var(--green)}
-.keynote{display:grid;grid-template-columns:72px 1fr;gap:18px;background:var(--night);color:var(--on-dark);border-radius:var(--radius);padding:24px;flex:1}
-.keynote .label{color:var(--signal)}
-.keynote h3{margin-bottom:4px}
-.keynote .muted{color:var(--on-dark-muted);font-size:14px;margin-bottom:12px}
-.keynote p:last-child{margin:0;font-size:16px}
+.keynote{display:grid;grid-template-columns:min(42%,180px) minmax(0,1fr);align-items:center;gap:clamp(16px,2vw,28px);background:var(--night);color:var(--on-dark);border-radius:var(--radius);padding:clamp(20px,2.4vw,32px);flex:1}
+.keynote .portrait{width:100%;height:auto;aspect-ratio:1}
+.keynote .label{color:var(--signal);font-size:16px;margin-bottom:10px}
+.keynote h3{font-size:clamp(28px,2.5vw,36px);line-height:1.1;margin-bottom:8px}
+.keynote .muted{color:var(--on-dark-muted);font-size:clamp(18px,1.5vw,21px);line-height:1.35;margin:0}
 .portrait{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--line)}
 .panel-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .panel-grid li{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
@@ -385,7 +385,8 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
   .presentation summary{grid-template-columns:34px 1fr 28px;padding:16px}
   .p-body{padding:0 16px 18px}
   .stats dd{font-size:52px}
-  .keynote{grid-template-columns:1fr}
+  .keynote{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 20px;gap:20px}
+  .keynote .portrait{width:min(100%,160px)}
   .footer-grid{grid-template-columns:1fr;gap:28px}
   .inline-cta .btn{width:100%}
   .brand-name{font-size:17px}
@@ -685,7 +686,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
           <div><dt>Minutes per presentation</dt><dd>8</dd></div>
         </dl>
         <div class="keynote">
-          <img class="portrait" src="./assets/panel/alex-miller.jpg" alt="Dr. Alex Miller" loading="lazy" width="72" height="72">
+          <img class="portrait" src="./assets/panel/alex-miller.jpg" alt="Dr. Alex Miller" loading="lazy" width="400" height="400">
           <div>
             <p class="label">Keynote</p>
             <h3>Dr. Alex Miller</h3>
