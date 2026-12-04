@@ -21,6 +21,13 @@ const {
   videoSrc,
   responsiveVideo,
 } = Astro.props;
+
+// Apply the motion preference before the parser reaches the video sources.
+const respectReducedMotion = `
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.currentScript.parentElement.autoplay = false;
+  }
+`;
 ---
 
 <section
@@ -32,7 +39,7 @@ const {
   <video
     src={responsiveVideo ? undefined : videoSrc}
     poster={responsiveVideo?.poster}
-    autoplay={!responsiveVideo}
+    autoplay
     preload={responsiveVideo ? "none" : undefined}
     loop
     muted
@@ -43,6 +50,7 @@ const {
     {
       responsiveVideo && (
         <>
+          <script is:inline set:html={respectReducedMotion} />
           {responsiveVideo.sources.map((source) => (
             <source {...source} />
           ))}
@@ -141,13 +149,23 @@ const {
     video.addEventListener("pause", updateLabel);
     toggle.addEventListener("click", () => {
       if (video.paused) void playVideo();
-      else video.pause();
+      else {
+        video.autoplay = false;
+        video.pause();
+      }
     });
     motionPreference.addEventListener("change", ({ matches }) => {
-      if (matches) video.pause();
+      if (matches) {
+        video.autoplay = false;
+        video.pause();
+      }
     });
 
+    updateLabel();
     toggle.hidden = false;
-    if (!motionPreference.matches) void playVideo();
+    if (!motionPreference.matches && video.paused) {
+      video.muted = true;
+      void playVideo();
+    }
   }
 </script>
