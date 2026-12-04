@@ -69,6 +69,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 /* Header */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(12,20,17,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--night-line);color:var(--on-dark)}
 .header-inner{height:var(--header-h);max-width:1240px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand-group{display:flex;align-items:center;gap:8px;min-width:0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
 .brand-mark{color:var(--signal);width:26px;height:26px;flex:none;display:block}
 .footer-brand .brand-mark{width:28px;height:28px}
@@ -323,7 +324,9 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
   .benefit-grid{grid-template-columns:repeat(2,1fr)}
   .equipment-grid{grid-template-columns:repeat(3,1fr)}
   #site-nav{gap:18px;font-size:14px}
-  .brand-by{display:none}
+  .brand-by img{width:95px}
+  .brand-by{padding-left:6px}
+  .brand-name{font-size:16px}
 }
 @media (max-width:900px){
   :root{--header-h:62px}
@@ -368,7 +371,9 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
   .header-inner{gap:12px}
   .brand{min-width:0;white-space:normal}
   .menu-toggle{flex:none}
-  .brand-name{font-size:17px}
+  .brand-name{font-size:15px}
+  .brand-by img{width:80px}
+  .header-inner .brand-mark{display:none}
   .sticky-cta p{min-width:0;overflow-wrap:anywhere}
   .sticky-cta .btn{padding-inline:12px}
 }
