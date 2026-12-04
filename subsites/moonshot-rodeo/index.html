@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonshot Rodeo 2027 | Prototype Showcase for Military &amp; IC Builders</title>
+<meta name="description" content="Military and intelligence community builders present prototypes and field solutions to an expert panel. Moonshot Rodeo: Feb 4, 2027, Alexandria, VA. In partnership with Boeing Center for Veteran Transition and Military Families.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://arrowheadresearch.org/moonshot-rodeo/">
+<meta name="theme-color" content="#0c1411">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moonshot Rodeo by Arrowhead Research">
+<meta property="og:title" content="Moonshot Rodeo 2027: Present your prototype to an expert panel">
+<meta property="og:description" content="Military and intelligence community builders present prototypes and field solutions to experts in engineering, research, and industry. February 4, 2027, Alexandria, VA.">
+<meta property="og:url" content="https://arrowheadresearch.org/moonshot-rodeo/">
+<meta property="og:image" content="https://arrowheadresearch.org/moonshot-rodeo/assets/social/moonshot-rodeo-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A presenter demonstrates a drone prototype to attendees at Moonshot Rodeo 2026">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moonshot Rodeo 2027: Present your prototype to an expert panel">
+<meta name="twitter:description" content="A prototype showcase for military and intelligence community builders. February 4, 2027, Alexandria, VA.">
+<meta name="twitter:image" content="https://arrowheadresearch.org/moonshot-rodeo/assets/social/moonshot-rodeo-og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1411'/%3E%3Cg fill='none' stroke='%23f2b705' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='15.2' cy='16.6' rx='11.6' ry='10.6' transform='rotate%28-18 15.2 16.6%29'/%3E%3Cellipse cx='17' cy='15.4' rx='9.4' ry='8.6' transform='rotate%28-18 17 15.4%29'/%3E%3Crect class='lasso-wrap' x='3.2' y='16.4' width='6.4' height='4.6' rx='1.6' transform='rotate%28-28 6.4 18.7%29' fill='%230c1411'/%3E%3Cpath d='M5.1 17.2l2.4 3.9' transform='rotate%28-28 6.4 18.7%29' stroke-width='1.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+/* Moonshot Rodeo — field-briefing identity. Arrowhead green, signal amber, night ink. */
+:root{
+  color-scheme:light;
+  --night:#0c1411;
+  --night-2:#14201b;
+  --night-line:#26352e;
+  --paper:#f7f6f1;
+  --tint:#eeede5;
+  --card:#ffffff;
+  --ink:#121a16;
+  --muted:#56625b;
+  --line:#d9d8ce;
+  --green:#2b8a50;
+  --green-deep:#1f6b3d;
+  --signal:#f2b705;
+  --signal-hover:#ffc933;
+  --on-dark:#eef2ef;
+  --on-dark-muted:#a3b1a9;
+  --radius:14px;
+  --display:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --body:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --header-h:68px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 16px);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);font-variation-settings:'wdth' 100;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.05;margin:0 0 .5em;letter-spacing:-.02em}
+h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;font-stretch:78%;font-variation-settings:'wdth' 78;text-wrap:balance}
+h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+h4{font-size:19px;font-weight:700}
+p{margin:0 0 1em}
+address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
+::selection{background:var(--signal);color:var(--night)}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 32px}
+.skip{position:fixed;left:12px;top:-80px;z-index:100;background:var(--signal);color:var(--night);padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.muted{color:var(--muted)}
+.label,.eyebrow,.kicker,.track-tag,.timeline-when{font:500 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.label{display:block;color:var(--muted);margin:0 0 6px}
+.eyebrow{color:var(--green);margin:0 0 16px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:'';width:28px;height:2px;background:currentColor}
+.text-link{color:var(--green-deep);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.text-link:hover{color:var(--ink)}
+.tm{font-size:.32em;vertical-align:super;font-weight:500;margin-left:.08em;letter-spacing:0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;border:2px solid transparent;font:700 16px/1.1 var(--body);text-decoration:none;cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s;white-space:nowrap}
+.btn span{transition:transform .18s}
+.btn:hover span{transform:translateX(3px)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--signal);color:var(--night)}
+.btn-primary:hover{background:var(--signal-hover)}
+.btn-ghost{border-color:rgba(238,242,239,.35);color:var(--on-dark)}
+.btn-ghost:hover{border-color:var(--on-dark);background:rgba(255,255,255,.06)}
+.btn-outline{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-outline:hover{background:var(--ink);color:var(--paper)}
+.btn-lg{min-height:56px;padding:15px 28px;font-size:17px}
+.btn-sm{min-height:40px;padding:8px 18px;font-size:14px}
+.arrow-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--green-deep);text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+.arrow-link span{transition:transform .18s}
+.arrow-link:hover span,a:hover>.arrow-link span{transform:translateX(4px)}
+.section-dark .arrow-link{color:var(--signal)}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(12,20,17,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--night-line);color:var(--on-dark)}
+.header-inner{height:var(--header-h);max-width:1240px;margin:0 auto;padding:0 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.brand-mark{color:var(--signal);width:26px;height:26px;flex:none;display:block}
+.footer-brand .brand-mark{width:28px;height:28px}
+.footer-brand .lasso-wrap{fill:var(--paper)}
+.brand-name{font:800 19px/1 var(--display);font-variation-settings:'wdth' 80;letter-spacing:-.01em;text-transform:uppercase}
+.brand-by{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-muted);padding-left:12px;margin-left:2px;border-left:1px solid var(--night-line)}
+.brand-by img{width:120px;height:auto}
+#site-nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+#site-nav a:not(.btn){text-decoration:none;color:var(--on-dark-muted);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+#site-nav a:not(.btn):hover,#site-nav a[aria-current=page]{color:var(--on-dark);border-color:var(--signal)}
+.menu-toggle{display:none;align-items:center;gap:10px;background:transparent;border:1px solid var(--night-line);color:var(--on-dark);border-radius:999px;padding:9px 16px;font:600 14px var(--body);cursor:pointer}
+.menu-bars,.menu-bars::before,.menu-bars::after{display:block;width:16px;height:2px;background:currentColor;border-radius:2px;transition:transform .2s,opacity .2s}
+.menu-bars{position:relative}
+.menu-bars::before,.menu-bars::after{content:'';position:absolute;left:0}
+.menu-bars::before{top:-5px}.menu-bars::after{top:5px}
+.menu-toggle[aria-expanded=true] .menu-bars{background:transparent}
+.menu-toggle[aria-expanded=true] .menu-bars::before{transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded=true] .menu-bars::after{transform:translateY(-5px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;background:var(--night);color:var(--on-dark);overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0 0 0 42%;z-index:-1}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% center}
+.hero-media::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(12,20,17,.82) 22%,rgba(12,20,17,.25) 60%,rgba(12,20,17,.1) 100%),linear-gradient(0deg,rgba(12,20,17,.75) 0%,transparent 40%)}
+.hero-inner{padding-top:clamp(56px,9vw,120px);padding-bottom:clamp(48px,7vw,96px);max-width:1240px}
+.hero-inner>*{max-width:640px}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--signal);margin:0 0 22px;padding:7px 14px 7px 12px;border:1px solid rgba(242,183,5,.35);border-radius:999px;background:rgba(242,183,5,.08)}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 0 rgba(242,183,5,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(242,183,5,0)}100%{box-shadow:0 0 0 0 rgba(242,183,5,0)}}
+.hero-title{font-size:clamp(58px,10vw,138px);font-weight:800;line-height:.86;letter-spacing:-.035em;text-transform:uppercase;font-variation-settings:'wdth' 66;font-stretch:66%;margin:0 0 26px;max-width:none!important}
+.hero-sub{display:block;margin-top:22px;max-width:560px;font-size:clamp(21px,2.3vw,28px);line-height:1.2;font-weight:600;letter-spacing:-.01em;text-transform:none;font-variation-settings:'wdth' 100;font-stretch:100%;color:var(--on-dark)}
+.hero-lede{font-size:18px;color:var(--on-dark-muted);max-width:560px}
+.hero-meta{list-style:none;margin:26px 0 30px;padding:0;display:flex;flex-wrap:wrap;gap:12px 26px;font-weight:600}
+.hero-meta li{display:flex;align-items:center;gap:10px}
+.hero-meta svg{width:20px;height:20px;fill:none;stroke:var(--signal);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hero-meta a{text-decoration:underline;text-decoration-color:rgba(238,242,239,.35);text-underline-offset:4px}
+.hero-meta a:hover{text-decoration-color:var(--signal)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.countdown{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin-top:44px}
+.countdown>div{min-width:84px;padding:12px 14px;border:1px solid var(--night-line);border-radius:12px;background:rgba(20,32,27,.72);backdrop-filter:blur(6px)}
+.countdown strong{display:block;font:800 34px/1 var(--display);font-variation-settings:'wdth' 75;font-variant-numeric:tabular-nums;color:var(--on-dark)}
+.countdown span{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-muted)}
+.countdown-label{margin:0 0 6px 6px;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark-muted)}
+
+/* Facts strip */
+.facts{background:var(--night-2);color:var(--on-dark);border-top:1px solid var(--night-line)}
+.facts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.facts-grid>div{padding:24px 24px 24px 0;border-right:1px solid var(--night-line);margin-right:24px}
+.facts-grid>div:last-child{border-right:0;margin-right:0}
+.facts .label{color:var(--on-dark-muted)}
+.facts strong{font-size:17px;line-height:1.3}
+
+/* Sections */
+.section{padding:clamp(72px,9vw,128px) 0}
+.section-tint{background:var(--tint)}
+.section-dark{background:var(--night);color:var(--on-dark)}
+.section-dark .eyebrow{color:var(--signal)}
+.section-dark .section-intro,.section-dark p{color:var(--on-dark-muted)}
+.section-head{max-width:780px;margin-bottom:48px}
+.section-head-split{max-width:none;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
+.section-head-split h2{margin-bottom:0}
+.section-intro{font-size:19px;color:var(--muted);margin:0}
+.subhead{font-size:15px;font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:64px 0 20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+
+/* Benefits */
+.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.benefit{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.benefit:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(18,26,22,.35);border-color:var(--green)}
+.benefit-num{display:inline-block;font:500 13px var(--mono);color:var(--green);margin-bottom:28px;padding:4px 9px;border:1px solid currentColor;border-radius:6px}
+.benefit p{color:var(--muted);margin:0;font-size:16px}
+
+/* Tracks */
+.track-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.track-card{display:flex;flex-direction:column;background:var(--night-2);border:1px solid var(--night-line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,border-color .25s}
+.track-card:hover{transform:translateY(-4px);border-color:rgba(242,183,5,.5)}
+.track-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#1b2822}
+.track-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.track-card:hover figure img{transform:scale(1.04)}
+.track-body{padding:24px 24px 28px;display:flex;flex-direction:column;flex:1}
+.track-body p:not(.track-tag){font-size:16px}
+.track-body>p:not(.track-tag),.track-description{flex:1}
+.track-tag{color:var(--signal)!important;margin:0 0 10px}
+.track-body h3{font-size:28px;font-weight:800;font-variation-settings:'wdth' 80;color:var(--on-dark)}
+.track-body .arrow-link{align-self:flex-start;margin-top:8px}
+
+/* How it works */
+.how-layout{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.timeline{list-style:none;margin:36px 0 0;padding:0;position:relative}
+.timeline::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--green),var(--line))}
+.timeline li{position:relative;padding:0 0 32px 44px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:'';position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--green)}
+.timeline li:first-child::before{background:var(--signal);border-color:var(--signal);box-shadow:0 0 0 5px rgba(242,183,5,.25)}
+.timeline-when{display:block;color:var(--green-deep);margin-bottom:6px}
+.timeline h3{margin-bottom:6px}
+.timeline p{color:var(--muted);margin-bottom:10px}
+.photo-frame{margin:0;border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(18,26,22,.5)}
+.photo-frame img{width:100%;object-fit:cover}
+.photo-frame figcaption{padding:12px 16px;font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.photo-frame-dark{background:var(--night-2);border-color:var(--night-line)}
+.photo-frame-dark figcaption{color:var(--on-dark-muted)}
+
+/* Recap */
+.recap-top{display:grid;grid-template-columns:1.35fr 1fr;gap:32px;align-items:stretch}
+.recap-top .photo-frame img{aspect-ratio:16/9}
+.recap-side{display:flex;flex-direction:column;gap:20px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:0}
+.stats>div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.stats dt{font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.stats dd{margin:0 0 4px;font:800 64px/1 var(--display);font-variation-settings:'wdth' 70;color:var(--green)}
+.keynote{display:grid;grid-template-columns:min(42%,180px) minmax(0,1fr);align-items:center;gap:clamp(16px,2vw,28px);background:var(--night);color:var(--on-dark);border-radius:var(--radius);padding:clamp(20px,2.4vw,32px);flex:1}
+.keynote .portrait{width:100%;height:auto;aspect-ratio:1}
+.keynote .label{color:var(--signal);font-size:16px;margin-bottom:10px}
+.keynote h3{font-size:clamp(28px,2.5vw,36px);line-height:1.1;margin-bottom:8px}
+.keynote .muted{color:var(--on-dark-muted);font-size:clamp(18px,1.5vw,21px);line-height:1.35;margin:0}
+.portrait{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--line)}
+.panel-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.panel-grid li{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.panel-grid .portrait{width:60px;height:60px;flex:none}
+.panel-grid strong{display:block;font-size:16px}
+.panel-grid span{display:block;font-size:13px;line-height:1.4;color:var(--muted)}
+.presentations{display:grid;gap:10px}
+.presentation{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .2s,box-shadow .2s}
+.presentation[open]{border-color:var(--green);box-shadow:0 18px 40px -30px rgba(18,26,22,.4)}
+.presentation summary{display:grid;grid-template-columns:52px 1fr 28px;align-items:center;gap:12px;padding:18px 20px;cursor:pointer;list-style:none}
+.presentation summary::-webkit-details-marker{display:none}
+.p-num{font:500 14px var(--mono);color:var(--green)}
+.p-title{font-weight:700;font-size:18px;line-height:1.3}
+.p-title small{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:2px}
+.p-icon,.faq-item summary::after{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);position:relative;transition:transform .25s,background .2s,border-color .2s}
+.p-icon::before,.p-icon::after{content:'';position:absolute;left:50%;top:50%;width:11px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.p-icon::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .25s}
+.presentation[open] .p-icon{background:var(--green);border-color:var(--green)}
+.presentation[open] .p-icon::before{background:#fff}
+.presentation[open] .p-icon::after{transform:translate(-50%,-50%) rotate(0);background:#fff}
+.p-body{padding:0 20px 20px 84px;color:var(--muted)}
+.p-body p{margin:0;max-width:780px}
+.inline-cta{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;background:var(--night);color:var(--on-dark);border-radius:var(--radius);padding:24px 28px}
+.inline-cta p{margin:0;font-size:18px;color:var(--on-dark-muted)}
+.inline-cta strong{color:var(--on-dark)}
+
+/* Involvement */
+.involve-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.involve-card{display:flex;flex-direction:column;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.involve-card:hover{transform:translateY(-4px);border-color:var(--green);box-shadow:0 18px 40px -24px rgba(18,26,22,.35)}
+.involve-card h3{font-size:26px;font-weight:800;font-variation-settings:'wdth' 80}
+.involve-card p{color:var(--muted);flex:1}
+.involve-card .arrow-link{align-self:flex-start}
+.involve-card-primary{background:var(--signal);border-color:var(--signal)}
+.involve-card-primary p{color:rgba(12,20,17,.75)}
+.involve-card-primary .arrow-link{color:var(--night)}
+.involve-card-primary:hover{border-color:var(--night)}
+
+/* Venue */
+.venue-layout{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.venue-layout h2{font-size:clamp(32px,3.8vw,48px)}
+.venue-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 32px}
+.host-logo{display:inline-block;width:min(100%,320px)}
+.host-logo img{display:block;width:100%;height:auto}
+.map-frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.map-frame iframe{display:block;width:100%;height:100%;border:0}
+
+/* FAQ */
+.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faq-layout>div:first-child{position:sticky;top:calc(var(--header-h) + 32px)}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-weight:700;font-size:19px;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:'+';flex:none;display:grid;place-items:center;font:400 20px/1 var(--body);color:var(--ink)}
+.faq-item[open] summary::after{transform:rotate(45deg);background:var(--green);border-color:var(--green);color:#fff}
+.faq-a{padding:0 48px 22px 0;color:var(--muted)}
+.faq-a p{margin:0}
+
+/* Closing */
+.closing{background:radial-gradient(1200px 400px at 85% 0%,rgba(43,138,80,.35),transparent 60%),var(--night);color:var(--on-dark);padding:clamp(72px,9vw,120px) 0}
+.closing-inner>*{max-width:900px}
+.closing h2{font-size:clamp(38px,5.4vw,72px)}
+.closing p{font-size:19px;color:var(--on-dark-muted);max-width:620px;margin-bottom:30px}
+
+/* Footer */
+.site-footer{background:var(--paper);padding:64px 0 32px;border-top:1px solid var(--line)}
+.footer-partners{padding-bottom:40px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.footer-partners h2{margin-bottom:20px}
+.partner-logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.partner-logo{display:flex;align-items:center;justify-content:center;height:120px;padding:16px 24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:border-color .2s,transform .2s}
+.partner-logo:hover{border-color:var(--green);transform:translateY(-2px)}
+.partner-logo img{height:40px;width:auto;max-width:100%;object-fit:contain}
+.irongate-logo{background:#181b28;border-color:#181b28}
+.irongate-logo img,.ots-logo img{height:96px}
+@media (max-width:700px){.partner-logos{grid-template-columns:repeat(2,minmax(0,1fr))}.partner-logo{height:104px}.irongate-logo img,.ots-logo img{height:80px}}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr;gap:40px}
+.footer-grid a{display:block;text-decoration:none;color:var(--muted);padding:3px 0;font-size:15px;overflow-wrap:anywhere}
+.footer-grid a:hover{color:var(--ink)}
+.footer-grid .text-link{display:inline;color:var(--green-deep);padding:0}
+.footer-brand{font:800 22px var(--display);font-variation-settings:'wdth' 80;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.footer-brand .tm{font-size:.5em}
+.footer-legal{margin:40px 0 0;font-size:13px;color:var(--muted)}
+
+/* Sticky mobile CTA */
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 18px;background:rgba(12,20,17,.94);backdrop-filter:blur(12px);color:var(--on-dark);border:1px solid var(--night-line);border-radius:999px;box-shadow:0 20px 40px -12px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .3s ease}
+.sticky-cta.is-visible{transform:none}
+.sticky-cta p{margin:0;display:flex;flex-direction:column;line-height:1.2;font-size:13px}
+.sticky-cta p span{color:var(--on-dark-muted)}
+.sticky-cta .btn{min-height:44px;padding:10px 18px;font-size:15px}
+@media (min-width:901px){.sticky-cta{display:none}}
+
+/* Build sprint page */
+.page-hero{background:var(--night);color:var(--on-dark);padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.page-hero-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.breadcrumb{display:flex;gap:10px;font-size:14px;color:var(--on-dark-muted);margin-bottom:28px}
+.breadcrumb a{text-decoration:none}.breadcrumb a:hover{color:var(--on-dark)}
+.page-title{font-size:clamp(44px,6.4vw,88px);font-weight:800;line-height:.95;letter-spacing:-.03em;font-variation-settings:'wdth' 70;font-stretch:70%;margin-bottom:24px;text-wrap:balance}
+.page-title em{font-style:normal;color:var(--signal)}
+.page-hero .hero-actions{margin-top:30px}
+.track-nav{position:sticky;top:var(--header-h);z-index:30;background:rgba(247,246,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.track-nav-inner{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.track-nav a{flex:none;text-decoration:none;font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:9px 16px;border-radius:999px;color:var(--muted);transition:background .15s,color .15s}
+.track-nav a:hover{color:var(--ink);background:var(--tint)}
+.track-nav a.is-active{background:var(--ink);color:var(--paper)}
+.track-section{scroll-margin-top:calc(var(--header-h) + 60px)}
+.schedule{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.schedule li{background:var(--night);color:var(--on-dark);border-radius:var(--radius);padding:22px 24px;display:flex;flex-direction:column;gap:4px}
+.schedule .label{color:var(--signal)}
+.schedule strong{font:800 26px/1.15 var(--display);font-variation-settings:'wdth' 80}
+.schedule .muted{color:var(--on-dark-muted);font-size:15px}
+.equipment-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.equipment-grid article{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;border-top:4px solid var(--green)}
+.equipment-grid h3{font-size:18px}
+.equipment-grid p{font-size:15px;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.gallery img{aspect-ratio:4/3}
+.credit{font-size:13px;color:var(--muted);margin-top:14px}
+.credit a{color:inherit}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.step-num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--signal);font:800 18px var(--display);margin-bottom:18px}
+.steps p{color:var(--muted);margin:0;font-size:16px}
+.split-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split-layout-reverse>figure{order:-1}
+.split-layout .btn{margin-top:8px}
+.split-layout .photo-frame img{aspect-ratio:4/3}
+.split-layout .photo-frame-sketch img{aspect-ratio:16/10}
+
+/* Reveal on scroll */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1100px){
+  .benefit-grid{grid-template-columns:repeat(2,1fr)}
+  .equipment-grid{grid-template-columns:repeat(3,1fr)}
+  #site-nav{gap:18px;font-size:14px}
+  .brand-by{display:none}
+}
+@media (max-width:900px){
+  :root{--header-h:62px}
+  .wrap,.header-inner{padding-left:20px;padding-right:20px}
+  .menu-toggle{display:inline-flex}
+  #site-nav{position:fixed;top:var(--header-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 24px;background:var(--night);border-bottom:1px solid var(--night-line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;font-size:18px}
+  #site-nav.open{opacity:1;transform:none;visibility:visible}
+  #site-nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--night-line)}
+  #site-nav .nav-cta{margin-top:18px;min-height:52px;font-size:17px}
+  .hero-media{inset:0}
+  .hero-media::after{background:linear-gradient(180deg,rgba(12,20,17,.55) 0%,rgba(12,20,17,.82) 45%,var(--night) 100%)}
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .facts-grid>div{border-right:0;margin-right:0;padding:18px 12px 18px 0;border-bottom:1px solid var(--night-line)}
+  .facts-grid>div:last-child{border-bottom:0}
+  .section-head-split,.how-layout,.recap-top,.venue-layout,.faq-layout,.page-hero-layout,.split-layout{grid-template-columns:1fr;gap:32px}
+  .split-layout-reverse>figure{order:0}
+  .faq-layout>div:first-child{position:static}
+  .track-grid,.involve-grid,.steps{grid-template-columns:1fr}
+  .track-card{display:grid;grid-template-columns:1fr}
+  .schedule{grid-template-columns:1fr}
+  .site-footer{padding-bottom:110px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .benefit-grid,.gallery{grid-template-columns:1fr}
+  .equipment-grid{grid-template-columns:1fr 1fr}
+  .facts-grid{grid-template-columns:1fr}
+  .facts-grid>div,.facts-grid>div:nth-last-child(-n+2){border-bottom:1px solid var(--night-line)}
+  .facts-grid>div:last-child{border-bottom:0}
+  .hero-actions .btn{width:100%}
+  .countdown>div{min-width:0;flex:1}
+  .countdown-label{width:100%;margin:4px 0 0}
+  .presentation summary{grid-template-columns:34px 1fr 28px;padding:16px}
+  .p-body{padding:0 16px 18px}
+  .stats dd{font-size:52px}
+  .keynote{grid-template-columns:1fr;justify-items:center;text-align:center;padding:28px 20px;gap:20px}
+  .keynote .portrait{width:min(100%,160px)}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .inline-cta .btn{width:100%}
+  .brand-name{font-size:17px}
+}
+
+
+.hero-inner > .hero-partners{max-width:none;margin-top:26px}
+.hero-partners h2{margin:0 0 10px}
+.hero-partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hero-partner-grid a{display:flex;align-items:center;justify-content:center;gap:16px;min-width:0;padding:14px;background:var(--card);color:#23384a;border-radius:var(--radius);font-weight:700;font-size:.9rem}
+.hero-partner-grid img{width:auto;height:auto;max-width:50%;max-height:48px;object-fit:contain}
+.hero-partner-grid .boeing-center-logo{width:min(100%,320px);max-width:100%}
+.arena-logo{background:#fff}
+.arena-logo img{height:82px}
+.tenaxiom-logo img{height:60px}
+@media(max-width:700px){.hero-partner-grid{grid-template-columns:1fr}.hero-partner-grid a{justify-content:flex-start}}
+
+</style>
+<link rel="preload" as="image" href="./assets/photos/demo-floor-2026.webp" imagesrcset="./assets/photos/demo-floor-2026-800.webp 800w, ./assets/photos/demo-floor-2026.webp 1600w" imagesizes="(max-width: 900px) 100vw, 55vw" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://arrowheadresearch.org/#org",
+      "name": "Arrowhead Research",
+      "url": "https://arrowheadresearch.org",
+      "email": "moonshotrodeo@arrowheadresearch.org"
+    },
+    {
+      "@type": "Event",
+      "@id": "https://arrowheadresearch.org/moonshot-rodeo/#event-2027",
+      "name": "Moonshot Rodeo 2027",
+      "description": "A prototype showcase where military and intelligence community builders present prototypes, existing projects, and field solutions to a panel of experts in engineering, research, and industry for structured technical feedback.",
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-04",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://arrowheadresearch.org/moonshot-rodeo/",
+      "image": ["https://arrowheadresearch.org/moonshot-rodeo/assets/social/moonshot-rodeo-og.jpg"],
+      "location": {
+        "@type": "Place",
+        "name": "3625 Potomac Avenue, Alexandria, VA 22305",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3625 Potomac Avenue",
+          "addressLocality": "Alexandria",
+          "addressRegion": "VA",
+          "postalCode": "22305",
+          "addressCountry": "US"
+        }
+      },
+      "organizer": { "@id": "https://arrowheadresearch.org/#org" },
+      "subEvent": { "@id": "https://arrowheadresearch.org/moonshot-rodeo/build-sprint/#event-sprint-2027" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://arrowheadresearch.org/moonshot-rodeo/#website",
+      "name": "Moonshot Rodeo",
+      "url": "https://arrowheadresearch.org/moonshot-rodeo/",
+      "publisher": { "@id": "https://arrowheadresearch.org/#org" }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Moonshot Rodeo a competition?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moonshot Rodeo is a showcase, not a competition. There are no winners or rankings; it’s a chance to network with builders, mentors, and experts and get direct feedback on your work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When and where is Moonshot Rodeo 2027?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Presentation day is February 4, 2027 at 3625 Potomac Avenue, Alexandria, VA 22305. The optional build sprint runs January 25–February 3, 2027."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to join the build sprint?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The January 25–February 3, 2027 build sprint is optional and leads into presentation day on February 4. You can apply to build with access to shared tools and expert support (you bring your own materials), bring an existing project, or present a creative solution to a problem in the field. All three ways to present share the same stage and expert panel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a physical prototype?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We also welcome presentations on creative solutions to real problems, like field workarounds, new processes, or improvised tools. If you solved something hard, it fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kinds of projects fit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2026 projects covered autonomy, software, security, tracking, and RF systems. We also welcome field workarounds, processes, tactics, and improvised tools. The common thread is solving real operational problems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who presents at Moonshot Rodeo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Military and intelligence community builders present their technical work. In 2026, presenters included active-duty soldiers and sailors, Army engineers and technicians, and a Virginia Tech Army ROTC team. Send us a note if you’re interested in presenting or unsure whether your work fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I help without presenting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Email us to volunteer."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body id="top" class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./" aria-label="Moonshot Rodeo home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15.2" cy="16.6" rx="11.6" ry="10.6" transform="rotate(-18 15.2 16.6)"/><ellipse cx="17" cy="15.4" rx="9.4" ry="8.6" transform="rotate(-18 17 15.4)"/><rect class="lasso-wrap" x="3.2" y="16.4" width="6.4" height="4.6" rx="1.6" transform="rotate(-28 6.4 18.7)" fill="#0c1411"/><path d="M5.1 17.2l2.4 3.9" transform="rotate(-28 6.4 18.7)" stroke-width="1.5"/></svg><span class="brand-name">Moonshot Rodeo</span><span class="brand-by">by <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4NDIuNjQgMTI1LjE0IiB3aWR0aD0iODQyLjY0IiBoZWlnaHQ9IjEyNS4xNCI+PHRpdGxlPkFycm93aGVhZCBSZXNlYXJjaCAtIGhvcml6b250YWwgLSByZXZlcnNlZDwvdGl0bGU+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTE0Ljk4LC0xNDQuMjMpIj48cGF0aCBkPSJNODEuNjUsMjI3LjQ3bC02Ljc1LTE3LjgyaC0zMi41MmwtNi43NSwxNy44MmgtNi42NWwyNC45Ny02Nmg5LjM2bDI0Ljk3LDY2aC02LjY1Wk00NC40LDIwNC4zN2gyOC40OWwtMTAuNjctMjguMTktMy41Mi05LjQzaC0uMWwtMy41Miw5LjUyLTEwLjY3LDI4LjFaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTEwOC42NCwxNzguMTZjMy44OSwwLDcuMjUuNzksMTAuMDcsMi4zNmwtMi44Miw0LjcxYy0yLjA4LTEuMTktNC42Ny0xLjc5LTcuNzUtMS43OS0zLjM2LDAtNi4wOSwxLjQ5LTguMjEsNC40OC0yLjExLDIuOTktMy4xNyw2LjY1LTMuMTcsMTAuOTh2MjguNTdoLTUuOTR2LTQ4LjI3aDUuOTR2NS41NmMyLjg5LTQuNCw2Ljg1LTYuNiwxMS44OC02LjZaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTEzOS4xNCwxNzguMTZjMy44OSwwLDcuMjUuNzksMTAuMDcsMi4zNmwtMi44Miw0LjcxYy0yLjA4LTEuMTktNC42Ny0xLjc5LTcuNzUtMS43OS0zLjM2LDAtNi4wOSwxLjQ5LTguMjEsNC40OC0yLjExLDIuOTktMy4xNyw2LjY1LTMuMTcsMTAuOTh2MjguNTdoLTUuOTR2LTQ4LjI3aDUuOTR2NS41NmMyLjg5LTQuNCw2Ljg1LTYuNiwxMS44OC02LjZaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTE1Mi44OSwxODUuMTNjNC41My00LjY1LDEwLjQ5LTYuOTgsMTcuODctNi45OHMxMy4zNiwyLjMzLDE3LjkyLDYuOThjNC41Niw0LjY1LDYuODUsMTAuNzIsNi44NSwxOC4ycy0yLjI4LDEzLjU1LTYuODUsMTguMmMtNC41Nyw0LjY1LTEwLjU0LDYuOTgtMTcuOTIsNi45OHMtMTMuMzQtMi4zMi0xNy44Ny02Ljk4Yy00LjUzLTQuNjUtNi44LTEwLjcyLTYuOC0xOC4yczIuMjctMTMuNTQsNi44LTE4LjJaTTE3MC43NiwyMjMuMjJjMy42OSwwLDYuOTMtLjgzLDkuNzItMi41LDIuNzgtMS42Niw0LjkzLTQuMDEsNi40NC03LjAyLDEuNTEtMy4wMiwyLjI3LTYuNDcsMi4yNy0xMC4zNywwLTUuOTEtMS43LTEwLjctNS4wOC0xNC4zOC0zLjM5LTMuNjgtNy44NC01LjUyLTEzLjM0LTUuNTJzLTkuOTMsMS44NC0xMy4yOSw1LjUyYy0zLjM2LDMuNjgtNS4wMyw4LjQ3LTUuMDMsMTQuMzhzMS42OCwxMC43LDUuMDMsMTQuMzhjMy4zNiwzLjY4LDcuNzksNS41MiwxMy4yOSw1LjUyWiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0yNjMuMjksMTc5LjE5aDYuMjRsLTE1LjMsNDguMjdoLTguNTZsLTkuOTctMzEuNC0yLjUyLTguMTFoLS4xbC0yLjUyLDguMTEtOS45NywzMS40aC04LjU2bC0xNS4zLTQ4LjI3aDYuMjRsMTAuOTcsMzQuODgsMi42Miw4LjQ5aC4ybDIuNjItOC40OSwxMC45Ny0zNC44OGg1LjU0bDEwLjk3LDM0Ljg4LDIuNjIsOC40OWguMmwyLjUyLTguNDksMTEuMDgtMzQuODhaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTI5NS40MSwxNzguMTZjNi4xMSwwLDEwLjg0LDEuODQsMTQuMiw1LjUyLDMuMzYsMy42OCw1LjAzLDguNzUsNS4wMywxNS4yM3YyOC41N2gtNS45NHYtMjguNTdjMC0xMC4zMS00LjU3LTE1LjQ2LTEzLjY5LTE1LjQ2LTQuMTYsMC03Ljg3LDEuNTQtMTEuMTMsNC42Mi0zLjI2LDMuMDgtNC44OCw2LjY5LTQuODgsMTAuODR2MjguNTdoLTUuOTR2LTY5LjJoNS45NHYyOC41N2MxLjg4LTIuNyw0LjI2LTQuODIsNy4xNS02LjM2LDIuODktMS41NCw1Ljk3LTIuMzEsOS4yNi0yLjMxWiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0zNzAuNDIsMjA0LjA4aC00My4wOWMuMTMsNS43MiwxLjg4LDEwLjM0LDUuMjQsMTMuODYsMy4zNiwzLjUyLDcuNzIsNS4yOCwxMy4wOSw1LjI4LDMuODksMCw3LjQyLS43OSwxMC41Ny0yLjM2LDMuMTUtMS41Nyw1LjU0LTMuOCw3LjE1LTYuNjlsNS4xNCwyLjczYy0xLjQ4LDIuNDUtMy4zNiw0LjU0LTUuNjQsNi4yNy0yLjI4LDEuNzMtNC44OCwzLjA1LTcuOCwzLjk2LTIuOTIuOTEtNi4wNiwxLjM3LTkuNDEsMS4zNy03LjM4LDAtMTMuMzQtMi4zMi0xNy44Ny02Ljk4LTQuNTMtNC42NS02LjgtMTAuNzItNi44LTE4LjJzMi4yNy0xMy41NCw2LjgtMTguMmM0LjUzLTQuNjUsMTAuNDktNi45OCwxNy44Ny02Ljk4czEzLjM2LDIuMzMsMTcuOTIsNi45OGM0LjU2LDQuNjUsNi44NSwxMC43Miw2Ljg1LDE4LjJ2Ljc1Wk0zNTcuNzMsMTg3LjczYy0zLjIyLTIuODYtNy4yMy00LjI5LTEyLjAzLTQuMjlzLTguODMsMS40My0xMi4wOCw0LjI5Yy0zLjI2LDIuODYtNS4yNSw2LjY4LTUuOTksMTEuNDZoMzYuMTVjLS44MS00Ljc4LTIuODItOC41OS02LjA0LTExLjQ2WiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik00MTUuNTMsMTk0Ljg0djIxLjg3YzAsMy43Ny40NCw3LjIsMS4zMSwxMC4yOGwtNS43NCwxLjUxYy0uNDctMS42My0uODQtMy4zNi0xLjExLTUuMTktNC45LDMuNDYtMTAuNDEsNS4xOS0xNi41MSw1LjE5LTUuNTcsMC0xMC4wNC0xLjMzLTEzLjM5LTQuMDEtMy4zNi0yLjY3LTUuMDMtNi40LTUuMDMtMTEuMTcsMC00LjE1LDEuNzYtNy42OCw1LjI5LTEwLjYxLDMuNTItMi45Miw4LjU3LTQuMzgsMTUuMTUtNC4zOCw0LjgzLDAsOS41My41NywxNC4xLDEuN3YtNS4xOWMwLTMuNTItMS4yNC02LjMtMy43My04LjM0LTIuNDgtMi4wNC01Ljk0LTMuMDYtMTAuMzctMy4wNi0yLjA4LDAtMy45NC4yNS01LjU5Ljc1LTEuNjUuNS0yLjkyLDEuMDctMy44MywxLjctLjkxLjYzLTEuNywxLjMyLTIuMzcsMi4wNy0uNjcuNzUtMS4wOSwxLjMxLTEuMjYsMS42NS0uMTcuMzUtLjI5LjYxLS4zNS44bC01LjQ0LTEuMzJjLjI3LTEsLjgxLTIuMDYsMS42MS0zLjE2LjgxLTEuMSwxLjkxLTIuMjYsMy4zMi0zLjQ5LDEuNDEtMS4yMywzLjMyLTIuMjUsNS43NC0zLjA2LDIuNDItLjgyLDUuMTQtMS4yMyw4LjE2LTEuMjMsNi4yNCwwLDExLjE0LDEuNiwxNC43LDQuODEsMy41NiwzLjIxLDUuMzQsNy4xNyw1LjM0LDExLjg4Wk0zOTMuNDgsMjIzLjIyYzcuMDUsMCwxMi40Mi0xLjc2LDE2LjExLTUuMjh2LTEyLjQ1Yy00LjU3LTEuMjYtOS4yNi0xLjg5LTE0LjEtMS44OXMtOC4zOS45Ni0xMC42NywyLjg4Yy0yLjI4LDEuOTItMy40Miw0LjItMy40Miw2Ljg0LDAsMi4wMS40LDMuNzIsMS4yMSw1LjE0czEuOSwyLjQ0LDMuMjcsMy4wNmMxLjM3LjYzLDIuNjcsMS4wNywzLjg4LDEuMzIsMS4yMS4yNSwyLjQ1LjM4LDMuNzMuMzhaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTQ2NS4wNywxNTguMjZoNS45NHY2OS4yaC01Ljk0di04Ljk2Yy0yLjAxLDMuMTQtNC42Miw1LjYtNy44LDcuMzUtMy4xOSwxLjc2LTYuNzMsMi42NC0xMC42MiwyLjY0LTcuMzgsMC0xMy4zNC0yLjMyLTE3Ljg3LTYuOTgtNC41My00LjY1LTYuOC0xMC43Mi02LjgtMTguMnMyLjI3LTEzLjU0LDYuOC0xOC4yYzQuNTMtNC42NSwxMC40OS02Ljk4LDE3Ljg3LTYuOTgsMi42MiwwLDUuMDguMzksNy40LDEuMTgsMi4zMi43OSw0LjQsMS45Myw2LjI0LDMuNDQsMS44NSwxLjUxLDMuNDQsMy4zLDQuNzgsNS4zN3YtMjkuODlaTTQzMy4zNSwyMTcuNzFjMy4zNiwzLjY4LDcuNzksNS41MiwxMy4yOSw1LjUyczkuOTUtMS44NCwxMy4zNC01LjUyYzMuMzktMy42OCw1LjA4LTguNDcsNS4wOC0xNC4zOHMtMS43LTEwLjctNS4wOC0xNC4zOGMtMy4zOS0zLjY4LTcuODQtNS41Mi0xMy4zNC01LjUycy05Ljk0LDEuODQtMTMuMjksNS41MmMtMy4zNiwzLjY4LTUuMDMsOC40Ny01LjAzLDE0LjM4czEuNjgsMTAuNyw1LjAzLDE0LjM4WiIgZmlsbD0iI2ZmZmZmZiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ5OS4wMSwyMjcuNDcpIHNjYWxlKDAuOTQ2KSB0cmFuc2xhdGUoLTY4LjcyLC0zMTMuODQpIj48cGF0aCBkPSJNMTEyLjc3LDI1Ni45M2MtNC40MS0zLjg4LTEwLjItNS44Mi0xNy4zNi01LjgyaC0yNi42OXY2Mi43M2g3LjEzdi0yMC41MmgxNS4wNGM2Ljc1LDYuODQsMTMuNSwxMy42OCwyMC4yNSwyMC41Mmg4LjI1Yy02LjktNi44OC0xMy44LTEzLjc1LTIwLjctMjAuNjMsNi4yNi0uNTgsMTEuMjctMi43NywxNS4wNC02LjU4LDMuNzctMy44MSw1LjY2LTguNjEsNS42Ni0xNC40MSwwLTYuMzEtMi4yMS0xMS40LTYuNjItMTUuMjhaTTEwNy4zNCwyODMuMTVjLTMuMDUsMi44LTcuMDMsNC4xOS0xMS45Myw0LjE5aC0xOS41N3YtMzAuMTNoMTkuNTdjNC45LDAsOC44OCwxLjM4LDExLjkzLDQuMTNzNC41OCw2LjM4LDQuNTgsMTAuODgtMS41Myw4LjE0LTQuNTgsMTAuOTNaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTE3Mi4wNSwyODguMDNoLTQyLjY1Yy4xMyw2LjA1LDEuODYsMTAuOTMsNS4xOCwxNC42NSwzLjMyLDMuNzIsNy42NCw1LjU4LDEyLjk2LDUuNTgsMy44NSwwLDcuMzQtLjgzLDEwLjQ2LTIuNDksMy4xMi0xLjY2LDUuNDgtNC4wMiw3LjA4LTcuMDhsNS4wOCwyLjg5Yy0xLjQ2LDIuNTktMy4zMiw0LjgtNS41OCw2LjYzLTIuMjYsMS44My00LjgzLDMuMjItNy43Miw0LjE5LTIuODkuOTYtNiwxLjQ1LTkuMzIsMS40NS03LjMxLDAtMTMuMi0yLjQ2LTE3LjY5LTcuMzctNC40OC00LjkyLTYuNzMtMTEuMzMtNi43My0xOS4yM3MyLjI0LTE0LjMyLDYuNzMtMTkuMjNjNC40OC00LjkyLDEwLjM4LTcuMzcsMTcuNjktNy4zN3MxMy4yMiwyLjQ2LDE3Ljc0LDcuMzdjNC41Miw0LjkyLDYuNzgsMTEuMzMsNi43OCwxOS4yM3YuOFpNMTU5LjQ5LDI3MC43NGMtMy4xOS0zLjAyLTcuMTYtNC41My0xMS45MS00LjUzcy04Ljc0LDEuNTEtMTEuOTYsNC41M2MtMy4yMiwzLjAyLTUuMiw3LjA2LTUuOTMsMTIuMTFoMzUuNzhjLS44LTUuMDUtMi43OS05LjA4LTUuOTgtMTIuMTFaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTE5NC4zLDI4Mi45NWM2LjUxLjMzLDExLjYxLDEuODMsMTUuMyw0LjQ4LDMuNjksMi42Niw1LjUzLDYuMzEsNS41MywxMC45NnMtMS45Myw4LjMxLTUuNzgsMTEuMTZjLTMuODUsMi44Ni04LjksNC4yOS0xNS4xNSw0LjI5LTUuMzgsMC05LjktMS4wNi0xMy41NS0zLjE5LTMuNjUtMi4xMy01Ljk4LTQuOTgtNi45OC04LjU3bDUuOTgtMS41OWMuNiwyLjM5LDIuMjEsNC4yOSw0LjgzLDUuNjgsMi42MiwxLjQsNS44NiwyLjA5LDkuNzIsMi4wOSw0LjM4LDAsNy45NC0uOTEsMTAuNjYtMi43NCwyLjcyLTEuODMsNC4wOS00LjIsNC4wOS03LjEzLDAtMS41My0uMzUtMi44OS0xLjA1LTQuMDlzLTEuNjktMi4xOS0yLjk5LTIuOTljLTEuMy0uOC0yLjg2LTEuNDMtNC42OC0xLjg5LTEuODMtLjQ2LTMuOS0uNzYtNi4yMy0uOS01Ljc4LS4zMy0xMC4zLTEuNjktMTMuNTUtNC4wOS0zLjI2LTIuMzktNC44OC01LjY4LTQuODgtOS44N3MxLjcxLTcuNTYsNS4xMy0xMC4xMmMzLjQyLTIuNTYsNy45Mi0zLjg0LDEzLjUtMy44NCw0LjY1LDAsOC41OS45NSwxMS44MSwyLjg0LDMuMjIsMS44OSw1LjMsNC40Myw2LjIzLDcuNjJsLTUuOTgsMS41OWMtLjUzLTEuOTktMS44OC0zLjU3LTQuMDQtNC43My0yLjE2LTEuMTYtNC44My0xLjc0LTguMDItMS43NC0zLjcyLDAtNi43My43Ni05LjAyLDIuMjktMi4yOSwxLjUzLTMuNDQsMy41NS0zLjQ0LDYuMDhzMS4xMSw0LjUsMy4zNCw1LjkzYzIuMjMsMS40Myw1LjMsMi4yNCw5LjIyLDIuNDRaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTI2Ni43NiwyODguMDNoLTQyLjY1Yy4xMyw2LjA1LDEuODYsMTAuOTMsNS4xOCwxNC42NSwzLjMyLDMuNzIsNy42NCw1LjU4LDEyLjk2LDUuNTgsMy44NSwwLDcuMzQtLjgzLDEwLjQ2LTIuNDksMy4xMi0xLjY2LDUuNDgtNC4wMiw3LjA4LTcuMDhsNS4wOCwyLjg5Yy0xLjQ2LDIuNTktMy4zMiw0LjgtNS41OCw2LjYzLTIuMjYsMS44My00LjgzLDMuMjItNy43Miw0LjE5LTIuODkuOTYtNiwxLjQ1LTkuMzIsMS40NS03LjMxLDAtMTMuMi0yLjQ2LTE3LjY5LTcuMzctNC40OC00LjkyLTYuNzMtMTEuMzMtNi43My0xOS4yM3MyLjI0LTE0LjMyLDYuNzMtMTkuMjNjNC40OC00LjkyLDEwLjM4LTcuMzcsMTcuNjktNy4zN3MxMy4yMiwyLjQ2LDE3Ljc0LDcuMzdjNC41Miw0LjkyLDYuNzgsMTEuMzMsNi43OCwxOS4yM3YuOFpNMjU0LjIsMjcwLjc0Yy0zLjE5LTMuMDItNy4xNi00LjUzLTExLjkxLTQuNTNzLTguNzQsMS41MS0xMS45Niw0LjUzYy0zLjIyLDMuMDItNS4yLDcuMDYtNS45MywxMi4xMWgzNS43OGMtLjgtNS4wNS0yLjc5LTkuMDgtNS45OC0xMi4xMVoiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNMzA5Ljc2LDI3OC4yN3YyMy4xMmMwLDMuOTkuNDMsNy42MSwxLjMsMTAuODZsLTUuNjgsMS41OWMtLjQ3LTEuNzMtLjgzLTMuNTUtMS4xLTUuNDgtNC44NSwzLjY1LTEwLjMsNS40OC0xNi4zNCw1LjQ4LTUuNTIsMC05LjkzLTEuNDEtMTMuMjUtNC4yNC0zLjMyLTIuODItNC45OC02Ljc2LTQuOTgtMTEuODEsMC00LjM4LDEuNzQtOC4xMiw1LjIzLTExLjIxLDMuNDktMy4wOSw4LjQ5LTQuNjMsMTUtNC42Myw0Ljc4LDAsOS40My42LDEzLjk1LDEuNzl2LTUuNDhjMC0zLjcyLTEuMjMtNi42Ni0zLjY5LTguODItMi40Ni0yLjE2LTUuODgtMy4yNC0xMC4yNi0zLjI0LTIuMDYsMC0zLjkuMjctNS41My44LTEuNjMuNTMtMi44OSwxLjEzLTMuNzksMS43OS0uOS42Ny0xLjY4LDEuNC0yLjM0LDIuMTktLjY2LjgtMS4wOCwxLjM4LTEuMjUsMS43NC0uMTcuMzctLjI4LjY1LS4zNS44NWwtNS4zOC0xLjRjLjI2LTEuMDYuOC0yLjE4LDEuNTktMy4zNC44LTEuMTYsMS44OS0yLjM5LDMuMjktMy42OSwxLjQtMS4zLDMuMjktMi4zNyw1LjY4LTMuMjQsMi4zOS0uODYsNS4wOC0xLjMsOC4wNy0xLjMsNi4xOCwwLDExLjAzLDEuNjksMTQuNTUsNS4wOCwzLjUyLDMuMzksNS4yOCw3LjU3LDUuMjgsMTIuNTZaTTI4Ny45MywzMDguMjZjNi45OCwwLDEyLjI5LTEuODYsMTUuOTQtNS41OHYtMTMuMTVjLTQuNTItMS4zMy05LjE3LTEuOTktMTMuOTUtMS45OXMtOC4zMSwxLjAxLTEwLjU2LDMuMDRjLTIuMjYsMi4wMy0zLjM5LDQuNDMtMy4zOSw3LjIzLDAsMi4xMy40LDMuOTQsMS4yLDUuNDMuOCwxLjQ5LDEuODgsMi41OCwzLjI0LDMuMjQsMS4zNi42NiwyLjY0LDEuMTMsMy44NCwxLjQsMS4yLjI3LDIuNDIuNCwzLjY5LjRaIiBmaWxsPSIjZmZmZmZmIi8+PHBhdGggZD0iTTMzNC42MSwyNjAuNjNjMy44NSwwLDcuMTguODMsOS45NywyLjQ5bC0yLjc5LDQuOThjLTIuMDYtMS4yNi00LjYyLTEuODktNy42Ny0xLjg5LTMuMzIsMC02LjAzLDEuNTgtOC4xMiw0LjczLTIuMDksMy4xNi0zLjE0LDcuMDMtMy4xNCwxMS42MXYzMC4yaC01Ljg4di01MS4wMmg1Ljg4djUuODhjMi44Ni00LjY1LDYuNzgtNi45OCwxMS43Ni02Ljk4WiIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik0zODIuNDksMjk5LjQ5bDUuMjgsMi45OWMtMi4xMywzLjU5LTQuOTUsNi4zOC04LjQ3LDguMzctMy41MiwxLjk5LTcuNTcsMi45OS0xMi4xNiwyLjk5LTcuMzEsMC0xMy4yLTIuNDYtMTcuNjktNy4zNy00LjQ4LTQuOTItNi43My0xMS4zMy02LjczLTE5LjIzczIuMjQtMTQuMzIsNi43My0xOS4yM2M0LjQ4LTQuOTIsMTAuMzgtNy4zNywxNy42OS03LjM3LDMuMDYsMCw1LjkuNDUsOC41MiwxLjM1LDIuNjIuOSw0Ljk1LDIuMTksNi45OCwzLjg5LDIuMDMsMS42OSwzLjc0LDMuNyw1LjEzLDYuMDNsLTUuMjgsMy4wOWMtMS41OS0yLjc5LTMuNy00Ljk1LTYuMzMtNi40OC0yLjYzLTEuNTMtNS42My0yLjI5LTkuMDItMi4yOS01LjQ1LDAtOS44MywxLjk0LTEzLjE1LDUuODMtMy4zMiwzLjg5LTQuOTgsOC45NS00Ljk4LDE1LjJzMS42NiwxMS4zMSw0Ljk4LDE1LjJjMy4zMiwzLjg5LDcuNzEsNS44MywxMy4xNSw1LjgzLDMuMzksMCw2LjM5LS43OCw5LjAyLTIuMzQsMi42Mi0xLjU2LDQuNzMtMy43LDYuMzMtNi40M1oiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNNDEzLjk3LDI2MC42M2M2LjA0LDAsMTAuNzMsMS45NCwxNC4wNSw1LjgzLDMuMzIsMy44OSw0Ljk4LDkuMjUsNC45OCwxNi4wOXYzMC4yaC01Ljg4di0zMC4yYzAtMTAuOS00LjUyLTE2LjM0LTEzLjU1LTE2LjM0LTQuMTIsMC03Ljc5LDEuNjMtMTEuMDEsNC44OC0zLjIyLDMuMjYtNC44Myw3LjA4LTQuODMsMTEuNDZ2MzAuMmgtNS44OHYtNzMuMTVoNS44OHYzMC4yYzEuODYtMi44Niw0LjIyLTUuMSw3LjA4LTYuNzMsMi44Ni0xLjYzLDUuOTEtMi40NCw5LjE3LTIuNDRaIiBmaWxsPSIjZmZmZmZmIi8+PC9nPjxyZWN0IHg9IjI4Ljk4IiB5PSIyNDYuMTciIHdpZHRoPSI4MTQuNjQiIGhlaWdodD0iOS4yIiBmaWxsPSIjMmM4NzUzIi8+PC9nPjwvc3ZnPg==" alt="Arrowhead Research" width="120" height="18"></span></a>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="./#why">Why present</a>
+      <a href="./#tracks">Ways to present</a>
+      <a href="./build-sprint/">Build sprint</a>
+      <a href="./#recap">2026 recap</a>
+      <a href="./#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="nav-apply">Apply to present</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-bars" aria-hidden="true"></span><span class="menu-text">Menu</span></button>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-media">
+    <img src="./assets/photos/demo-floor-2026.webp" srcset="./assets/photos/demo-floor-2026-800.webp 800w, ./assets/photos/demo-floor-2026.webp 1600w" sizes="(max-width: 900px) 100vw, 55vw" width="1600" height="900" alt="A presenter walks two attendees through a drone fire-control prototype at Moonshot Rodeo 2026" fetchpriority="high" decoding="async">
+  </div>
+  <div class="wrap hero-inner">
+    <p class="kicker"><span class="pulse" aria-hidden="true"></span>Applications open · Moonshot Rodeo 2027</p>
+    <h1 id="hero-title" class="hero-title">Moonshot Rodeo<span class="tm">™</span><span class="hero-sub">The prototype showcase for military and intelligence community builders.</span></h1>
+    <p class="hero-lede">Bring the hardware, software, or field-tested fix you built to solve a hard problem. Present it to experts in engineering, research, and industry, and get direct technical feedback. Presentations are eight minutes long. We’ll help you prepare and present.</p>
+    <ul class="hero-meta" aria-label="Event details">
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><time datetime="2027-02-04">Thursday, February 4, 2027</time></li>
+      <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="#venue">3625 Potomac Avenue, Alexandria, VA 22305</a></li>
+    </ul>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="hero-apply">Apply to present <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost btn-lg" href="#recap">See the 2026 presentations</a>
+    </div>
+    <div class="countdown" data-countdown="2027-02-04T09:00:00-05:00" aria-live="polite">
+      <div><strong data-unit="days">—</strong><span>days</span></div>
+      <div><strong data-unit="hours">—</strong><span>hours</span></div>
+      <div><strong data-unit="minutes">—</strong><span>minutes</span></div>
+      <p class="countdown-label">until presentation day</p>
+    </div>
+    <section class="hero-partners" aria-labelledby="hero-partners-title">
+      <h2 class="label" id="hero-partners-title">Partners</h2>
+      <div class="hero-partner-grid">
+        <a href="https://dcarea.vt.edu/veterans-center.html" target="_blank" rel="noopener"><img class="boeing-center-logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjYuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjUzIDI2MyA0OTQgNzQiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtmaWxsOiM4NjFGNDE7fQoJLnN0MXtmaWxsOiNFNDc1MjU7fQo8L3N0eWxlPgo8Zz4KCTxnPgoJCTxnPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjI4LjAzOSwyODguODg2di0xNy45OTVoNC4zMjRjMy4wNzQsMCw1LjA0OSwxLjI3NCw1LjA0OSw0LjE3NHYxLjEwMWMwLDEuMzk4LTAuNywyLjMyNC0xLjg5OSwyLjgyNAoJCQkJYzEuNzUsMC41MjQsMi41NzQsMS42NzQsMi41NzQsMy41MjN2Mi4wMjRjMCwyLjk3NS0yLjAyNCw0LjM0OS01LjE5OCw0LjM0OUgyMjguMDM5eiBNMjMwLjg2NCwyNzMuMTY1djUuMTIzaDEuNDk5CgkJCQljMS40NzUsMCwyLjE5OS0wLjc0OSwyLjE5OS0yLjIyNHYtMC42MDFjMC0xLjU3NC0wLjY5OS0yLjI5OS0yLjE5OS0yLjI5OUgyMzAuODY0eiBNMjMwLjg2NCwyODAuNDM4djYuMTc0aDIuMDI0CgkJCQljMS40NDksMCwyLjM0OS0wLjgwMSwyLjM0OS0yLjV2LTEuNDc1YzAtMS41MjQtMC44OTktMi4xOTktMi4zNDktMi4xOTlIMjMwLjg2NHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI1MC4zODYsMjc0Ljc5djEwLjE5N2MwLDIuNjI0LTIuMDI0LDQuMTQ4LTUuMzQ5LDQuMTQ4cy01LjMyNC0xLjUyNC01LjMyNC00LjE0OFYyNzQuNzkKCQkJCWMwLTIuNjI1LDItNC4xNDksNS4zMjQtNC4xNDlTMjUwLjM4NiwyNzIuMTY1LDI1MC4zODYsMjc0Ljc5eiBNMjQyLjUzOCwyNzUuNDE1djguOTQ3YzAsMS42NDksMC44LDIuMzI0LDIuNSwyLjMyNAoJCQkJYzEuNjk5LDAsMi40OTktMC42NzUsMi40OTktMi4zMjR2LTguOTQ3YzAtMS42NS0wLjgtMi4zMjQtMi40OTktMi4zMjRDMjQzLjMzOCwyNzMuMDkxLDI0Mi41MzgsMjczLjc2NSwyNDIuNTM4LDI3NS40MTV6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjEuNTg3LDI4OC44ODZoLTguODk4di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDczdjUuMDk4aDQuNjc0djIuNDI2aC00LjY3NHY1LjYyM2g2LjA3M1YyODguODg2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjYzLjI4OSwyODguODg2di0xNy45OTVoMi44MjR2MTcuOTk1SDI2My4yODl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjguNTg4LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU1djE3Ljk5NWgtMi4zMjVsLTUuNTQ5LTExLjEyMQoJCQkJbC0wLjYtMS41MjVsMC4wNSwxLjQyNXYxMS4yMjJIMjY4LjU4OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5MC42MzYsMjg4Ljg4NmwtMC41NS0xYy0wLjc3NSwwLjgyNi0yLDEuMjUtMy40OTksMS4yNWMtMi45MjUsMC00Ljc0OS0xLjQyNC00Ljc0OS0zLjg5OFYyNzQuNTQKCQkJCWMwLTIuNDc1LDIuMDI0LTMuODk5LDUuMjI0LTMuODk5YzMuMDc0LDAsNS4wNDksMS40MjUsNS4wNDksMy44OTl2Mi44NWgtMi42OTl2LTIuMzI1YzAtMS4zNS0wLjktMS45NzQtMi4zNS0xLjk3NAoJCQkJYy0xLjY0OSwwLTIuMzk5LDAuNjI0LTIuMzk5LDEuOTc0djkuNTczYzAsMS40MjQsMC43NSwyLjA0OSwyLjM5OSwyLjA0OWMxLjQ0OSwwLDIuMzUtMC42MjUsMi4zNS0yLjA0OXYtMi41NzRoLTIuMzV2LTIuNDI1CgkJCQloNS4wNDl2OS4yNDdIMjkwLjYzNnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMwMi43MTIsMjg2LjY4NmMxLjM1LDAsMi4yMjQtMC41NzQsMi4yMjQtMS45NzV2LTIuMzI0aDIuNjc1djIuODVjMCwyLjQ3NS0xLjk3NSwzLjg5OC01LjA3NCwzLjg5OAoJCQkJYy0yLjk5OSwwLTQuODk4LTEuNDI0LTQuODk4LTMuODk4VjI3NC41NGMwLTIuNDc1LDEuOTQ5LTMuODk5LDUuMDc0LTMuODk5YzIuOTk5LDAsNC44OTgsMS40MjUsNC44OTgsMy44OTl2Mi44NWgtMi42NzV2LTIuMzI1CgkJCQljMC0xLjM1LTAuODc0LTEuOTc0LTIuMjI0LTEuOTc0Yy0xLjUyNSwwLTIuMjUsMC42MjQtMi4yNSwxLjk3NHY5LjY0N0MzMDAuNDYyLDI4Ni4xMTIsMzAxLjE4NiwyODYuNjg2LDMwMi43MTIsMjg2LjY4NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMxOC41ODYsMjg4Ljg4NmgtOC44OTh2LTE3Ljk5NWg4Ljg5OHYyLjQyNWgtNi4wNzR2NS4wOThoNC42NzR2Mi40MjZoLTQuNjc0djUuNjIzaDYuMDc0VjI4OC44ODZ6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMjAuMjg3LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU0OXYxNy45OTVoLTIuMzI0bC01LjU0OS0xMS4xMjEKCQkJCWwtMC42LTEuNTI1bDAuMDUsMS40MjV2MTEuMjIySDMyMC4yODd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMzYuMTExLDI4OC44ODZ2LTE1LjU3aC0zLjY3NHYtMi40MjVoMTAuMTQ3djIuNDI1aC0zLjY0OXYxNS41N0gzMzYuMTExeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzUyLjY4NSwyODguODg2aC04Ljg5OHYtMTcuOTk1aDguODk4djIuNDI1aC02LjA3NHY1LjA5OGg0LjY3NHYyLjQyNmgtNC42NzR2NS42MjNoNi4wNzRWMjg4Ljg4NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1NC4zODYsMjg4Ljg4NnYtMTcuOTk1aDQuMjI1YzMuODIzLDAsNS4yNzMsMS44MjUsNS4yNzMsNC44OTl2MS45MjRjMCwyLjA3NC0wLjc3NSwzLjUyNC0yLjY5OSw0LjE0OAoJCQkJbDMuNzQ5LDcuMDIzaC0zLjFsLTMuMzQ5LTYuNjczaC0xLjI3NXY2LjY3M0gzNTQuMzg2eiBNMzU3LjIxMSwyNzMuMzE1djYuNDczaDEuNDc1YzEuNTUsMCwyLjM3NS0wLjc1LDIuMzc1LTIuNDk5di0xLjM1CgkJCQljMC0xLjgtMC44MjUtMi42MjQtMi4zNS0yLjYyNEgzNTcuMjExeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzY5LjQ2MSwyODguODg2di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDc0djUuODQ4aDQuNjc0djIuNDI1aC00LjY3NHY3LjI5OEgzNjkuNDYxeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzkwLjE1OSwyNzQuNzl2MTAuMTk3YzAsMi42MjQtMi4wMjQsNC4xNDgtNS4zNDksNC4xNDhzLTUuMzI0LTEuNTI0LTUuMzI0LTQuMTQ4VjI3NC43OQoJCQkJYzAtMi42MjUsMi00LjE0OSw1LjMyNC00LjE0OVMzOTAuMTU5LDI3Mi4xNjUsMzkwLjE1OSwyNzQuNzl6IE0zODIuMzEsMjc1LjQxNXY4Ljk0N2MwLDEuNjQ5LDAuOCwyLjMyNCwyLjUsMi4zMjQKCQkJCWMxLjY5OSwwLDIuNDk5LTAuNjc1LDIuNDk5LTIuMzI0di04Ljk0N2MwLTEuNjUtMC44LTIuMzI0LTIuNDk5LTIuMzI0QzM4My4xMSwyNzMuMDkxLDM4Mi4zMSwyNzMuNzY1LDM4Mi4zMSwyNzUuNDE1eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzkyLjQ2MSwyODguODg2di0xNy45OTVoNC4yMjVjMy44MjMsMCw1LjI3MywxLjgyNSw1LjI3Myw0Ljg5OXYxLjkyNGMwLDIuMDc0LTAuNzc1LDMuNTI0LTIuNjk5LDQuMTQ4CgkJCQlsMy43NDksNy4wMjNoLTMuMWwtMy4zNDktNi42NzNoLTEuMjc1djYuNjczSDM5Mi40NjF6IE0zOTUuMjg1LDI3My4zMTV2Ni40NzNoMS40NzVjMS41NSwwLDIuMzc1LTAuNzUsMi4zNzUtMi40OTl2LTEuMzUKCQkJCWMwLTEuOC0wLjgyNS0yLjYyNC0yLjM1LTIuNjI0SDM5NS4yODV6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MTcuOTA4LDI3MC44OTFsLTQuMjQ5LDE3Ljk5NWgtMy4wNWwtNC4yNDktMTcuOTk1aDIuOGwyLjk3NCwxMy45NDZsMi45NzUtMTMuOTQ2SDQxNy45MDh6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MjguMTA4LDI4OC44ODZoLTguODk4di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDc0djUuMDk4aDQuNjc0djIuNDI2aC00LjY3NHY1LjYyM2g2LjA3NFYyODguODg2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDMyLjgzNCwyODguODg2di0xNS41N2gtMy42NzR2LTIuNDI1aDEwLjE0N3YyLjQyNWgtMy42NDl2MTUuNTdINDMyLjgzNHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ0OS40MDgsMjg4Ljg4NmgtOC44OTh2LTE3Ljk5NWg4Ljg5OHYyLjQyNWgtNi4wNzR2NS4wOThoNC42NzR2Mi40MjZoLTQuNjc0djUuNjIzaDYuMDc0VjI4OC44ODZ6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NTEuMTA5LDI4OC44ODZ2LTE3Ljk5NWg0LjIyNWMzLjgyMywwLDUuMjczLDEuODI1LDUuMjczLDQuODk5djEuOTI0YzAsMi4wNzQtMC43NzUsMy41MjQtMi42OTksNC4xNDgKCQkJCWwzLjc0OSw3LjAyM2gtMy4xbC0zLjM0OS02LjY3M2gtMS4yNzV2Ni42NzNINDUxLjEwOXogTTQ1My45MzMsMjczLjMxNXY2LjQ3M2gxLjQ3NWMxLjU1LDAsMi4zNzUtMC43NSwyLjM3NS0yLjQ5OXYtMS4zNQoJCQkJYzAtMS44LTAuODI1LTIuNjI0LTIuMzUtMi42MjRINDUzLjkzM3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ2MS44MSwyODguODg2bDQuNDc0LTE3Ljk5NWgzLjMyNGw0LjQ0OSwxNy45OTVoLTIuODI0bC0wLjg3NS0zLjg5OGgtNC44NDlsLTAuODc1LDMuODk4SDQ2MS44MXoKCQkJCSBNNDY2LjA4NCwyODIuNDEzaDMuNjk5bC0xLjgyNC04LjI0OEw0NjYuMDg0LDI4Mi40MTN6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NzUuMDg0LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU0OXYxNy45OTVoLTIuMzI0bC01LjU0OS0xMS4xMjEKCQkJCWwtMC42LTEuNTI1bDAuMDUsMS40MjV2MTEuMjIySDQ3NS4wODR6Ii8+CgkJPC9nPgoJCTxnPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjMxLjY0NiwzMTIuMjQzdi0xNS41NzJoLTMuNjc0di0yLjQyNGgxMC4xNDd2Mi40MjRoLTMuNjQ5djE1LjU3MkgyMzEuNjQ2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjM5LjMyMSwzMTIuMjQzdi0xNy45OTZoNC4yMjVjMy44MjQsMCw1LjI3MywxLjgyNCw1LjI3Myw0Ljg5OHYxLjkyNWMwLDIuMDc1LTAuNzc0LDMuNTI0LTIuNjk5LDQuMTQ5CgkJCQlsMy43NDksNy4wMjNoLTMuMWwtMy4zNDktNi42NzRoLTEuMjc0djYuNjc0SDIzOS4zMjF6IE0yNDIuMTQ2LDI5Ni42NzF2Ni40NzVoMS40NzVjMS41NDksMCwyLjM3NC0wLjc1LDIuMzc0LTIuNXYtMS4zNQoJCQkJYzAtMS44LTAuODI1LTIuNjI1LTIuMzUtMi42MjVIMjQyLjE0NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI1MC4wMjIsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDgsMTcuOTk2aC0yLjgyNGwtMC44NzQtMy44OTloLTQuODVsLTAuODc0LDMuODk5SDI1MC4wMjJ6CgkJCQkgTTI1NC4yOTYsMzA1Ljc2OGgzLjY5OWwtMS44MjQtOC4yNDdMMjU0LjI5NiwzMDUuNzY4eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjYzLjI5NiwzMTIuMjQzdi0xNy45OTZoMi4zbDUuNTk5LDExLjE3MmwwLjU1LDEuMzVsLTAuMDUtMS4zOTl2LTExLjEyMmgyLjU1djE3Ljk5NmgtMi4zMjVsLTUuNTQ4LTExLjEyMwoJCQkJbC0wLjYwMS0xLjUyNGwwLjA1LDEuNDI1djExLjIyM0gyNjMuMjk2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjg2LjA0NCwzMDcuNzk0YzAsMy4zNS0xLjYyNSw0LjY5OS00LjU0OSw0LjY5OWgtMS4wNzVjLTIuNzQ5LDAtNC4yNzMtMS4wMjUtNC4yNzMtMy42NDl2LTIuMjI1aDIuNzI1CgkJCQl2MS40MjVjMCwxLjY5OSwwLjUyNCwyLjA0OSwxLjY0OSwyLjA0OWgwLjg3NWMxLjEyNCwwLDEuODc0LTAuMjI1LDEuODc0LTIuMTc0di0xLjNjMC0xLjA1LTAuMzk5LTEuNzc0LTEuNjk5LTIuMDc1bC0xLjg1LTAuNDQ5CgkJCQljLTIuMy0wLjU1LTMuMzUtMS42LTMuMzUtNC43MjV2LTEuMDIzYzAtMi44NzUsMS41NS00LjM1LDQuMzI0LTQuMzVoMC40MjVjMi43NDksMCw0LjQ0OSwxLjMyNCw0LjQ0OSwzLjY0OXYxLjg5OWgtMi43MjV2LTEuMjUKCQkJCWMwLTEuMzc1LTAuNTc1LTEuODk5LTEuNjc1LTEuODk5aC0wLjQyNWMtMS4xMjUsMC0xLjYsMC40NzYtMS42LDIuMTQ5djAuN2MwLDEuNTUsMC4yNSwxLjg5OSwxLjQ3NSwyLjIyNGwxLjY3NSwwLjQ1MQoJCQkJYzIuOTI0LDAuNzQ5LDMuNzQ5LDEuOTI0LDMuNzQ5LDQuODIzVjMwNy43OTR6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yODcuODQ1LDMxMi4yNDN2LTE3Ljk5NmgyLjgyNXYxNy45OTZIMjg3Ljg0NXoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5NS41NDUsMzEyLjI0M3YtMTUuNTcyaC0zLjY3NHYtMi40MjRoMTAuMTQ3djIuNDI0aC0zLjY0OXYxNS41NzJIMjk1LjU0NXoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMwMy4yMiwzMTIuMjQzdi0xNy45OTZoMi44MjR2MTcuOTk2SDMwMy4yMnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMxOS4wMTgsMjk4LjE0NXYxMC4xOThjMCwyLjYyNC0yLjAyNCw0LjE0OS01LjM0OSw0LjE0OXMtNS4zMjQtMS41MjUtNS4zMjQtNC4xNDl2LTEwLjE5OAoJCQkJYzAtMi42MjMsMi00LjE0OCw1LjMyNC00LjE0OFMzMTkuMDE4LDI5NS41MjIsMzE5LjAxOCwyOTguMTQ1eiBNMzExLjE3LDI5OC43N3Y4Ljk0OGMwLDEuNjQ5LDAuOCwyLjMyNCwyLjUsMi4zMjQKCQkJCWMxLjY5OSwwLDIuNDk5LTAuNjc1LDIuNDk5LTIuMzI0di04Ljk0OGMwLTEuNjQ4LTAuOC0yLjMyNC0yLjQ5OS0yLjMyNEMzMTEuOTY5LDI5Ni40NDYsMzExLjE3LDI5Ny4xMjIsMzExLjE3LDI5OC43N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMyMS4zMiwzMTIuMjQzdi0xNy45OTZoMi4zbDUuNTk5LDExLjE3MmwwLjU1LDEuMzVsLTAuMDUtMS4zOTl2LTExLjEyMmgyLjU0OXYxNy45OTZoLTIuMzI0bC01LjU0OS0xMS4xMjMKCQkJCWwtMC42LTEuNTI0bDAuMDUsMS40MjV2MTEuMjIzSDMyMS4zMnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMzNi44NDUsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDksMTcuOTk2aC0yLjgyNGwtMC44NzUtMy44OTloLTQuODQ5bC0wLjg3NSwzLjg5OUgzMzYuODQ1egoJCQkJIE0zNDEuMTE5LDMwNS43NjhoMy42OTlsLTEuODI0LTguMjQ3TDM0MS4xMTksMzA1Ljc2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1MC4xMTksMzEyLjI0M3YtMTcuOTk2aDIuM2w1LjU5OSwxMS4xNzJsMC41NSwxLjM1bC0wLjA1LTEuMzk5di0xMS4xMjJoMi41NDl2MTcuOTk2aC0yLjMyNAoJCQkJbC01LjU0OS0xMS4xMjNsLTAuNi0xLjUyNGwwLjA1LDEuNDI1djExLjIyM0gzNTAuMTE5eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzYzLjU0NCwyOTQuMjQ3aDQuNTQ5YzQuMjQ5LDAsNS44NzQsMi4wNDksNS44NzQsNS43OTl2Ni4zOThjMCwzLjk0OS0xLjY0OSw1Ljc5OS01Ljc5OSw1Ljc5OWgtNC42MjQKCQkJCVYyOTQuMjQ3eiBNMzY2LjM2OCwyOTYuNjk2djEzLjA5OGgxLjhjMS45NDksMCwzLjEyNC0xLjA1MSwzLjEyNC0zLjQ3NXYtNi4xNDhjMC0yLjQyNS0xLjEtMy40NzUtMy4xOTktMy40NzVIMzY2LjM2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM4NS43NDIsMzA2LjM5M2wtMy40NzQtNy4zNDhsMC4xLDEuODI0djExLjM3M2gtMi42NDl2LTE3Ljk5NmgyLjk5OWwzLjk5OSw4LjU5OGw0LjAyNC04LjU5OGgyLjk5OXYxNy45OTYKCQkJCWgtMi42NzRWMzAwLjg3bDAuMS0xLjc3NGwtMy40NzQsNy4yOThIMzg1Ljc0MnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM5Ni4yMTgsMzEyLjI0M3YtMTcuOTk2aDIuODI0djE3Ljk5NkgzOTYuMjE4eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDEwLjI2NiwzMTIuMjQzaC04LjgyM3YtMTcuOTk2aDIuODI1djE1LjU3MWg1Ljk5OFYzMTIuMjQzeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDExLjQxOSwzMTIuMjQzdi0xNy45OTZoMi44MjR2MTcuOTk2SDQxMS40MTl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MTkuMTE3LDMxMi4yNDN2LTE1LjU3MmgtMy42NzR2LTIuNDI0aDEwLjE0N3YyLjQyNGgtMy42NDl2MTUuNTcySDQxOS4xMTd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MjQuNzE4LDMxMi4yNDNsNC40NzQtMTcuOTk2aDMuMzI0bDQuNDQ5LDE3Ljk5NmgtMi44MjRsLTAuODc1LTMuODk5aC00Ljg0OWwtMC44NzUsMy44OTlINDI0LjcxOHoKCQkJCSBNNDI4Ljk5MiwzMDUuNzY4aDMuNjk5bC0xLjgyNC04LjI0N0w0MjguOTkyLDMwNS43Njh6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MzcuOTkzLDMxMi4yNDN2LTE3Ljk5Nmg0LjIyNWMzLjgyMywwLDUuMjczLDEuODI0LDUuMjczLDQuODk4djEuOTI1YzAsMi4wNzUtMC43NzUsMy41MjQtMi42OTksNC4xNDkKCQkJCWwzLjc0OSw3LjAyM2gtMy4xbC0zLjM0OS02LjY3NGgtMS4yNzV2Ni42NzRINDM3Ljk5M3ogTTQ0MC44MTcsMjk2LjY3MXY2LjQ3NWgxLjQ3NWMxLjU1LDAsMi4zNzUtMC43NSwyLjM3NS0yLjV2LTEuMzUKCQkJCWMwLTEuOC0wLjgyNS0yLjYyNS0yLjM1LTIuNjI1SDQ0MC44MTd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NTIuNjY3LDMxMi4yNDN2LTYuMzVsLTQuNDc0LTExLjY0NmgyLjk5OWwyLjg3NCw4LjYyM2wyLjg5OS04LjYyM2gyLjk0OWwtNC40MjQsMTEuNTcydjYuNDI0SDQ1Mi42Njd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NjQuNjY3LDMxMi4yNDN2LTE3Ljk5Nmg4Ljg5OHYyLjQyNGgtNi4wNzR2NS44NWg0LjY3NHYyLjQyNGgtNC42NzR2Ny4yOTlINDY0LjY2N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ3Mi43OTMsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDksMTcuOTk2aC0yLjgyNGwtMC44NzUtMy44OTloLTQuODQ5bC0wLjg3NSwzLjg5OUg0NzIuNzkzegoJCQkJIE00NzcuMDY2LDMwNS43NjhoMy42OTlsLTEuODI0LTguMjQ3TDQ3Ny4wNjYsMzA1Ljc2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ5Mi4wOSwzMDYuMzkzbC0zLjQ3NC03LjM0OGwwLjEsMS44MjR2MTEuMzczaC0yLjY0OXYtMTcuOTk2aDIuOTk5bDMuOTk5LDguNTk4bDQuMDI0LTguNTk4aDIuOTk5djE3Ljk5NgoJCQkJaC0yLjY3NFYzMDAuODdsMC4xLTEuNzc0bC0zLjQ3NCw3LjI5OEg0OTIuMDl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik01MDIuNTY3LDMxMi4yNDN2LTE3Ljk5NmgyLjgyNHYxNy45OTZINTAyLjU2N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTUxNi42MTQsMzEyLjI0M2gtOC44MjN2LTE3Ljk5NmgyLjgyNXYxNS41NzFoNS45OThWMzEyLjI0M3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTUxNy43NjYsMzEyLjI0M3YtMTcuOTk2aDIuODI0djE3Ljk5Nkg1MTcuNzY2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNTMxLjk2NCwzMTIuMjQzaC04Ljg5OHYtMTcuOTk2aDguODk4djIuNDI0aC02LjA3NHY1LjFoNC42NzR2Mi40MjRoLTQuNjc0djUuNjI0aDYuMDc0VjMxMi4yNDN6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik01NDIuOTg5LDMwNy43OTRjMCwzLjM1LTEuNjI1LDQuNjk5LTQuNTQ5LDQuNjk5aC0xLjA3NWMtMi43NDksMC00LjI3My0xLjAyNS00LjI3My0zLjY0OXYtMi4yMjVoMi43MjQKCQkJCXYxLjQyNWMwLDEuNjk5LDAuNTI1LDIuMDQ5LDEuNjQ5LDIuMDQ5aDAuODc1YzEuMTI1LDAsMS44NzUtMC4yMjUsMS44NzUtMi4xNzR2LTEuM2MwLTEuMDUtMC40LTEuNzc0LTEuNy0yLjA3NWwtMS44NS0wLjQ0OQoJCQkJYy0yLjI5OS0wLjU1LTMuMzQ5LTEuNi0zLjM0OS00LjcyNXYtMS4wMjNjMC0yLjg3NSwxLjU1LTQuMzUsNC4zMjQtNC4zNWgwLjQyNWMyLjc0OSwwLDQuNDQ4LDEuMzI0LDQuNDQ4LDMuNjQ5djEuODk5aC0yLjcyNAoJCQkJdi0xLjI1YzAtMS4zNzUtMC41NzUtMS44OTktMS42NzUtMS44OTloLTAuNDI1Yy0xLjEyNSwwLTEuNiwwLjQ3Ni0xLjYsMi4xNDl2MC43YzAsMS41NSwwLjI1LDEuODk5LDEuNDc1LDIuMjI0bDEuNjc1LDAuNDUxCgkJCQljMi45MjQsMC43NDksMy43NDksMS45MjQsMy43NDksNC44MjNWMzA3Ljc5NHoiLz4KCQk8L2c+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTEzNi4wNDUsMjY3LjExM2MtOC45NTYsMC0xNy4xOTEsNC45MDctMjEuNDUzLDEyLjc4NGwtNS4yNDgsOS42OTlsLTAuNjEsMS4xMjZsLTAuNTkxLDEuMDkzbC0xNS44NSwyOS4yOTYKCQkJbC0yNS44NzMtNDguMzZoMTEuNTA2bDkuMjY3LDE3LjIyOGw0Ljg2Myw5LjA0bDUuMDE5LTguOTU0bDkuNzA3LTE3LjMxNGg4LjM5M2MyLjAyNC0yLjI1Nyw0LjM5NS00LjE1NSw3LjAwMy01LjYzOGgtMTguNjk4CgkJCWwtMTEuMzIzLDIwLjE5NWwtMTAuODYyLTIwLjE5NUg1Ny4wMTFsMzUuMjU2LDY1Ljg5NWwxOS42MjYtMzYuMjcybDMuMjUzLTYuMDE1bDAuNjEtMS4xMjZsMy43NzQtNi45NzYKCQkJYzAuMjA1LTAuMzc5LDAuNDIzLTAuNzUsMC42NTItMS4xMTNjMi41MTktMy45NzksNi40MTQtNi44MzEsMTAuODY5LTguMDdjMS4yMTUtMC4zMzcsMi40NzEtMC41NTUsMy43NTEtMC42NDIKCQkJYzAuNDI4LTAuMDI5LDAuODU4LTAuMDQ0LDEuMjktMC4wNDRoNTEuMzc2bC01LjE4Nyw5LjY2OGgtMjMuNzc0bC0xLjU5MywyLjk4OWwtMjEuOTk0LDQxLjMyN2gtMTEuNjYzbDE5LjI5MS0zNS44MjdsNC40NzQtOC4zMTIKCQkJaC0yMy4xNDhjLTEuMzIyLDIuMDktMy4yMTQsNS42NC0zLjIxNCw1LjY0aDE2LjkyNGwtMjMuNzY2LDQ0LjEzN2gyNC40ODdsMjMuNTg5LTQ0LjMxNmgyMy43NTlsMTEuMjM3LTIwLjk0NEgxMzYuMDQ1eiIvPgoJCTxyZWN0IHg9IjIxMS4zNDQiIHk9IjI2Ni45OTIiIGNsYXNzPSJzdDEiIHdpZHRoPSIxLjg4MiIgaGVpZ2h0PSI2NS45MTgiLz4KCQk8Zz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSIzMDkuMDM2LDMxOS40ODkgMzA5LjAzNiwzMTcuNTA2IDMxNy43MDgsMzE3LjUwNiAzMTcuNzA4LDMxOS40ODkgMzE0LjQwOCwzMTkuNDg5IDMxNC40MDgsMzI4Ljc0NyAKCQkJCTMxMi4zNDUsMzI4Ljc0NyAzMTIuMzQ1LDMxOS40ODkgCQkJIi8+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iMzI2LjY0NSwzMjguNzQ4IDMxOS40MzIsMzI4Ljc0OCAzMTkuNDMyLDMxNy41MTQgMzI2LjY0NSwzMTcuNTE0IDMyNi42NDUsMzE5LjQ4IDMyMS40ODYsMzE5LjQ4IAoJCQkJMzIxLjQ4NiwzMjIuMSAzMjUuNjczLDMyMi4xIDMyNS42NzMsMzI0LjA2NyAzMjEuNDg2LDMyNC4wNjcgMzIxLjQ4NiwzMjYuNzc5IDMyNi42NDUsMzI2Ljc3OSAJCQkiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTMzMC4wNTYsMzIzLjEyN2MwLDAuNTA3LDAuMDk4LDAuOTg1LDAuMjk0LDEuNDMxYzAuMTk2LDAuNDQ3LDAuNDYyLDAuODM2LDAuOCwxLjE2OQoJCQkJYzAuMzM2LDAuMzMxLDAuNzI5LDAuNTk0LDEuMTc2LDAuNzg3YzAuNDQ1LDAuMTk1LDAuOTIyLDAuMjkxLDEuNDMxLDAuMjkxYzAuMzkxLDAsMC43NjItMC4wNiwxLjEwOS0wLjE3NgoJCQkJYzAuMzQ3LTAuMTE4LDAuNjcxLTAuMjgsMC45NjctMC40ODJjMC4xMTYtMC4wNzUsMC4yNC0wLjEzMywwLjM3My0wLjE3NWMwLjEzNC0wLjA0MiwwLjI3My0wLjA2MiwwLjQyLTAuMDYyCgkJCQljMC4yMzQsMCwwLjQzNCwwLjAzOCwwLjYsMC4xMTVjMC4xNjQsMC4wNzUsMC4zMTgsMC4xOCwwLjQ1OCwwLjMxNmwwLjQ3OCwwLjQ3OGMtMC4yOTMsMC4zMTQtMC42MDksMC41OTYtMC45NDcsMC44NDcKCQkJCWMtMC4zNDIsMC4yNTEtMC42OTgsMC40NjUtMS4wNzEsMC42NDRjLTAuMzc1LDAuMTc2LTAuNzYyLDAuMzEzLTEuMTYyLDAuNDA3cy0wLjgwNywwLjE0Mi0xLjIyNSwwLjE0MgoJCQkJYy0wLjc5NCwwLTEuNTQyLTAuMTUxLTIuMjQtMC40NTFjLTAuNjk4LTAuMzAyLTEuMzA3LTAuNzExLTEuODMxLTEuMjI5Yy0wLjUyMi0wLjUxNi0wLjkzNC0xLjEyMi0xLjIzNC0xLjgxOAoJCQkJYy0wLjMtMC42OTQtMC40NTEtMS40NC0wLjQ1MS0yLjIzNGMwLTAuNTI3LDAuMDY3LTEuMDM2LDAuMjA0LTEuNTI1YzAuMTM2LTAuNDg3LDAuMzMxLTAuOTQzLDAuNTgtMS4zNjcKCQkJCWMwLjI1MS0wLjQyNCwwLjU1MS0wLjgxMSwwLjkwMi0xLjE2YzAuMzUxLTAuMzUxLDAuNzQtMC42NDksMS4xNjMtMC44OThjMC40MjctMC4yNDksMC44ODUtMC40NCwxLjM3Ni0wLjU3NgoJCQkJYzAuNDkzLTAuMTM2LDEuMDAyLTAuMjA0LDEuNTMxLTAuMjA0YzAuNDE4LDAsMC44MjUsMC4wNDcsMS4yMjUsMC4xNGMwLjQsMC4wOTUsMC43ODcsMC4yMzEsMS4xNjIsMC40MDcKCQkJCWMwLjM3MywwLjE4LDAuNzI5LDAuMzkzLDEuMDcxLDAuNjQ0YzAuMzM4LDAuMjUxLDAuNjU0LDAuNTMzLDAuOTQ3LDAuODQ3bC0wLjQ3OCwwLjQ3OGMtMC4xMzYsMC4xMzYtMC4yOTEsMC4yNDQtMC40NjcsMC4zMjUKCQkJCWMtMC4xNzUsMC4wODItMC4zNzMsMC4xMjItMC41OTEsMC4xMjJjLTAuMjg3LDAtMC41NTEtMC4wODQtMC43OTMtMC4yNTFjLTAuMzAyLTAuMjA0LTAuNjI3LTAuMzY0LTAuOTc0LTAuNDc4CgkJCQljLTAuMzQ5LTAuMTE1LTAuNzE2LTAuMTczLTEuMTAyLTAuMTczYy0wLjUwOSwwLTAuOTg1LDAuMDk2LTEuNDMxLDAuMjkxYy0wLjQ0NywwLjE5My0wLjg0LDAuNDU2LTEuMTc2LDAuNzg3CgkJCQljLTAuMzM4LDAuMzMxLTAuNjA0LDAuNzItMC44LDEuMTYzQzMzMC4xNTUsMzIyLjE0NSwzMzAuMDU2LDMyMi42MTksMzMwLjA1NiwzMjMuMTI3Ii8+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iMzUwLjA1OSwzMjguNzQ4IDM0Ny45OTgsMzI4Ljc0OCAzNDcuOTk4LDMyNC4wOTEgMzQyLjQ3OSwzMjQuMDkxIDM0Mi40NzksMzI4Ljc0OCAzNDAuNDI1LDMyOC43NDggCgkJCQkzNDAuNDI1LDMxNy41MTQgMzQyLjQ3OSwzMTcuNTE0IDM0Mi40NzksMzIyLjEyNCAzNDcuOTk4LDMyMi4xMjQgMzQ3Ljk5OCwzMTcuNTE0IDM1MC4wNTksMzE3LjUxNCAJCQkiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIzNC4wNTksMzI1LjMzOGMwLDAsMS4wMTMtMi4zMjUsMS41MTYtMy40ODFjMC41MDUtMS4xNTQsMS4wMTQtMi4zMTQsMS41MjUtMy40ODEKCQkJCWMwLjExNS0wLjI2NSwwLjI5NS0wLjQ3NiwwLjUzOC0wLjYzMWMwLjI0NC0wLjE1MywwLjUxMS0wLjIzMSwwLjgwNC0wLjIzMWgxLjI3OGwtNC45MDEsMTEuMjM0aC0xLjg2NWwtNC45MDEtMTEuMjM0aDEuMjcxCgkJCQljMC4xNDIsMCwwLjI4MiwwLjAyMiwwLjQyLDAuMDYyYzAuMTM4LDAuMDQ0LDAuMjY3LDAuMTA0LDAuMzg3LDAuMTgyYzAuMTIsMC4wNzgsMC4yMjcsMC4xNjksMC4zMjIsMC4yNzUKCQkJCWMwLjA5NSwwLjEwNCwwLjE2NywwLjIyLDAuMjIsMC4zNDRsMy4wMzQsNi45NTVsMC4xNzgsMC40MDdMMjM0LjA1OSwzMjUuMzM4eiIvPgoJCQk8cmVjdCB4PSIyNDEuNDQ1IiB5PSIzMTcuNTEzIiBjbGFzcz0ic3QxIiB3aWR0aD0iMi4wNjEiIGhlaWdodD0iMTEuMjM0Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0yNjYuNTk0LDMyMi43MzV2NC43MTJjLTAuMjgyLDAuMjgyLTAuNTg3LDAuNTE0LTAuOTE2LDAuNjk4Yy0wLjMzMSwwLjE4Mi0wLjY3NCwwLjMyNy0xLjAzNiwwLjQzNQoJCQkJYy0wLjM2LDAuMTA3LTAuNzM2LDAuMTgtMS4xMjUsMC4yMThjLTAuMzg5LDAuMDQtMC43ODIsMC4wNi0xLjE4LDAuMDZjLTAuNzk0LDAtMS41MzgtMC4xNTEtMi4yMzQtMC40NTEKCQkJCWMtMC42OTQtMC4zLTEuMzAzLTAuNzExLTEuODI3LTEuMjI3Yy0wLjUyMi0wLjUxNi0wLjkzMy0xLjEyMy0xLjIzNC0xLjgxOGMtMC4zLTAuNjk2LTAuNDUxLTEuNDQyLTAuNDUxLTIuMjM2CgkJCQljMC0wLjUyNywwLjA2OS0xLjAzNCwwLjIwNC0xLjUyNWMwLjEzNi0wLjQ4NywwLjMzMS0wLjk0MywwLjU4Mi0xLjM2N2MwLjI0OS0wLjQyNCwwLjU1MS0wLjgwOSwwLjktMS4xNgoJCQkJYzAuMzUxLTAuMzUxLDAuNzQtMC42NDksMS4xNjUtMC44OThjMC40MjUtMC4yNDksMC44ODQtMC40NCwxLjM3MS0wLjU3NmMwLjQ4OS0wLjEzNSwwLjk5OC0wLjIwNCwxLjUyNS0wLjIwNAoJCQkJYzAuNDE4LDAsMC44MjksMC4wNDcsMS4yMzEsMC4xNDJjMC40MDQsMC4wOTMsMC43OTEsMC4yMjksMS4xNjIsMC40MDdjMC4zNzEsMC4xNzgsMC43MjUsMC4zOTMsMS4wNjUsMC42NDQKCQkJCWMwLjM0LDAuMjQ5LDAuNjU2LDAuNTMzLDAuOTQ5LDAuODQ3bC0wLjQ3MSwwLjQ3NmMtMC4xNDUsMC4xNTMtMC4zMDQsMC4yNjUtMC40NzQsMC4zMzhjLTAuMTY5LDAuMDczLTAuMzY0LDAuMTA5LTAuNTg0LDAuMTA5CgkJCQljLTAuMjkzLDAtMC41NTgtMC4wODQtMC44LTAuMjUxYy0wLjI5OC0wLjIwNC0wLjYyMi0wLjM2NC0wLjk2Ny0wLjQ3OGMtMC4zNDktMC4xMTUtMC43MTgtMC4xNzMtMS4xMTEtMC4xNzMKCQkJCWMtMC41MDIsMC0wLjk3NiwwLjA5Ni0xLjQyNSwwLjI5MWMtMC40NTEsMC4xOTMtMC44NDIsMC40NTYtMS4xNzYsMC43ODdjLTAuMzM2LDAuMzMzLTAuNjAyLDAuNzIyLTAuNzk2LDEuMTY1CgkJCQljLTAuMTk2LDAuNDQ0LTAuMjk0LDAuOTItMC4yOTQsMS40MjVjMCwwLjUxOCwwLjEwMiwxLDAuMzA1LDEuNDQ3YzAuMjA0LDAuNDQ3LDAuNDgsMC44MzYsMC44MjMsMS4xNjkKCQkJCWMwLjM0NSwwLjMzMSwwLjc0NSwwLjU5MSwxLjIwMywwLjc4YzAuNDU4LDAuMTg5LDAuOTM2LDAuMjgyLDEuNDM4LDAuMjgyYzAuMjQ1LTAuMDA1LDAuNDk0LTAuMDI1LDAuNzQ1LTAuMDYyCgkJCQljMC4yMTUtMC4wMzEsMC40NDQtMC4wODIsMC42OTEtMC4xNDljMC4yNDQtMC4wNjksMC40NzEtMC4xNjUsMC42NzMtMC4yOTF2LTEuNTgzYy0wLjIxOC0wLjAwNS0wLjQzNC0wLjAwOS0wLjY0Ny0wLjAxMwoJCQkJYy0wLjIxMS0wLjAwMi0wLjM5OC0wLjA0Mi0wLjU2NC0wLjEyYy0wLjE2NS0wLjA3OC0wLjI5Ni0wLjIxMS0wLjM5NC0wLjM5NmMtMC4xLTAuMTg1LTAuMTQ5LTAuNDYyLTAuMTQ5LTAuODI3di0wLjYyN0gyNjYuNTk0egoJCQkJIi8+CgkJCTxyZWN0IHg9IjI2OS45MTMiIHk9IjMxNy41MTMiIGNsYXNzPSJzdDEiIHdpZHRoPSIyLjA2MSIgaGVpZ2h0PSIxMS4yMzQiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI3Ny40MjIsMzIwLjM0NHY4LjQwNGgtMi4wNTR2LTExLjIzNGgxLjgxMWMwLjI1MSwwLDAuNDczLDAuMDM2LDAuNjY0LDAuMTA5CgkJCQljMC4xOTEsMC4wNzQsMC4zNCwwLjE4NSwwLjQ1MSwwLjMzOGMwLjc4NCwxLjExMyw0Ljk5NCw3LjA2NCw0Ljk5NCw3LjA2NHYtNy41MTFoMi4wNTJ2MTEuMjM0aC0xLjkwM0wyNzcuNDIyLDMyMC4zNDR6Ii8+CgkJCTxyZWN0IHg9IjI4OC43MzIiIHk9IjMxNy41MTMiIGNsYXNzPSJzdDEiIHdpZHRoPSIyLjA2MSIgaGVpZ2h0PSIxMS4yMzQiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI5OS4yODUsMzE3LjUxNGgtMS44NThsLTQuOTA4LDExLjIzNGgxLjI3OGMwLjE0MiwwLDAuMjgyLTAuMDIyLDAuNDItMC4wNjQKCQkJCWMwLjEzOC0wLjA0MiwwLjI2Ny0wLjEsMC4zODktMC4xNzZjMC4xMi0wLjA3NiwwLjIyNS0wLjE2NSwwLjMyLTAuMjcxYzAuMDk1LTAuMTA0LDAuMTY3LTAuMjIsMC4yMi0wLjM0NWwwLjY1OC0xLjUyaDAuMDAyCgkJCQlsMS4xODctMi43MzRoMC4wMTFsMS4zNTMtMy4xMzlsMS42NDMsMy44MTJoLTAuOTM0Yy0wLjY5OCwwLTEuMzI5LDAuNDE0LTEuNjA3LDEuMDU0bC0wLjQzOCwxLjAwN2gzLjg4OGwwLjY2NSwxLjUyCgkJCQljMC4xMjIsMC4yNjcsMC4zLDAuNDc2LDAuNTQyLDAuNjI5YzAuMjQsMC4xNTEsMC41MDUsMC4yMjcsMC44LDAuMjI3aDEuMjc4TDI5OS4yODUsMzE3LjUxNHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI0OC45NTMsMzI4Ljc0NmgtMi4wNTR2LTExLjIzM2g0LjIxN2MwLjU0NCwwLDEuMDM0LDAuMTAyLDEuNDc2LDAuMzA3YzAuNDQyLDAuMjAyLDAuODIsMC40NzMsMS4xMzMsMC44MTEKCQkJCWMwLjMxNCwwLjMzNiwwLjU1OCwwLjcyLDAuNzI5LDEuMTQ3YzAuMTczLDAuNDI5LDAuMjU4LDAuODcxLDAuMjU4LDEuMzI1YzAsMC4zMjktMC4wNDQsMC42NTEtMC4xMzEsMC45NjUKCQkJCWMtMC4wOTEsMC4zMTMtMC4yMjIsMC42MDktMC4zOTMsMC44ODVjLTAuMTczLDAuMjc2LTAuMzg1LDAuNTMxLTAuNjM0LDAuNzY0Yy0wLjI1MywwLjIzMy0wLjUzOCwwLjQzMS0wLjg2MiwwLjU5MQoJCQkJYzAuNTQ3LDAuNzQ5LDEuMDk0LDEuNDg5LDEuNjM2LDIuMjIzYzAuNTQ0LDAuNzM0LDEuMDkzLDEuNDcyLDEuNjQ3LDIuMjE0aC0xLjYwN2MtMC4xMDksMC0wLjIzOC0wLjAyNC0wLjM4NC0wLjA3MQoJCQkJYy0wLjE0Ny0wLjA0Ny0wLjMtMC4xMjItMC40NTgtMC4yMjRjLTAuMTYtMC4xMDItMC4zMjUtMC4yMzMtMC40OTQtMC4zOTZjLTAuMTcxLTAuMTYtMC4zMzYtMC4zNi0wLjQ5OC0wLjU5NGwtMi4wNDUtMi43NgoJCQkJaC0xLjUzNlYzMjguNzQ2eiBNMjUxLjE3OCwzMjIuNjRjMC4xOTgsMCwwLjM4Ny0wLjA0MiwwLjU2Ny0wLjEyNWMwLjE4Mi0wLjA4NCwwLjMzOC0wLjE5NiwwLjQ3MS0wLjMzNgoJCQkJYzAuMTM1LTAuMTQyLDAuMjQtMC4zMDQsMC4zMTgtMC40ODljMC4wNzgtMC4xODUsMC4xMTgtMC4zNzgsMC4xMTgtMC41NzZjMC0wLjIwNS0wLjA0LTAuNC0wLjExOC0wLjU4NQoJCQkJYy0wLjA3OC0wLjE4NS0wLjE4NC0wLjM0OS0wLjMxOC0wLjQ4OWMtMC4xMzMtMC4xNDItMC4yODktMC4yNTQtMC40NzEtMC4zMzhjLTAuMTgtMC4wODQtMC4zNjktMC4xMjUtMC41NjctMC4xMjVoLTIuMjI1djMuMDY1CgkJCQlIMjUxLjE3OHoiLz4KCQkJPGc+CgkJCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMzUyLjEyMywzMjYuNjg1YzAuNTcsMCwxLjAzNSwwLjQ2NSwxLjAzNSwxLjAzNWMwLDAuNTczLTAuNDY1LDEuMDM1LTEuMDM1LDEuMDM1CgkJCQkJYy0wLjU3MiwwLTEuMDM0LTAuNDYyLTEuMDM0LTEuMDM1QzM1MS4wODksMzI3LjE1LDM1MS41NTEsMzI2LjY4NSwzNTIuMTIzLDMyNi42ODV6IE0zNTIuMTIzLDMyOC42MzgKCQkJCQljMC41MDUsMCwwLjkxOC0wLjQwOCwwLjkxOC0wLjkxOGMwLTAuNTA4LTAuNDEzLTAuOTE4LTAuOTE4LTAuOTE4Yy0wLjUxLDAtMC45MjEsMC40MS0wLjkyMSwwLjkxOAoJCQkJCUMzNTEuMjAyLDMyOC4yMywzNTEuNjEzLDMyOC42MzgsMzUyLjEyMywzMjguNjM4eiBNMzUyLjI5NSwzMjcuODA4bDAuMjYyLDAuMzg4YzAuMDE2LDAuMDM0LTAuMDAzLDAuMDQ1LTAuMDM1LDAuMDQ1aC0wLjEzNAoJCQkJCWMtMC4wMjgsMC0wLjA0NS0wLjAwOS0wLjA2Mi0wLjAzNGwtMC4yNTEtMC4zODJoLTAuMTJ2MC4zODJjMCwwLjAyNS0wLjAwOSwwLjAzNC0wLjAzNiwwLjAzNGgtMC4xNDMKCQkJCQljLTAuMDMxLDAtMC4wMzktMC4wMDktMC4wMzktMC4wMzR2LTAuOTc1YzAtMC4wMjUsMC4wMTItMC4wMzQsMC4wMzktMC4wMzRoMC4zNjhjMC4xNzQsMCwwLjM3MywwLjA2OCwwLjM3MywwLjMxMwoJCQkJCUMzNTIuNTE2LDMyNy42OCwzNTIuNDE3LDMyNy43NjgsMzUyLjI5NSwzMjcuODA4eiBNMzUyLjE0LDMyNy42NDZjMC4xMTQsMCwwLjE2NS0wLjA0MywwLjE2NS0wLjEzNAoJCQkJCWMwLTAuMDk0LTAuMDU0LTAuMTMzLTAuMTY4LTAuMTMzaC0wLjE4MnYwLjI2OEgzNTIuMTR6Ii8+CgkJCTwvZz4KCQk8L2c+Cgk8L2c+CjwvZz4KPC9zdmc+Cg==" alt="Boeing Center for Veteran Transition and Military Families" width="494" height="74"></a>
+        <a href="https://www.buildmo.com/" target="_blank" rel="noopener"><img src="./assets/partners/buildmo-logo.png" alt="Building Momentum (BuildMo)" width="369" height="66"></a>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section class="facts" aria-label="Moonshot Rodeo at a glance">
+  <div class="wrap facts-grid">
+    <div><span class="label">Ways to present</span><strong>3 tracks, one stage</strong></div>
+    <div><span class="label">Optional build sprint</span><strong>Jan 25 – Feb 3, 2027</strong></div>
+    <div><span class="label">Format</span><strong>Eight-minute showcase presentations</strong></div>
+  </div>
+</section>
+
+<section class="section" id="why" aria-labelledby="why-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why present</p>
+      <h2 id="why-title">Engineering informed by operational experience.</h2>
+      <p class="section-intro">Moonshot Rodeo brings nontraditional military and intelligence community technical talent into the same room as experts from defense, academia, industry, venture, and policy.</p>
+    </div>
+    <div class="benefit-grid">
+      <article class="benefit reveal">
+        <span class="benefit-num" aria-hidden="true">01</span>
+        <h3>Get expert technical feedback</h3>
+        <p>A panel of experts in engineering, research, and industry questions your approach and gives structured feedback on your work.</p>
+      </article>
+      <article class="benefit reveal">
+        <span class="benefit-num" aria-hidden="true">02</span>
+        <h3>Present your design decisions</h3>
+        <p>Explain how your prototype or field solution works, the tradeoffs you made, and why it matters operationally.</p>
+      </article>
+      <article class="benefit reveal">
+        <span class="benefit-num" aria-hidden="true">03</span>
+        <h3>Meet builders, mentors, and experts</h3>
+        <p>There are no winners or rankings. It’s a chance to network across defense, academia, industry, venture, and policy.</p>
+      </article>
+      <article class="benefit reveal">
+        <span class="benefit-num" aria-hidden="true">04</span>
+        <h3>Any kind of hard problem fits</h3>
+        <p>Hardware, software, a process, a tactic, or an improvised tool. If you solved something hard, we want to hear the story.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="tracks" aria-labelledby="tracks-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Ways to present</p>
+      <h2 id="tracks-title">Three ways to present. One stage.</h2>
+      <p class="section-intro">Build a prototype, bring an existing project, or share a field solution. All three lead to the same stage and expert panel.</p>
+    </div>
+    <div class="track-grid">
+      <article class="track-card reveal">
+        <figure><img src="./assets/tracks/sketch-build-sprint.svg" width="640" height="400" alt="Sketch of a 3D printer building a drone frame from a plan" loading="lazy" decoding="async"></figure>
+        <div class="track-body">
+          <p class="track-tag">Track 01 · Jan 25 – Feb 3</p>
+          <h3>Build Sprint</h3>
+          <div class="track-description">
+            <p>Build your idea in two weeks at BuildMo with shared tools and expert support, then present what you built.</p>
+            <p>Plan to source and fund your own parts and components. If cost is a barrier, tell us what you need. We may be able to lend equipment we have on hand or help cover part of the cost.</p>
+          </div>
+          <a class="arrow-link" href="./build-sprint/#build-sprint">Explore the build sprint <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="track-card reveal">
+        <figure><img src="./assets/tracks/sketch-bring-your-own.svg" width="640" height="400" alt="Sketch of an annotated field prototype with an antenna, display, and laptop on a demo table" loading="lazy" decoding="async"></figure>
+        <div class="track-body">
+          <p class="track-tag">Track 02</p>
+          <h3>Bring Your Own</h3>
+          <p>Already have a prototype? Skip the sprint and present your existing project directly at the event.</p>
+          <a class="arrow-link" href="./build-sprint/#bring-your-own">How Bring Your Own works <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+      <article class="track-card reveal">
+        <figure><img src="./assets/tracks/sketch-field-solutions.svg" width="640" height="400" alt="Sketch of a field notebook with a workaround checklist and a map marking a route" loading="lazy" decoding="async"></figure>
+        <div class="track-body">
+          <p class="track-tag">Track 03</p>
+          <h3>Field Solutions</h3>
+          <p>Not every breakthrough is a device. Walk the panel through a workaround, process, tactic, or improvised tool you used to solve a real problem.</p>
+          <a class="arrow-link" href="./build-sprint/#field-solutions">How Field Solutions works <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-title">
+  <div class="wrap how-layout">
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">From application to the expert panel.</h2>
+      <ol class="timeline">
+        <li class="reveal"><span class="timeline-when">Now</span><h3>Apply with your project</h3><p>Tell us what you’re building or what you solved, which track fits, and what support would help.</p><a class="arrow-link" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="timeline-apply">Open the application <span aria-hidden="true">→</span></a></li>
+        <li class="reveal"><span class="timeline-when">Jan 25 – Feb 3, 2027</span><h3>Optional build sprint</h3><p>Focused build time at BuildMo in Alexandria with shared tools and expert advisors.</p></li>
+        <li class="reveal"><span class="timeline-when">Feb 4, 2027</span><h3>Present your approach</h3><p>Present to the expert panel, answer their questions, and leave with structured feedback. Presentations are eight minutes long. We’ll help you prepare and present.</p></li>
+      </ol>
+    </div>
+    <figure class="photo-frame reveal">
+      <img src="./assets/photos/expert-panel-2026.webp" width="1400" height="788" alt="Presenters take questions from the audience and expert panel at Moonshot Rodeo 2026" loading="lazy" decoding="async">
+      <figcaption>Questions from the panel, Moonshot Rodeo 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-tint" id="recap" aria-labelledby="recap-title">
+  <div class="wrap">
+    <div class="section-head section-head-split">
+      <div>
+        <p class="eyebrow">2026 recap · February 6, 2026</p>
+        <h2 id="recap-title">Seven prototypes. Direct expert feedback.</h2>
+      </div>
+      <p class="section-intro">Seven teams presented prototypes developed from problems they encountered during military service, including early research and systems they had tested in the field.</p>
+    </div>
+
+    <div class="recap-top">
+      <figure class="photo-frame reveal">
+        <img src="./assets/photos/presenter-stage-2026.webp" width="1400" height="933" alt="A presenter speaks to the audience during Moonshot Rodeo 2026" loading="lazy" decoding="async">
+        <figcaption>February 6, 2026 · 3625 Potomac Avenue, Alexandria, VA 22305</figcaption>
+      </figure>
+      <div class="recap-side">
+        <dl class="stats">
+          <div><dt>Prototype presentations</dt><dd>7</dd></div>
+          <div><dt>Minutes per presentation</dt><dd>8</dd></div>
+        </dl>
+        <div class="keynote">
+          <img class="portrait" src="./assets/panel/alex-miller.jpg" alt="Dr. Alex Miller" loading="lazy" width="400" height="400">
+          <div>
+            <p class="label">Keynote</p>
+            <h3>Dr. Alex Miller</h3>
+            <p class="muted">U.S. Army Chief Technology Officer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subhead">2026 expert panel</h3>
+    <ul class="panel-grid">
+      <li><img class="portrait" src="./assets/panel/bill-wall.jpg" alt="" loading="lazy" width="72" height="72"><div><strong>Bill Wall</strong><span>Chief Executive Officer, Accrete AI Government</span></div></li>
+      <li><img class="portrait" src="./assets/panel/chris-lynch.jpg" alt="" loading="lazy" width="72" height="72"><div><strong>Chris Lynch</strong><span>Chief Executive Officer, Rebellion Defense</span></div></li>
+      <li><img class="portrait" src="./assets/panel/jay-long.jpg" alt="" loading="lazy" width="72" height="72"><div><strong>Jay Long</strong><span>Co-Founder &amp; COO, Parlay Finance</span></div></li>
+      <li><img class="portrait" src="./assets/panel/kevin-horrigan.jpg" alt="" loading="lazy" width="72" height="72"><div><strong>Kevin Horrigan</strong><span>Biomedical Engineer, George Washington University</span></div></li>
+      <li><img class="portrait" src="./assets/panel/rich-may.jpg" alt="" loading="lazy" width="72" height="72"><div><strong>Rich May</strong><span>Senior Research Program Manager, Engineering Technical Development, The Boeing Company</span></div></li>
+    </ul>
+
+    <h3 class="subhead">2026 presentations</h3>
+    <div class="presentations">
+      <details class="presentation"><summary><span class="p-num">01</span><span class="p-title">Autonomous unmanned systems<small>ERNA Fire Control System · William Love</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>William Love, an active-duty U.S. Army Noncommissioned Officer in Charge of Lightning Labs, the innovation lab for the 25th Infantry Division, presented the ERNA Fire Control System: Asymmetric Drone Guidance &amp; Operator Survivability. The project demonstrated a cost-effective retrofit guidance system that uses optical flow navigation to guide unmodified commercial drones in GPS-denied environments. It also physically decouples the human operator from the RF signature.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">02</span><span class="p-title">AI-augmented open-source development<small>Goose in the Machine · Josh Noll</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>Josh Noll, Data Systems Engineer for 3rd Special Forces Group, U.S. Army, presented Goose in the Machine. The talk traced a first open-source code contribution through a small bug and work with Goose, an open-source general-purpose AI agent developed by Block. It followed the contribution from understanding the problem and locating the relevant function through implementing the fix and securing project approval, and showed how AI can serve as a technical coach rather than a shortcut.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">03</span><span class="p-title">Embedded systems security<small>MITRE eCTF pilot retrospective · Matt Lombardo</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>Matt Lombardo, an embedded systems and security engineer for the U.S. Army, presented a retrospective on Arrowhead Research’s Spring 2025 MITRE Embedded Capture the Flag (eCTF) pilot. The exercise brought together participants from operational, academic, and engineering backgrounds to analyze and work against secure embedded systems in a constrained, time-bounded setting. The work looked at how team composition and workflow influenced vulnerability discovery, and at what it would take to scale the pilot into a repeatable platform for technical talent development.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">04</span><span class="p-title">Android malware detection<small>Project Totem · Max Kalichenko</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>Max Kalichenko, an AI Technician at the U.S. Army Artificial Intelligence Integration Center (AI2C), presented Project Totem. The project is a malware detection tool for Android devices that scans the system and reports a security status. It analyzes applications and device behavior for indicators of malicious activity, with the aim of remaining lightweight enough for everyday use.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">05</span><span class="p-title">LoRa-based personnel tracking<small>Hokie Indago · Virginia Tech Army ROTC</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>The Virginia Tech Army ROTC team presented Hokie Indago, a personnel-tracking system built from commercial off-the-shelf parts. Wearable LoRa nodes in a Meshtastic mesh stream real-time GNSS position data into a Windows-based PyQt5 interface over open-source maps, for command-and-control accountability in austere cadet training environments. The team was Hunter Lostumo, Benjamin Hardin, Tyler Grogan, Kyle Schmidt, Nate Lagrange, and Luke Moore.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">06</span><span class="p-title">Contested RF field networking<small>Black Relay retrospective · Charles “Jake” Wright and Marcel Quezada</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>Charles “Jake” Wright, an active-duty U.S. Petty Officer First Class serving as a lead military targeter in the Navy’s Undersea Warfare enterprise, presented a retrospective on Black Relay with Marcel Quezada, a Survivability team member on active duty in the U.S. Navy. Black Relay was an Arrowhead Research technical field exercise that followed a development sprint with live red-team testing and controlled operational pacing in a contested RF and communications environment. Field testing took place in and around Southern Pines, North Carolina, from August through November 2025.</p></div></details>
+      <details class="presentation"><summary><span class="p-num">07</span><span class="p-title">Spectrum exploitation research<small>Velvet Dynamo · Travis Williams</small></span><span class="p-icon" aria-hidden="true"></span></summary><div class="p-body"><p>Travis Williams, an active-duty U.S. Army Master Sergeant and Director of Strategic Partnerships at Arrowhead Research, presented Velvet Dynamo. The project examined Automatic Dependent Surveillance–Broadcast (ADS-B) systems used by commercial aircraft for real-time tracking, and the use of the 1090 MHz ADS-B channel as a carrier for other data. Williams also serves as a Military Science Instructor with the Virginia Tech Reserve Officer Training Corps.</p></div></details>
+    </div>
+    <div class="inline-cta reveal">
+      <p><strong>Your project could be on this list in 2027.</strong> Tell us what you’re building.</p>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="recap-apply">Apply to present <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="involved" aria-labelledby="involved-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Get involved</p>
+      <h2 id="involved-title">Present, mentor, or support the event.</h2>
+    </div>
+    <div class="involve-grid">
+      <a class="involve-card involve-card-primary reveal" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="involve-present">
+        <h3>Show your work</h3>
+        <p>Tell us what you’re building and apply to present on February 4, 2027.</p>
+        <span class="arrow-link">Introduce your project <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="involve-card reveal" href="mailto:moonshotrodeo@arrowheadresearch.org?subject=Moonshot%20Rodeo%20Mentor" data-cta="involve-mentor">
+        <h3>Mentor a builder</h3>
+        <p>Offer technical feedback and help presenters explain their engineering decisions.</p>
+        <span class="arrow-link">Connect as a mentor <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="involve-card reveal" href="mailto:moonshotrodeo@arrowheadresearch.org?subject=Moonshot%20Rodeo%20Partnership" data-cta="involve-partner">
+        <h3>Become a partner</h3>
+        <p>Ask how your organization can support the event or connect presenters with research opportunities.</p>
+        <span class="arrow-link">Explore a partnership <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="venue" aria-labelledby="venue-title">
+  <div class="wrap venue-layout">
+    <div>
+      <p class="eyebrow">Venue</p>
+      <h2 id="venue-title">Presentation day location</h2>
+      <address>3625 Potomac Avenue<br>Alexandria, VA 22305</address>
+      <p>In partnership with Boeing Center for Veteran Transition and Military Families.</p>
+      <div class="venue-actions">
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Virginia+Tech+Academic+Building+One%2C+3625+Potomac+Ave%2C+Alexandria%2C+VA+22305" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-outline" href="./moonshot-rodeo-2027.ics" download data-cta="ics">Add to calendar</a>
+      </div>
+      <a class="host-logo" href="https://dcarea.vt.edu/veterans-center.html" target="_blank" rel="noopener"><img class="boeing-center-logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjYuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDkuMDMgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjUzIDI2MyA0OTQgNzQiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtmaWxsOiM4NjFGNDE7fQoJLnN0MXtmaWxsOiNFNDc1MjU7fQo8L3N0eWxlPgo8Zz4KCTxnPgoJCTxnPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjI4LjAzOSwyODguODg2di0xNy45OTVoNC4zMjRjMy4wNzQsMCw1LjA0OSwxLjI3NCw1LjA0OSw0LjE3NHYxLjEwMWMwLDEuMzk4LTAuNywyLjMyNC0xLjg5OSwyLjgyNAoJCQkJYzEuNzUsMC41MjQsMi41NzQsMS42NzQsMi41NzQsMy41MjN2Mi4wMjRjMCwyLjk3NS0yLjAyNCw0LjM0OS01LjE5OCw0LjM0OUgyMjguMDM5eiBNMjMwLjg2NCwyNzMuMTY1djUuMTIzaDEuNDk5CgkJCQljMS40NzUsMCwyLjE5OS0wLjc0OSwyLjE5OS0yLjIyNHYtMC42MDFjMC0xLjU3NC0wLjY5OS0yLjI5OS0yLjE5OS0yLjI5OUgyMzAuODY0eiBNMjMwLjg2NCwyODAuNDM4djYuMTc0aDIuMDI0CgkJCQljMS40NDksMCwyLjM0OS0wLjgwMSwyLjM0OS0yLjV2LTEuNDc1YzAtMS41MjQtMC44OTktMi4xOTktMi4zNDktMi4xOTlIMjMwLjg2NHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI1MC4zODYsMjc0Ljc5djEwLjE5N2MwLDIuNjI0LTIuMDI0LDQuMTQ4LTUuMzQ5LDQuMTQ4cy01LjMyNC0xLjUyNC01LjMyNC00LjE0OFYyNzQuNzkKCQkJCWMwLTIuNjI1LDItNC4xNDksNS4zMjQtNC4xNDlTMjUwLjM4NiwyNzIuMTY1LDI1MC4zODYsMjc0Ljc5eiBNMjQyLjUzOCwyNzUuNDE1djguOTQ3YzAsMS42NDksMC44LDIuMzI0LDIuNSwyLjMyNAoJCQkJYzEuNjk5LDAsMi40OTktMC42NzUsMi40OTktMi4zMjR2LTguOTQ3YzAtMS42NS0wLjgtMi4zMjQtMi40OTktMi4zMjRDMjQzLjMzOCwyNzMuMDkxLDI0Mi41MzgsMjczLjc2NSwyNDIuNTM4LDI3NS40MTV6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjEuNTg3LDI4OC44ODZoLTguODk4di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDczdjUuMDk4aDQuNjc0djIuNDI2aC00LjY3NHY1LjYyM2g2LjA3M1YyODguODg2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjYzLjI4OSwyODguODg2di0xNy45OTVoMi44MjR2MTcuOTk1SDI2My4yODl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yNjguNTg4LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU1djE3Ljk5NWgtMi4zMjVsLTUuNTQ5LTExLjEyMQoJCQkJbC0wLjYtMS41MjVsMC4wNSwxLjQyNXYxMS4yMjJIMjY4LjU4OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5MC42MzYsMjg4Ljg4NmwtMC41NS0xYy0wLjc3NSwwLjgyNi0yLDEuMjUtMy40OTksMS4yNWMtMi45MjUsMC00Ljc0OS0xLjQyNC00Ljc0OS0zLjg5OFYyNzQuNTQKCQkJCWMwLTIuNDc1LDIuMDI0LTMuODk5LDUuMjI0LTMuODk5YzMuMDc0LDAsNS4wNDksMS40MjUsNS4wNDksMy44OTl2Mi44NWgtMi42OTl2LTIuMzI1YzAtMS4zNS0wLjktMS45NzQtMi4zNS0xLjk3NAoJCQkJYy0xLjY0OSwwLTIuMzk5LDAuNjI0LTIuMzk5LDEuOTc0djkuNTczYzAsMS40MjQsMC43NSwyLjA0OSwyLjM5OSwyLjA0OWMxLjQ0OSwwLDIuMzUtMC42MjUsMi4zNS0yLjA0OXYtMi41NzRoLTIuMzV2LTIuNDI1CgkJCQloNS4wNDl2OS4yNDdIMjkwLjYzNnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMwMi43MTIsMjg2LjY4NmMxLjM1LDAsMi4yMjQtMC41NzQsMi4yMjQtMS45NzV2LTIuMzI0aDIuNjc1djIuODVjMCwyLjQ3NS0xLjk3NSwzLjg5OC01LjA3NCwzLjg5OAoJCQkJYy0yLjk5OSwwLTQuODk4LTEuNDI0LTQuODk4LTMuODk4VjI3NC41NGMwLTIuNDc1LDEuOTQ5LTMuODk5LDUuMDc0LTMuODk5YzIuOTk5LDAsNC44OTgsMS40MjUsNC44OTgsMy44OTl2Mi44NWgtMi42NzV2LTIuMzI1CgkJCQljMC0xLjM1LTAuODc0LTEuOTc0LTIuMjI0LTEuOTc0Yy0xLjUyNSwwLTIuMjUsMC42MjQtMi4yNSwxLjk3NHY5LjY0N0MzMDAuNDYyLDI4Ni4xMTIsMzAxLjE4NiwyODYuNjg2LDMwMi43MTIsMjg2LjY4NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMxOC41ODYsMjg4Ljg4NmgtOC44OTh2LTE3Ljk5NWg4Ljg5OHYyLjQyNWgtNi4wNzR2NS4wOThoNC42NzR2Mi40MjZoLTQuNjc0djUuNjIzaDYuMDc0VjI4OC44ODZ6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMjAuMjg3LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU0OXYxNy45OTVoLTIuMzI0bC01LjU0OS0xMS4xMjEKCQkJCWwtMC42LTEuNTI1bDAuMDUsMS40MjV2MTEuMjIySDMyMC4yODd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0zMzYuMTExLDI4OC44ODZ2LTE1LjU3aC0zLjY3NHYtMi40MjVoMTAuMTQ3djIuNDI1aC0zLjY0OXYxNS41N0gzMzYuMTExeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzUyLjY4NSwyODguODg2aC04Ljg5OHYtMTcuOTk1aDguODk4djIuNDI1aC02LjA3NHY1LjA5OGg0LjY3NHYyLjQyNmgtNC42NzR2NS42MjNoNi4wNzRWMjg4Ljg4NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1NC4zODYsMjg4Ljg4NnYtMTcuOTk1aDQuMjI1YzMuODIzLDAsNS4yNzMsMS44MjUsNS4yNzMsNC44OTl2MS45MjRjMCwyLjA3NC0wLjc3NSwzLjUyNC0yLjY5OSw0LjE0OAoJCQkJbDMuNzQ5LDcuMDIzaC0zLjFsLTMuMzQ5LTYuNjczaC0xLjI3NXY2LjY3M0gzNTQuMzg2eiBNMzU3LjIxMSwyNzMuMzE1djYuNDczaDEuNDc1YzEuNTUsMCwyLjM3NS0wLjc1LDIuMzc1LTIuNDk5di0xLjM1CgkJCQljMC0xLjgtMC44MjUtMi42MjQtMi4zNS0yLjYyNEgzNTcuMjExeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzY5LjQ2MSwyODguODg2di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDc0djUuODQ4aDQuNjc0djIuNDI1aC00LjY3NHY3LjI5OEgzNjkuNDYxeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzkwLjE1OSwyNzQuNzl2MTAuMTk3YzAsMi42MjQtMi4wMjQsNC4xNDgtNS4zNDksNC4xNDhzLTUuMzI0LTEuNTI0LTUuMzI0LTQuMTQ4VjI3NC43OQoJCQkJYzAtMi42MjUsMi00LjE0OSw1LjMyNC00LjE0OVMzOTAuMTU5LDI3Mi4xNjUsMzkwLjE1OSwyNzQuNzl6IE0zODIuMzEsMjc1LjQxNXY4Ljk0N2MwLDEuNjQ5LDAuOCwyLjMyNCwyLjUsMi4zMjQKCQkJCWMxLjY5OSwwLDIuNDk5LTAuNjc1LDIuNDk5LTIuMzI0di04Ljk0N2MwLTEuNjUtMC44LTIuMzI0LTIuNDk5LTIuMzI0QzM4My4xMSwyNzMuMDkxLDM4Mi4zMSwyNzMuNzY1LDM4Mi4zMSwyNzUuNDE1eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzkyLjQ2MSwyODguODg2di0xNy45OTVoNC4yMjVjMy44MjMsMCw1LjI3MywxLjgyNSw1LjI3Myw0Ljg5OXYxLjkyNGMwLDIuMDc0LTAuNzc1LDMuNTI0LTIuNjk5LDQuMTQ4CgkJCQlsMy43NDksNy4wMjNoLTMuMWwtMy4zNDktNi42NzNoLTEuMjc1djYuNjczSDM5Mi40NjF6IE0zOTUuMjg1LDI3My4zMTV2Ni40NzNoMS40NzVjMS41NSwwLDIuMzc1LTAuNzUsMi4zNzUtMi40OTl2LTEuMzUKCQkJCWMwLTEuOC0wLjgyNS0yLjYyNC0yLjM1LTIuNjI0SDM5NS4yODV6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MTcuOTA4LDI3MC44OTFsLTQuMjQ5LDE3Ljk5NWgtMy4wNWwtNC4yNDktMTcuOTk1aDIuOGwyLjk3NCwxMy45NDZsMi45NzUtMTMuOTQ2SDQxNy45MDh6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MjguMTA4LDI4OC44ODZoLTguODk4di0xNy45OTVoOC44OTh2Mi40MjVoLTYuMDc0djUuMDk4aDQuNjc0djIuNDI2aC00LjY3NHY1LjYyM2g2LjA3NFYyODguODg2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDMyLjgzNCwyODguODg2di0xNS41N2gtMy42NzR2LTIuNDI1aDEwLjE0N3YyLjQyNWgtMy42NDl2MTUuNTdINDMyLjgzNHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ0OS40MDgsMjg4Ljg4NmgtOC44OTh2LTE3Ljk5NWg4Ljg5OHYyLjQyNWgtNi4wNzR2NS4wOThoNC42NzR2Mi40MjZoLTQuNjc0djUuNjIzaDYuMDc0VjI4OC44ODZ6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NTEuMTA5LDI4OC44ODZ2LTE3Ljk5NWg0LjIyNWMzLjgyMywwLDUuMjczLDEuODI1LDUuMjczLDQuODk5djEuOTI0YzAsMi4wNzQtMC43NzUsMy41MjQtMi42OTksNC4xNDgKCQkJCWwzLjc0OSw3LjAyM2gtMy4xbC0zLjM0OS02LjY3M2gtMS4yNzV2Ni42NzNINDUxLjEwOXogTTQ1My45MzMsMjczLjMxNXY2LjQ3M2gxLjQ3NWMxLjU1LDAsMi4zNzUtMC43NSwyLjM3NS0yLjQ5OXYtMS4zNQoJCQkJYzAtMS44LTAuODI1LTIuNjI0LTIuMzUtMi42MjRINDUzLjkzM3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ2MS44MSwyODguODg2bDQuNDc0LTE3Ljk5NWgzLjMyNGw0LjQ0OSwxNy45OTVoLTIuODI0bC0wLjg3NS0zLjg5OGgtNC44NDlsLTAuODc1LDMuODk4SDQ2MS44MXoKCQkJCSBNNDY2LjA4NCwyODIuNDEzaDMuNjk5bC0xLjgyNC04LjI0OEw0NjYuMDg0LDI4Mi40MTN6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NzUuMDg0LDI4OC44ODZ2LTE3Ljk5NWgyLjNsNS41OTksMTEuMTczbDAuNTUsMS4zNWwtMC4wNS0xLjR2LTExLjEyMmgyLjU0OXYxNy45OTVoLTIuMzI0bC01LjU0OS0xMS4xMjEKCQkJCWwtMC42LTEuNTI1bDAuMDUsMS40MjV2MTEuMjIySDQ3NS4wODR6Ii8+CgkJPC9nPgoJCTxnPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjMxLjY0NiwzMTIuMjQzdi0xNS41NzJoLTMuNjc0di0yLjQyNGgxMC4xNDd2Mi40MjRoLTMuNjQ5djE1LjU3MkgyMzEuNjQ2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjM5LjMyMSwzMTIuMjQzdi0xNy45OTZoNC4yMjVjMy44MjQsMCw1LjI3MywxLjgyNCw1LjI3Myw0Ljg5OHYxLjkyNWMwLDIuMDc1LTAuNzc0LDMuNTI0LTIuNjk5LDQuMTQ5CgkJCQlsMy43NDksNy4wMjNoLTMuMWwtMy4zNDktNi42NzRoLTEuMjc0djYuNjc0SDIzOS4zMjF6IE0yNDIuMTQ2LDI5Ni42NzF2Ni40NzVoMS40NzVjMS41NDksMCwyLjM3NC0wLjc1LDIuMzc0LTIuNXYtMS4zNQoJCQkJYzAtMS44LTAuODI1LTIuNjI1LTIuMzUtMi42MjVIMjQyLjE0NnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI1MC4wMjIsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDgsMTcuOTk2aC0yLjgyNGwtMC44NzQtMy44OTloLTQuODVsLTAuODc0LDMuODk5SDI1MC4wMjJ6CgkJCQkgTTI1NC4yOTYsMzA1Ljc2OGgzLjY5OWwtMS44MjQtOC4yNDdMMjU0LjI5NiwzMDUuNzY4eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjYzLjI5NiwzMTIuMjQzdi0xNy45OTZoMi4zbDUuNTk5LDExLjE3MmwwLjU1LDEuMzVsLTAuMDUtMS4zOTl2LTExLjEyMmgyLjU1djE3Ljk5NmgtMi4zMjVsLTUuNTQ4LTExLjEyMwoJCQkJbC0wLjYwMS0xLjUyNGwwLjA1LDEuNDI1djExLjIyM0gyNjMuMjk2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjg2LjA0NCwzMDcuNzk0YzAsMy4zNS0xLjYyNSw0LjY5OS00LjU0OSw0LjY5OWgtMS4wNzVjLTIuNzQ5LDAtNC4yNzMtMS4wMjUtNC4yNzMtMy42NDl2LTIuMjI1aDIuNzI1CgkJCQl2MS40MjVjMCwxLjY5OSwwLjUyNCwyLjA0OSwxLjY0OSwyLjA0OWgwLjg3NWMxLjEyNCwwLDEuODc0LTAuMjI1LDEuODc0LTIuMTc0di0xLjNjMC0xLjA1LTAuMzk5LTEuNzc0LTEuNjk5LTIuMDc1bC0xLjg1LTAuNDQ5CgkJCQljLTIuMy0wLjU1LTMuMzUtMS42LTMuMzUtNC43MjV2LTEuMDIzYzAtMi44NzUsMS41NS00LjM1LDQuMzI0LTQuMzVoMC40MjVjMi43NDksMCw0LjQ0OSwxLjMyNCw0LjQ0OSwzLjY0OXYxLjg5OWgtMi43MjV2LTEuMjUKCQkJCWMwLTEuMzc1LTAuNTc1LTEuODk5LTEuNjc1LTEuODk5aC0wLjQyNWMtMS4xMjUsMC0xLjYsMC40NzYtMS42LDIuMTQ5djAuN2MwLDEuNTUsMC4yNSwxLjg5OSwxLjQ3NSwyLjIyNGwxLjY3NSwwLjQ1MQoJCQkJYzIuOTI0LDAuNzQ5LDMuNzQ5LDEuOTI0LDMuNzQ5LDQuODIzVjMwNy43OTR6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0yODcuODQ1LDMxMi4yNDN2LTE3Ljk5NmgyLjgyNXYxNy45OTZIMjg3Ljg0NXoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTI5NS41NDUsMzEyLjI0M3YtMTUuNTcyaC0zLjY3NHYtMi40MjRoMTAuMTQ3djIuNDI0aC0zLjY0OXYxNS41NzJIMjk1LjU0NXoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMwMy4yMiwzMTIuMjQzdi0xNy45OTZoMi44MjR2MTcuOTk2SDMwMy4yMnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMxOS4wMTgsMjk4LjE0NXYxMC4xOThjMCwyLjYyNC0yLjAyNCw0LjE0OS01LjM0OSw0LjE0OXMtNS4zMjQtMS41MjUtNS4zMjQtNC4xNDl2LTEwLjE5OAoJCQkJYzAtMi42MjMsMi00LjE0OCw1LjMyNC00LjE0OFMzMTkuMDE4LDI5NS41MjIsMzE5LjAxOCwyOTguMTQ1eiBNMzExLjE3LDI5OC43N3Y4Ljk0OGMwLDEuNjQ5LDAuOCwyLjMyNCwyLjUsMi4zMjQKCQkJCWMxLjY5OSwwLDIuNDk5LTAuNjc1LDIuNDk5LTIuMzI0di04Ljk0OGMwLTEuNjQ4LTAuOC0yLjMyNC0yLjQ5OS0yLjMyNEMzMTEuOTY5LDI5Ni40NDYsMzExLjE3LDI5Ny4xMjIsMzExLjE3LDI5OC43N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMyMS4zMiwzMTIuMjQzdi0xNy45OTZoMi4zbDUuNTk5LDExLjE3MmwwLjU1LDEuMzVsLTAuMDUtMS4zOTl2LTExLjEyMmgyLjU0OXYxNy45OTZoLTIuMzI0bC01LjU0OS0xMS4xMjMKCQkJCWwtMC42LTEuNTI0bDAuMDUsMS40MjV2MTEuMjIzSDMyMS4zMnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTMzNi44NDUsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDksMTcuOTk2aC0yLjgyNGwtMC44NzUtMy44OTloLTQuODQ5bC0wLjg3NSwzLjg5OUgzMzYuODQ1egoJCQkJIE0zNDEuMTE5LDMwNS43NjhoMy42OTlsLTEuODI0LTguMjQ3TDM0MS4xMTksMzA1Ljc2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1MC4xMTksMzEyLjI0M3YtMTcuOTk2aDIuM2w1LjU5OSwxMS4xNzJsMC41NSwxLjM1bC0wLjA1LTEuMzk5di0xMS4xMjJoMi41NDl2MTcuOTk2aC0yLjMyNAoJCQkJbC01LjU0OS0xMS4xMjNsLTAuNi0xLjUyNGwwLjA1LDEuNDI1djExLjIyM0gzNTAuMTE5eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzYzLjU0NCwyOTQuMjQ3aDQuNTQ5YzQuMjQ5LDAsNS44NzQsMi4wNDksNS44NzQsNS43OTl2Ni4zOThjMCwzLjk0OS0xLjY0OSw1Ljc5OS01Ljc5OSw1Ljc5OWgtNC42MjQKCQkJCVYyOTQuMjQ3eiBNMzY2LjM2OCwyOTYuNjk2djEzLjA5OGgxLjhjMS45NDksMCwzLjEyNC0xLjA1MSwzLjEyNC0zLjQ3NXYtNi4xNDhjMC0yLjQyNS0xLjEtMy40NzUtMy4xOTktMy40NzVIMzY2LjM2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM4NS43NDIsMzA2LjM5M2wtMy40NzQtNy4zNDhsMC4xLDEuODI0djExLjM3M2gtMi42NDl2LTE3Ljk5NmgyLjk5OWwzLjk5OSw4LjU5OGw0LjAyNC04LjU5OGgyLjk5OXYxNy45OTYKCQkJCWgtMi42NzRWMzAwLjg3bDAuMS0xLjc3NGwtMy40NzQsNy4yOThIMzg1Ljc0MnoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTM5Ni4yMTgsMzEyLjI0M3YtMTcuOTk2aDIuODI0djE3Ljk5NkgzOTYuMjE4eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDEwLjI2NiwzMTIuMjQzaC04LjgyM3YtMTcuOTk2aDIuODI1djE1LjU3MWg1Ljk5OFYzMTIuMjQzeiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDExLjQxOSwzMTIuMjQzdi0xNy45OTZoMi44MjR2MTcuOTk2SDQxMS40MTl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MTkuMTE3LDMxMi4yNDN2LTE1LjU3MmgtMy42NzR2LTIuNDI0aDEwLjE0N3YyLjQyNGgtMy42NDl2MTUuNTcySDQxOS4xMTd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MjQuNzE4LDMxMi4yNDNsNC40NzQtMTcuOTk2aDMuMzI0bDQuNDQ5LDE3Ljk5NmgtMi44MjRsLTAuODc1LTMuODk5aC00Ljg0OWwtMC44NzUsMy44OTlINDI0LjcxOHoKCQkJCSBNNDI4Ljk5MiwzMDUuNzY4aDMuNjk5bC0xLjgyNC04LjI0N0w0MjguOTkyLDMwNS43Njh6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00MzcuOTkzLDMxMi4yNDN2LTE3Ljk5Nmg0LjIyNWMzLjgyMywwLDUuMjczLDEuODI0LDUuMjczLDQuODk4djEuOTI1YzAsMi4wNzUtMC43NzUsMy41MjQtMi42OTksNC4xNDkKCQkJCWwzLjc0OSw3LjAyM2gtMy4xbC0zLjM0OS02LjY3NGgtMS4yNzV2Ni42NzRINDM3Ljk5M3ogTTQ0MC44MTcsMjk2LjY3MXY2LjQ3NWgxLjQ3NWMxLjU1LDAsMi4zNzUtMC43NSwyLjM3NS0yLjV2LTEuMzUKCQkJCWMwLTEuOC0wLjgyNS0yLjYyNS0yLjM1LTIuNjI1SDQ0MC44MTd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NTIuNjY3LDMxMi4yNDN2LTYuMzVsLTQuNDc0LTExLjY0NmgyLjk5OWwyLjg3NCw4LjYyM2wyLjg5OS04LjYyM2gyLjk0OWwtNC40MjQsMTEuNTcydjYuNDI0SDQ1Mi42Njd6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik00NjQuNjY3LDMxMi4yNDN2LTE3Ljk5Nmg4Ljg5OHYyLjQyNGgtNi4wNzR2NS44NWg0LjY3NHYyLjQyNGgtNC42NzR2Ny4yOTlINDY0LjY2N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ3Mi43OTMsMzEyLjI0M2w0LjQ3NC0xNy45OTZoMy4zMjRsNC40NDksMTcuOTk2aC0yLjgyNGwtMC44NzUtMy44OTloLTQuODQ5bC0wLjg3NSwzLjg5OUg0NzIuNzkzegoJCQkJIE00NzcuMDY2LDMwNS43NjhoMy42OTlsLTEuODI0LTguMjQ3TDQ3Ny4wNjYsMzA1Ljc2OHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTQ5Mi4wOSwzMDYuMzkzbC0zLjQ3NC03LjM0OGwwLjEsMS44MjR2MTEuMzczaC0yLjY0OXYtMTcuOTk2aDIuOTk5bDMuOTk5LDguNTk4bDQuMDI0LTguNTk4aDIuOTk5djE3Ljk5NgoJCQkJaC0yLjY3NFYzMDAuODdsMC4xLTEuNzc0bC0zLjQ3NCw3LjI5OEg0OTIuMDl6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik01MDIuNTY3LDMxMi4yNDN2LTE3Ljk5NmgyLjgyNHYxNy45OTZINTAyLjU2N3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTUxNi42MTQsMzEyLjI0M2gtOC44MjN2LTE3Ljk5NmgyLjgyNXYxNS41NzFoNS45OThWMzEyLjI0M3oiLz4KCQkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTUxNy43NjYsMzEyLjI0M3YtMTcuOTk2aDIuODI0djE3Ljk5Nkg1MTcuNzY2eiIvPgoJCQk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNTMxLjk2NCwzMTIuMjQzaC04Ljg5OHYtMTcuOTk2aDguODk4djIuNDI0aC02LjA3NHY1LjFoNC42NzR2Mi40MjRoLTQuNjc0djUuNjI0aDYuMDc0VjMxMi4yNDN6Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik01NDIuOTg5LDMwNy43OTRjMCwzLjM1LTEuNjI1LDQuNjk5LTQuNTQ5LDQuNjk5aC0xLjA3NWMtMi43NDksMC00LjI3My0xLjAyNS00LjI3My0zLjY0OXYtMi4yMjVoMi43MjQKCQkJCXYxLjQyNWMwLDEuNjk5LDAuNTI1LDIuMDQ5LDEuNjQ5LDIuMDQ5aDAuODc1YzEuMTI1LDAsMS44NzUtMC4yMjUsMS44NzUtMi4xNzR2LTEuM2MwLTEuMDUtMC40LTEuNzc0LTEuNy0yLjA3NWwtMS44NS0wLjQ0OQoJCQkJYy0yLjI5OS0wLjU1LTMuMzQ5LTEuNi0zLjM0OS00LjcyNXYtMS4wMjNjMC0yLjg3NSwxLjU1LTQuMzUsNC4zMjQtNC4zNWgwLjQyNWMyLjc0OSwwLDQuNDQ4LDEuMzI0LDQuNDQ4LDMuNjQ5djEuODk5aC0yLjcyNAoJCQkJdi0xLjI1YzAtMS4zNzUtMC41NzUtMS44OTktMS42NzUtMS44OTloLTAuNDI1Yy0xLjEyNSwwLTEuNiwwLjQ3Ni0xLjYsMi4xNDl2MC43YzAsMS41NSwwLjI1LDEuODk5LDEuNDc1LDIuMjI0bDEuNjc1LDAuNDUxCgkJCQljMi45MjQsMC43NDksMy43NDksMS45MjQsMy43NDksNC44MjNWMzA3Ljc5NHoiLz4KCQk8L2c+CgkJPHBhdGggY2xhc3M9InN0MCIgZD0iTTEzNi4wNDUsMjY3LjExM2MtOC45NTYsMC0xNy4xOTEsNC45MDctMjEuNDUzLDEyLjc4NGwtNS4yNDgsOS42OTlsLTAuNjEsMS4xMjZsLTAuNTkxLDEuMDkzbC0xNS44NSwyOS4yOTYKCQkJbC0yNS44NzMtNDguMzZoMTEuNTA2bDkuMjY3LDE3LjIyOGw0Ljg2Myw5LjA0bDUuMDE5LTguOTU0bDkuNzA3LTE3LjMxNGg4LjM5M2MyLjAyNC0yLjI1Nyw0LjM5NS00LjE1NSw3LjAwMy01LjYzOGgtMTguNjk4CgkJCWwtMTEuMzIzLDIwLjE5NWwtMTAuODYyLTIwLjE5NUg1Ny4wMTFsMzUuMjU2LDY1Ljg5NWwxOS42MjYtMzYuMjcybDMuMjUzLTYuMDE1bDAuNjEtMS4xMjZsMy43NzQtNi45NzYKCQkJYzAuMjA1LTAuMzc5LDAuNDIzLTAuNzUsMC42NTItMS4xMTNjMi41MTktMy45NzksNi40MTQtNi44MzEsMTAuODY5LTguMDdjMS4yMTUtMC4zMzcsMi40NzEtMC41NTUsMy43NTEtMC42NDIKCQkJYzAuNDI4LTAuMDI5LDAuODU4LTAuMDQ0LDEuMjktMC4wNDRoNTEuMzc2bC01LjE4Nyw5LjY2OGgtMjMuNzc0bC0xLjU5MywyLjk4OWwtMjEuOTk0LDQxLjMyN2gtMTEuNjYzbDE5LjI5MS0zNS44MjdsNC40NzQtOC4zMTIKCQkJaC0yMy4xNDhjLTEuMzIyLDIuMDktMy4yMTQsNS42NC0zLjIxNCw1LjY0aDE2LjkyNGwtMjMuNzY2LDQ0LjEzN2gyNC40ODdsMjMuNTg5LTQ0LjMxNmgyMy43NTlsMTEuMjM3LTIwLjk0NEgxMzYuMDQ1eiIvPgoJCTxyZWN0IHg9IjIxMS4zNDQiIHk9IjI2Ni45OTIiIGNsYXNzPSJzdDEiIHdpZHRoPSIxLjg4MiIgaGVpZ2h0PSI2NS45MTgiLz4KCQk8Zz4KCQkJPHBvbHlnb24gY2xhc3M9InN0MSIgcG9pbnRzPSIzMDkuMDM2LDMxOS40ODkgMzA5LjAzNiwzMTcuNTA2IDMxNy43MDgsMzE3LjUwNiAzMTcuNzA4LDMxOS40ODkgMzE0LjQwOCwzMTkuNDg5IDMxNC40MDgsMzI4Ljc0NyAKCQkJCTMxMi4zNDUsMzI4Ljc0NyAzMTIuMzQ1LDMxOS40ODkgCQkJIi8+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iMzI2LjY0NSwzMjguNzQ4IDMxOS40MzIsMzI4Ljc0OCAzMTkuNDMyLDMxNy41MTQgMzI2LjY0NSwzMTcuNTE0IDMyNi42NDUsMzE5LjQ4IDMyMS40ODYsMzE5LjQ4IAoJCQkJMzIxLjQ4NiwzMjIuMSAzMjUuNjczLDMyMi4xIDMyNS42NzMsMzI0LjA2NyAzMjEuNDg2LDMyNC4wNjcgMzIxLjQ4NiwzMjYuNzc5IDMyNi42NDUsMzI2Ljc3OSAJCQkiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTMzMC4wNTYsMzIzLjEyN2MwLDAuNTA3LDAuMDk4LDAuOTg1LDAuMjk0LDEuNDMxYzAuMTk2LDAuNDQ3LDAuNDYyLDAuODM2LDAuOCwxLjE2OQoJCQkJYzAuMzM2LDAuMzMxLDAuNzI5LDAuNTk0LDEuMTc2LDAuNzg3YzAuNDQ1LDAuMTk1LDAuOTIyLDAuMjkxLDEuNDMxLDAuMjkxYzAuMzkxLDAsMC43NjItMC4wNiwxLjEwOS0wLjE3NgoJCQkJYzAuMzQ3LTAuMTE4LDAuNjcxLTAuMjgsMC45NjctMC40ODJjMC4xMTYtMC4wNzUsMC4yNC0wLjEzMywwLjM3My0wLjE3NWMwLjEzNC0wLjA0MiwwLjI3My0wLjA2MiwwLjQyLTAuMDYyCgkJCQljMC4yMzQsMCwwLjQzNCwwLjAzOCwwLjYsMC4xMTVjMC4xNjQsMC4wNzUsMC4zMTgsMC4xOCwwLjQ1OCwwLjMxNmwwLjQ3OCwwLjQ3OGMtMC4yOTMsMC4zMTQtMC42MDksMC41OTYtMC45NDcsMC44NDcKCQkJCWMtMC4zNDIsMC4yNTEtMC42OTgsMC40NjUtMS4wNzEsMC42NDRjLTAuMzc1LDAuMTc2LTAuNzYyLDAuMzEzLTEuMTYyLDAuNDA3cy0wLjgwNywwLjE0Mi0xLjIyNSwwLjE0MgoJCQkJYy0wLjc5NCwwLTEuNTQyLTAuMTUxLTIuMjQtMC40NTFjLTAuNjk4LTAuMzAyLTEuMzA3LTAuNzExLTEuODMxLTEuMjI5Yy0wLjUyMi0wLjUxNi0wLjkzNC0xLjEyMi0xLjIzNC0xLjgxOAoJCQkJYy0wLjMtMC42OTQtMC40NTEtMS40NC0wLjQ1MS0yLjIzNGMwLTAuNTI3LDAuMDY3LTEuMDM2LDAuMjA0LTEuNTI1YzAuMTM2LTAuNDg3LDAuMzMxLTAuOTQzLDAuNTgtMS4zNjcKCQkJCWMwLjI1MS0wLjQyNCwwLjU1MS0wLjgxMSwwLjkwMi0xLjE2YzAuMzUxLTAuMzUxLDAuNzQtMC42NDksMS4xNjMtMC44OThjMC40MjctMC4yNDksMC44ODUtMC40NCwxLjM3Ni0wLjU3NgoJCQkJYzAuNDkzLTAuMTM2LDEuMDAyLTAuMjA0LDEuNTMxLTAuMjA0YzAuNDE4LDAsMC44MjUsMC4wNDcsMS4yMjUsMC4xNGMwLjQsMC4wOTUsMC43ODcsMC4yMzEsMS4xNjIsMC40MDcKCQkJCWMwLjM3MywwLjE4LDAuNzI5LDAuMzkzLDEuMDcxLDAuNjQ0YzAuMzM4LDAuMjUxLDAuNjU0LDAuNTMzLDAuOTQ3LDAuODQ3bC0wLjQ3OCwwLjQ3OGMtMC4xMzYsMC4xMzYtMC4yOTEsMC4yNDQtMC40NjcsMC4zMjUKCQkJCWMtMC4xNzUsMC4wODItMC4zNzMsMC4xMjItMC41OTEsMC4xMjJjLTAuMjg3LDAtMC41NTEtMC4wODQtMC43OTMtMC4yNTFjLTAuMzAyLTAuMjA0LTAuNjI3LTAuMzY0LTAuOTc0LTAuNDc4CgkJCQljLTAuMzQ5LTAuMTE1LTAuNzE2LTAuMTczLTEuMTAyLTAuMTczYy0wLjUwOSwwLTAuOTg1LDAuMDk2LTEuNDMxLDAuMjkxYy0wLjQ0NywwLjE5My0wLjg0LDAuNDU2LTEuMTc2LDAuNzg3CgkJCQljLTAuMzM4LDAuMzMxLTAuNjA0LDAuNzItMC44LDEuMTYzQzMzMC4xNTUsMzIyLjE0NSwzMzAuMDU2LDMyMi42MTksMzMwLjA1NiwzMjMuMTI3Ii8+CgkJCTxwb2x5Z29uIGNsYXNzPSJzdDEiIHBvaW50cz0iMzUwLjA1OSwzMjguNzQ4IDM0Ny45OTgsMzI4Ljc0OCAzNDcuOTk4LDMyNC4wOTEgMzQyLjQ3OSwzMjQuMDkxIDM0Mi40NzksMzI4Ljc0OCAzNDAuNDI1LDMyOC43NDggCgkJCQkzNDAuNDI1LDMxNy41MTQgMzQyLjQ3OSwzMTcuNTE0IDM0Mi40NzksMzIyLjEyNCAzNDcuOTk4LDMyMi4xMjQgMzQ3Ljk5OCwzMTcuNTE0IDM1MC4wNTksMzE3LjUxNCAJCQkiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTIzNC4wNTksMzI1LjMzOGMwLDAsMS4wMTMtMi4zMjUsMS41MTYtMy40ODFjMC41MDUtMS4xNTQsMS4wMTQtMi4zMTQsMS41MjUtMy40ODEKCQkJCWMwLjExNS0wLjI2NSwwLjI5NS0wLjQ3NiwwLjUzOC0wLjYzMWMwLjI0NC0wLjE1MywwLjUxMS0wLjIzMSwwLjgwNC0wLjIzMWgxLjI3OGwtNC45MDEsMTEuMjM0aC0xLjg2NWwtNC45MDEtMTEuMjM0aDEuMjcxCgkJCQljMC4xNDIsMCwwLjI4MiwwLjAyMiwwLjQyLDAuMDYyYzAuMTM4LDAuMDQ0LDAuMjY3LDAuMTA0LDAuMzg3LDAuMTgyYzAuMTIsMC4wNzgsMC4yMjcsMC4xNjksMC4zMjIsMC4yNzUKCQkJCWMwLjA5NSwwLjEwNCwwLjE2NywwLjIyLDAuMjIsMC4zNDRsMy4wMzQsNi45NTVsMC4xNzgsMC40MDdMMjM0LjA1OSwzMjUuMzM4eiIvPgoJCQk8cmVjdCB4PSIyNDEuNDQ1IiB5PSIzMTcuNTEzIiBjbGFzcz0ic3QxIiB3aWR0aD0iMi4wNjEiIGhlaWdodD0iMTEuMjM0Ii8+CgkJCTxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0yNjYuNTk0LDMyMi43MzV2NC43MTJjLTAuMjgyLDAuMjgyLTAuNTg3LDAuNTE0LTAuOTE2LDAuNjk4Yy0wLjMzMSwwLjE4Mi0wLjY3NCwwLjMyNy0xLjAzNiwwLjQzNQoJCQkJYy0wLjM2LDAuMTA3LTAuNzM2LDAuMTgtMS4xMjUsMC4yMThjLTAuMzg5LDAuMDQtMC43ODIsMC4wNi0xLjE4LDAuMDZjLTAuNzk0LDAtMS41MzgtMC4xNTEtMi4yMzQtMC40NTEKCQkJCWMtMC42OTQtMC4zLTEuMzAzLTAuNzExLTEuODI3LTEuMjI3Yy0wLjUyMi0wLjUxNi0wLjkzMy0xLjEyMy0xLjIzNC0xLjgxOGMtMC4zLTAuNjk2LTAuNDUxLTEuNDQyLTAuNDUxLTIuMjM2CgkJCQljMC0wLjUyNywwLjA2OS0xLjAzNCwwLjIwNC0xLjUyNWMwLjEzNi0wLjQ4NywwLjMzMS0wLjk0MywwLjU4Mi0xLjM2N2MwLjI0OS0wLjQyNCwwLjU1MS0wLjgwOSwwLjktMS4xNgoJCQkJYzAuMzUxLTAuMzUxLDAuNzQtMC42NDksMS4xNjUtMC44OThjMC40MjUtMC4yNDksMC44ODQtMC40NCwxLjM3MS0wLjU3NmMwLjQ4OS0wLjEzNSwwLjk5OC0wLjIwNCwxLjUyNS0wLjIwNAoJCQkJYzAuNDE4LDAsMC44MjksMC4wNDcsMS4yMzEsMC4xNDJjMC40MDQsMC4wOTMsMC43OTEsMC4yMjksMS4xNjIsMC40MDdjMC4zNzEsMC4xNzgsMC43MjUsMC4zOTMsMS4wNjUsMC42NDQKCQkJCWMwLjM0LDAuMjQ5LDAuNjU2LDAuNTMzLDAuOTQ5LDAuODQ3bC0wLjQ3MSwwLjQ3NmMtMC4xNDUsMC4xNTMtMC4zMDQsMC4yNjUtMC40NzQsMC4zMzhjLTAuMTY5LDAuMDczLTAuMzY0LDAuMTA5LTAuNTg0LDAuMTA5CgkJCQljLTAuMjkzLDAtMC41NTgtMC4wODQtMC44LTAuMjUxYy0wLjI5OC0wLjIwNC0wLjYyMi0wLjM2NC0wLjk2Ny0wLjQ3OGMtMC4zNDktMC4xMTUtMC43MTgtMC4xNzMtMS4xMTEtMC4xNzMKCQkJCWMtMC41MDIsMC0wLjk3NiwwLjA5Ni0xLjQyNSwwLjI5MWMtMC40NTEsMC4xOTMtMC44NDIsMC40NTYtMS4xNzYsMC43ODdjLTAuMzM2LDAuMzMzLTAuNjAyLDAuNzIyLTAuNzk2LDEuMTY1CgkJCQljLTAuMTk2LDAuNDQ0LTAuMjk0LDAuOTItMC4yOTQsMS40MjVjMCwwLjUxOCwwLjEwMiwxLDAuMzA1LDEuNDQ3YzAuMjA0LDAuNDQ3LDAuNDgsMC44MzYsMC44MjMsMS4xNjkKCQkJCWMwLjM0NSwwLjMzMSwwLjc0NSwwLjU5MSwxLjIwMywwLjc4YzAuNDU4LDAuMTg5LDAuOTM2LDAuMjgyLDEuNDM4LDAuMjgyYzAuMjQ1LTAuMDA1LDAuNDk0LTAuMDI1LDAuNzQ1LTAuMDYyCgkJCQljMC4yMTUtMC4wMzEsMC40NDQtMC4wODIsMC42OTEtMC4xNDljMC4yNDQtMC4wNjksMC40NzEtMC4xNjUsMC42NzMtMC4yOTF2LTEuNTgzYy0wLjIxOC0wLjAwNS0wLjQzNC0wLjAwOS0wLjY0Ny0wLjAxMwoJCQkJYy0wLjIxMS0wLjAwMi0wLjM5OC0wLjA0Mi0wLjU2NC0wLjEyYy0wLjE2NS0wLjA3OC0wLjI5Ni0wLjIxMS0wLjM5NC0wLjM5NmMtMC4xLTAuMTg1LTAuMTQ5LTAuNDYyLTAuMTQ5LTAuODI3di0wLjYyN0gyNjYuNTk0egoJCQkJIi8+CgkJCTxyZWN0IHg9IjI2OS45MTMiIHk9IjMxNy41MTMiIGNsYXNzPSJzdDEiIHdpZHRoPSIyLjA2MSIgaGVpZ2h0PSIxMS4yMzQiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI3Ny40MjIsMzIwLjM0NHY4LjQwNGgtMi4wNTR2LTExLjIzNGgxLjgxMWMwLjI1MSwwLDAuNDczLDAuMDM2LDAuNjY0LDAuMTA5CgkJCQljMC4xOTEsMC4wNzQsMC4zNCwwLjE4NSwwLjQ1MSwwLjMzOGMwLjc4NCwxLjExMyw0Ljk5NCw3LjA2NCw0Ljk5NCw3LjA2NHYtNy41MTFoMi4wNTJ2MTEuMjM0aC0xLjkwM0wyNzcuNDIyLDMyMC4zNDR6Ii8+CgkJCTxyZWN0IHg9IjI4OC43MzIiIHk9IjMxNy41MTMiIGNsYXNzPSJzdDEiIHdpZHRoPSIyLjA2MSIgaGVpZ2h0PSIxMS4yMzQiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI5OS4yODUsMzE3LjUxNGgtMS44NThsLTQuOTA4LDExLjIzNGgxLjI3OGMwLjE0MiwwLDAuMjgyLTAuMDIyLDAuNDItMC4wNjQKCQkJCWMwLjEzOC0wLjA0MiwwLjI2Ny0wLjEsMC4zODktMC4xNzZjMC4xMi0wLjA3NiwwLjIyNS0wLjE2NSwwLjMyLTAuMjcxYzAuMDk1LTAuMTA0LDAuMTY3LTAuMjIsMC4yMi0wLjM0NWwwLjY1OC0xLjUyaDAuMDAyCgkJCQlsMS4xODctMi43MzRoMC4wMTFsMS4zNTMtMy4xMzlsMS42NDMsMy44MTJoLTAuOTM0Yy0wLjY5OCwwLTEuMzI5LDAuNDE0LTEuNjA3LDEuMDU0bC0wLjQzOCwxLjAwN2gzLjg4OGwwLjY2NSwxLjUyCgkJCQljMC4xMjIsMC4yNjcsMC4zLDAuNDc2LDAuNTQyLDAuNjI5YzAuMjQsMC4xNTEsMC41MDUsMC4yMjcsMC44LDAuMjI3aDEuMjc4TDI5OS4yODUsMzE3LjUxNHoiLz4KCQkJPHBhdGggY2xhc3M9InN0MSIgZD0iTTI0OC45NTMsMzI4Ljc0NmgtMi4wNTR2LTExLjIzM2g0LjIxN2MwLjU0NCwwLDEuMDM0LDAuMTAyLDEuNDc2LDAuMzA3YzAuNDQyLDAuMjAyLDAuODIsMC40NzMsMS4xMzMsMC44MTEKCQkJCWMwLjMxNCwwLjMzNiwwLjU1OCwwLjcyLDAuNzI5LDEuMTQ3YzAuMTczLDAuNDI5LDAuMjU4LDAuODcxLDAuMjU4LDEuMzI1YzAsMC4zMjktMC4wNDQsMC42NTEtMC4xMzEsMC45NjUKCQkJCWMtMC4wOTEsMC4zMTMtMC4yMjIsMC42MDktMC4zOTMsMC44ODVjLTAuMTczLDAuMjc2LTAuMzg1LDAuNTMxLTAuNjM0LDAuNzY0Yy0wLjI1MywwLjIzMy0wLjUzOCwwLjQzMS0wLjg2MiwwLjU5MQoJCQkJYzAuNTQ3LDAuNzQ5LDEuMDk0LDEuNDg5LDEuNjM2LDIuMjIzYzAuNTQ0LDAuNzM0LDEuMDkzLDEuNDcyLDEuNjQ3LDIuMjE0aC0xLjYwN2MtMC4xMDksMC0wLjIzOC0wLjAyNC0wLjM4NC0wLjA3MQoJCQkJYy0wLjE0Ny0wLjA0Ny0wLjMtMC4xMjItMC40NTgtMC4yMjRjLTAuMTYtMC4xMDItMC4zMjUtMC4yMzMtMC40OTQtMC4zOTZjLTAuMTcxLTAuMTYtMC4zMzYtMC4zNi0wLjQ5OC0wLjU5NGwtMi4wNDUtMi43NgoJCQkJaC0xLjUzNlYzMjguNzQ2eiBNMjUxLjE3OCwzMjIuNjRjMC4xOTgsMCwwLjM4Ny0wLjA0MiwwLjU2Ny0wLjEyNWMwLjE4Mi0wLjA4NCwwLjMzOC0wLjE5NiwwLjQ3MS0wLjMzNgoJCQkJYzAuMTM1LTAuMTQyLDAuMjQtMC4zMDQsMC4zMTgtMC40ODljMC4wNzgtMC4xODUsMC4xMTgtMC4zNzgsMC4xMTgtMC41NzZjMC0wLjIwNS0wLjA0LTAuNC0wLjExOC0wLjU4NQoJCQkJYy0wLjA3OC0wLjE4NS0wLjE4NC0wLjM0OS0wLjMxOC0wLjQ4OWMtMC4xMzMtMC4xNDItMC4yODktMC4yNTQtMC40NzEtMC4zMzhjLTAuMTgtMC4wODQtMC4zNjktMC4xMjUtMC41NjctMC4xMjVoLTIuMjI1djMuMDY1CgkJCQlIMjUxLjE3OHoiLz4KCQkJPGc+CgkJCQk8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMzUyLjEyMywzMjYuNjg1YzAuNTcsMCwxLjAzNSwwLjQ2NSwxLjAzNSwxLjAzNWMwLDAuNTczLTAuNDY1LDEuMDM1LTEuMDM1LDEuMDM1CgkJCQkJYy0wLjU3MiwwLTEuMDM0LTAuNDYyLTEuMDM0LTEuMDM1QzM1MS4wODksMzI3LjE1LDM1MS41NTEsMzI2LjY4NSwzNTIuMTIzLDMyNi42ODV6IE0zNTIuMTIzLDMyOC42MzgKCQkJCQljMC41MDUsMCwwLjkxOC0wLjQwOCwwLjkxOC0wLjkxOGMwLTAuNTA4LTAuNDEzLTAuOTE4LTAuOTE4LTAuOTE4Yy0wLjUxLDAtMC45MjEsMC40MS0wLjkyMSwwLjkxOAoJCQkJCUMzNTEuMjAyLDMyOC4yMywzNTEuNjEzLDMyOC42MzgsMzUyLjEyMywzMjguNjM4eiBNMzUyLjI5NSwzMjcuODA4bDAuMjYyLDAuMzg4YzAuMDE2LDAuMDM0LTAuMDAzLDAuMDQ1LTAuMDM1LDAuMDQ1aC0wLjEzNAoJCQkJCWMtMC4wMjgsMC0wLjA0NS0wLjAwOS0wLjA2Mi0wLjAzNGwtMC4yNTEtMC4zODJoLTAuMTJ2MC4zODJjMCwwLjAyNS0wLjAwOSwwLjAzNC0wLjAzNiwwLjAzNGgtMC4xNDMKCQkJCQljLTAuMDMxLDAtMC4wMzktMC4wMDktMC4wMzktMC4wMzR2LTAuOTc1YzAtMC4wMjUsMC4wMTItMC4wMzQsMC4wMzktMC4wMzRoMC4zNjhjMC4xNzQsMCwwLjM3MywwLjA2OCwwLjM3MywwLjMxMwoJCQkJCUMzNTIuNTE2LDMyNy42OCwzNTIuNDE3LDMyNy43NjgsMzUyLjI5NSwzMjcuODA4eiBNMzUyLjE0LDMyNy42NDZjMC4xMTQsMCwwLjE2NS0wLjA0MywwLjE2NS0wLjEzNAoJCQkJCWMwLTAuMDk0LTAuMDU0LTAuMTMzLTAuMTY4LTAuMTMzaC0wLjE4MnYwLjI2OEgzNTIuMTR6Ii8+CgkJCTwvZz4KCQk8L2c+Cgk8L2c+CjwvZz4KPC9zdmc+Cg==" alt="Boeing Center for Veteran Transition and Military Families" width="494" height="74"></a>
+    </div>
+    <div class="map-frame">
+      <iframe src="https://www.google.com/maps?q=Virginia+Tech+Academic+Building+One%2C+3625+Potomac+Ave%2C+Alexandria%2C+VA+22305&amp;output=embed" title="Map of 3625 Potomac Avenue, Alexandria, VA 22305" loading="lazy" width="600" height="420"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-layout">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">Common questions.</h2>
+      <p>Still have a question? Email <a class="text-link" href="mailto:moonshotrodeo@arrowheadresearch.org">moonshotrodeo@arrowheadresearch.org</a>.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Is Moonshot Rodeo a competition?</summary><div class="faq-a"><p>Moonshot Rodeo is a showcase, not a competition. There are no winners or rankings; it’s a chance to network with builders, mentors, and experts and get direct feedback on your work.</p></div></details>
+      <details class="faq-item"><summary>When and where is Moonshot Rodeo 2027?</summary><div class="faq-a"><p>Presentation day is February 4, 2027 at 3625 Potomac Avenue, Alexandria, VA 22305. The optional build sprint runs January 25–February 3, 2027.</p></div></details>
+      <details class="faq-item"><summary>Do I need to join the build sprint?</summary><div class="faq-a"><p>No. The January 25–February 3, 2027 build sprint is optional and leads into presentation day on February 4. You can apply to build with access to shared tools and expert support (you bring your own materials), bring an existing project, or present a creative solution to a problem in the field. All three ways to present share the same stage and expert panel.</p></div></details>
+      <details class="faq-item"><summary>Do I need a physical prototype?</summary><div class="faq-a"><p>No. We also welcome presentations on creative solutions to real problems, like field workarounds, new processes, or improvised tools. If you solved something hard, it fits.</p></div></details>
+      <details class="faq-item"><summary>What kinds of projects fit?</summary><div class="faq-a"><p>The 2026 projects covered autonomy, software, security, tracking, and RF systems. We also welcome field workarounds, processes, tactics, and improvised tools. The common thread is solving real operational problems.</p></div></details>
+      <details class="faq-item"><summary>Who presents at Moonshot Rodeo?</summary><div class="faq-a"><p>Military and intelligence community builders present their technical work. In 2026, presenters included active-duty soldiers and sailors, Army engineers and technicians, and a Virginia Tech Army ROTC team. <a class="text-link" href="mailto:moonshotrodeo@arrowheadresearch.org">Send us a note</a> if you’re interested in presenting or unsure whether your work fits.</p></div></details>
+      <details class="faq-item"><summary>Can I help without presenting?</summary><div class="faq-a"><p>Yes. <a class="text-link" href="mailto:moonshotrodeo@arrowheadresearch.org">Email us to volunteer</a>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <div class="wrap closing-inner">
+    <h2 id="closing-title">Have a project or field solution you want to present?</h2>
+    <p>Presentation day is February 4, 2027. The application starts with a short description of your project.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="closing-apply">Apply to present <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost btn-lg" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Moonshot+Rodeo+2027&amp;dates=20270204/20270205&amp;location=3625+Potomac+Avenue%2C+Alexandria%2C+VA+22305&amp;details=Military+and+intelligence+community+builders+present+prototypes+and+field+solutions+to+an+expert+panel.+Details%3A+https%3A%2F%2Farrowheadresearch.org%2Fmoonshot-rodeo%2F" target="_blank" rel="noopener" data-cta="gcal">Add to Google Calendar</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <section class="footer-partners" aria-labelledby="partners-title">
+      <h2 id="partners-title" class="label">Sponsors</h2>
+      <div class="partner-logos landing-partner-logos"><a class="partner-logo irongate-logo" href="https://irongatevc.com/" aria-label="IronGate Capital Advisors"><img src="./assets/partners/irongate-logo-eagle.png" alt="IronGate" width="600" height="600" loading="lazy"></a><a class="partner-logo" href="https://www.codemetal.ai/" aria-label="Code Metal"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzEgNDYiIGZpbGw9ImN1cnJlbnRDb2xvciIgYXJpYS1oaWRkZW49InRydWUiIGZvY3VzYWJsZT0iZmFsc2UiIGNsYXNzPSJibG9jayBoLVszNHB4XSB3LVsxMjZweF0gbGc6aC1bNDZweF0gbGc6dy1bMTcxcHhdIHRleHQtb2ZmLXdoaXRlIj48cGF0aCBkPSJNMjUuMjQ0MyA4Ljc3NjE4TDM5LjI0NzcgMjIuNzc5NUwyNS4yNDQzIDM2Ljc4MjlMMjEuNTQzNCAzMy4wODJMMzEuODQ1OSAyMi43Nzk0TDIxLjU0MzQgMTIuNDc3MUwyNS4yNDQzIDguNzc2MThaIj48L3BhdGg+PHBhdGggZD0iTTIzLjQ0MiAxNy42MjgyTDE4LjI5MDcgMjIuNzc5NEwyMy40NDIgMjcuOTMwNkwxOS43NDExIDMxLjYzMTVMMTAuODg5MiAyMi43Nzk1TDE5Ljc0MTEgMTMuOTI3NEwyMy40NDIgMTcuNjI4MloiPjwvcGF0aD48cGF0aCBkPSJNMjguNzY5MyAyMi43Nzk1TDI1LjA2ODQgMjYuNDgwM0wyMS4zNjc1IDIyLjc3OTVMMjUuMDY4NCAxOS4wNzg2TDI4Ljc2OTMgMjIuNzc5NVoiPjwvcGF0aD48cGF0aCBkPSJNMTU1Ljk0IDMwLjczMTdWMTQuNjkwMUgxNTkuMTcyVjMwLjczMTdIMTU1Ljk0WiI+PC9wYXRoPjxwYXRoIGQ9Ik0xNDYuOTQ1IDMwLjg2OTFDMTQ0LjQwMSAzMC44NjkxIDE0Mi41NjggMjkuNjU0NiAxNDIuNTY4IDI3LjQwODdDMTQyLjU2OCAyNC45MTA5IDE0NC40NDcgMjMuNDkgMTQ3Ljk3NiAyMy40OUgxNTAuMzE0VjIyLjkxNzFDMTUwLjMxNCAyMS44NCAxNDkuNTU3IDIxLjE3NTUgMTQ4LjE1OSAyMS4xNzU1QzE0Ni45MjIgMjEuMTc1NSAxNDYuMDk3IDIxLjcyNTUgMTQ1Ljk2IDIyLjU5NjNIMTQyLjg0M0MxNDMuMDcyIDIwLjMyNzYgMTQ1LjE4IDE4LjgxNTEgMTQ4LjI5NyAxOC44MTUxQzE1MS41OTcgMTguODE1MSAxNTMuNDk5IDIwLjI4MTcgMTUzLjQ5OSAyMy4xMDA0VjI3LjI3MTJDMTUzLjQ5OSAyNy44OSAxNTMuNzI4IDI4LjAwNDYgMTU0LjIzMiAyOC4wMDQ2SDE1NC42MjJWMzAuNzMxNkgxNTIuOTcyQzE1MS4zNjggMzAuNzMxNiAxNTAuNzk1IDI5Ljk3NTQgMTUwLjc5NSAyOC45MjEyVjI4Ljg1MjVDMTQ5Ljk3IDMwLjExMjkgMTQ4Ljc3OCAzMC44NjkxIDE0Ni45NDUgMzAuODY5MVpNMTQ3LjU2NCAyOC41MzE3QzE0OS4yNTkgMjguNTMxNyAxNTAuMzE0IDI3LjQ3NzUgMTUwLjMxNCAyNS44NzMzVjI1LjY0NDJIMTQ3LjkzQzE0Ni41NTUgMjUuNjQ0MiAxNDUuODIyIDI2LjE0ODMgMTQ1LjgyMiAyNy4xNTY3QzE0NS44MjIgMjguMDA0NiAxNDYuNDg3IDI4LjUzMTcgMTQ3LjU2NCAyOC41MzE3WiI+PC9wYXRoPjxwYXRoIGQ9Ik0xMzguNzYzIDMwLjczMTZDMTM2LjUxNyAzMC43MzE2IDEzNS4zOTQgMjkuNjA4NyAxMzUuMzk0IDI3LjM2MjlWMjEuNjc5NkgxMzMuNDQ2VjE4Ljk1MjZIMTM1LjM5NFYxNS42NTI2SDEzOC42MjVWMTguOTUyNkgxNDEuMzk4VjIxLjY3OTZIMTM4LjYyNVYyNi44MzU4QzEzOC42MjUgMjcuNjYwOCAxMzguOTQ2IDI4LjAwNDYgMTM5Ljc5NCAyOC4wMDQ2SDE0MS4zOThWMzAuNzMxNkgxMzguNzYzWiI+PC9wYXRoPjxwYXRoIGQ9Ik0xMjcuMTE3IDMwLjg2OTFDMTIzLjE5OCAzMC44NjkxIDEyMC44MzcgMjguNTA4NyAxMjAuODM3IDI0Ljg2NUMxMjAuODM3IDIxLjE5ODQgMTIzLjI0NCAxOC44MTUxIDEyNi44ODcgMTguODE1MUMxMzAuMzk0IDE4LjgxNTEgMTMyLjgyMyAyMS4wMzggMTMyLjgyMyAyNC41MjEzQzEzMi44MjMgMjQuODY1IDEzMi44MjMgMjUuMjA4OCAxMzIuOCAyNS41OTgzSDEyNC4yMDZWMjUuNzEyOUMxMjQuMjA2IDI3LjM4NTggMTI1LjM1MiAyOC40MTcxIDEyNi45NzkgMjguNDE3MUMxMjguMjg1IDI4LjQxNzEgMTI5LjIyNSAyNy44NDQyIDEyOS41IDI2Ljc5SDEzMi43MDhDMTMyLjM0MSAyOS4wMzU4IDEzMC4yNTYgMzAuODY5MSAxMjcuMTE3IDMwLjg2OTFaTTEyNC4yNTIgMjMuNDQ0MkgxMjkuNTkyQzEyOS4zNjIgMjIuMDIzNCAxMjguNCAyMS4yMjEzIDEyNi45MzMgMjEuMjIxM0MxMjUuNTU4IDIxLjIyMTMgMTI0LjQ4MSAyMi4wNDYzIDEyNC4yNTIgMjMuNDQ0MloiPjwvcGF0aD48cGF0aCBkPSJNMTAwLjY0MSAzMC43MzE2VjE4Ljk1MjZIMTAzLjQ2TDEwMy43MzUgMjAuNDE5MkMxMDQuNDIyIDE5LjUwMjYgMTA1LjQ1NCAxOC44MTUxIDEwNy4xNzIgMTguODE1MUMxMDguNjM5IDE4LjgxNTEgMTEwLjAxNCAxOS4zNjUxIDExMC43NDcgMjAuODA4OEMxMTEuNTQ5IDE5LjU3MTMgMTEyLjkwMSAxOC44MTUxIDExNC43MTIgMTguODE1MUMxMTcuMTQxIDE4LjgxNTEgMTE5LjA4OSAyMC4xNjcxIDExOS4wODkgMjMuODU2N1YzMC43MzE2SDExNS44NThWMjQuMDE3MUMxMTUuODU4IDIyLjM0NDIgMTE1LjIxNiAyMS40NzM0IDExMy44MTggMjEuNDczNEMxMTIuNDIgMjEuNDczNCAxMTEuNDgxIDIyLjQ1ODggMTExLjQ4MSAyNC4xNzc1VjMwLjczMTZIMTA4LjI0OVYyNC4wMTcxQzEwOC4yNDkgMjIuMzQ0MiAxMDcuNjA4IDIxLjQ3MzQgMTA2LjE4NyAyMS40NzM0QzEwNC43ODkgMjEuNDczNCAxMDMuODcyIDIyLjUwNDYgMTAzLjg3MiAyNC4yMDA0VjMwLjczMTZIMTAwLjY0MVoiPjwvcGF0aD48cGF0aCBkPSJNOTMuMDc3NSAzMC44NjkxQzg5LjE1ODcgMzAuODY5MSA4Ni43OTgzIDI4LjUwODcgODYuNzk4MyAyNC44NjVDODYuNzk4MyAyMS4xOTg0IDg5LjIwNDYgMTguODE1MSA5Mi44NDgzIDE4LjgxNTFDOTYuMzU0NSAxOC44MTUxIDk4Ljc4MzcgMjEuMDM4IDk4Ljc4MzcgMjQuNTIxM0M5OC43ODM3IDI0Ljg2NSA5OC43ODM3IDI1LjIwODggOTguNzYwNyAyNS41OTgzSDkwLjE2NzFWMjUuNzEyOUM5MC4xNjcxIDI3LjM4NTggOTEuMzEyOSAyOC40MTcxIDkyLjk0IDI4LjQxNzFDOTQuMjQ2MiAyOC40MTcxIDk1LjE4NTggMjcuODQ0MiA5NS40NjA4IDI2Ljc5SDk4LjY2OTFDOTguMzAyNCAyOS4wMzU4IDk2LjIxNyAzMC44NjkxIDkzLjA3NzUgMzAuODY5MVpNOTAuMjEyOSAyMy40NDQySDk1LjU1MjRDOTUuMzIzMyAyMi4wMjM0IDk0LjM2MDggMjEuMjIxMyA5Mi44OTQxIDIxLjIyMTNDOTEuNTE5MSAyMS4yMjEzIDkwLjQ0MjEgMjIuMDQ2MyA5MC4yMTI5IDIzLjQ0NDJaIj48L3BhdGg+PHBhdGggZD0iTTc4LjE3NjMgMzAuODY5MkM3NS4wMTM4IDMwLjg2OTIgNzIuNjk5MiAyOC41NTQ2IDcyLjY5OTIgMjQuODE5MkM3Mi42OTkyIDIxLjE3NTUgNzUuMDEzOCAxOC44MTUxIDc4LjE1MzMgMTguODE1MUM3OS44MDMzIDE4LjgxNTEgODAuOTcyMSAxOS40Nzk3IDgxLjcwNTQgMjAuNDE5MlYxNC42OTAxSDg0LjkzNjZWMzAuNzMxN0g4Mi4xMTc5TDgxLjc5NzEgMjkuMDgxN0M4MS4wNDA4IDMwLjA5IDc5Ljg3MjEgMzAuODY5MiA3OC4xNzYzIDMwLjg2OTJaTTc4Ljg4NjcgMjguMjMzOEM4MC42MjgzIDI4LjIzMzggODEuNzUxMiAyNi45MDQ2IDgxLjc1MTIgMjQuODY1QzgxLjc1MTIgMjIuODAyNiA4MC42MjgzIDIxLjQ1MDUgNzguODg2NyAyMS40NTA1Qzc3LjEyMjEgMjEuNDUwNSA3NS45OTkyIDIyLjc3OTYgNzUuOTk5MiAyNC44NDIxQzc1Ljk5OTIgMjYuOTA0NiA3Ny4xMjIxIDI4LjIzMzggNzguODg2NyAyOC4yMzM4WiI+PC9wYXRoPjxwYXRoIGQ9Ik02NS4xNjg5IDMwLjg2OTFDNjEuNDEwNiAzMC44NjkxIDU4Ljk1ODUgMjguNDYyOSA1OC45NTg1IDI0Ljg0MjFDNTguOTU4NSAyMS4yMjEzIDYxLjQxMDYgMTguODE1MSA2NS4xNjg5IDE4LjgxNTFDNjguOTI3MiAxOC44MTUxIDcxLjM3OTIgMjEuMjIxMyA3MS4zNzkyIDI0Ljg0MjFDNzEuMzc5MiAyOC40NjI5IDY4LjkyNzIgMzAuODY5MSA2NS4xNjg5IDMwLjg2OTFaTTY1LjE2ODkgMjguMjMzN0M2Ni45NzkzIDI4LjIzMzcgNjguMTAyMiAyNi44MzU4IDY4LjEwMjIgMjQuODQyMUM2OC4xMDIyIDIyLjg0ODQgNjYuOTc5MyAyMS40NTA1IDY1LjE2ODkgMjEuNDUwNUM2My4zNTg1IDIxLjQ1MDUgNjIuMjU4NSAyMi44NDg0IDYyLjI1ODUgMjQuODQyMUM2Mi4yNTg1IDI2LjgzNTggNjMuMzU4NSAyOC4yMzM3IDY1LjE2ODkgMjguMjMzN1oiPjwvcGF0aD48cGF0aCBkPSJNNTEuOTE1MyAzMC44NjkxQzQ4LjE3OTkgMzAuODY5MSA0NS45MTExIDI4LjU1NDYgNDUuOTExMSAyNC44NDIxQzQ1LjkxMTEgMjEuMTk4NCA0OC4yOTQ0IDE4LjgxNTEgNTIuMDI5OCAxOC44MTUxQzU1LjIzODEgMTguODE1MSA1Ny4yMzE5IDIwLjU1NjcgNTcuNjkwMiAyMy4zNTI1SDU0LjMyMTVDNTQuMDQ2NSAyMi4xODM4IDUzLjI0NDQgMjEuNDUwNSA1MS45ODQgMjEuNDUwNUM1MC4yODgyIDIxLjQ1MDUgNDkuMjExMSAyMi44NDg0IDQ5LjIxMTEgMjQuODQyMUM0OS4yMTExIDI2Ljg1ODggNTAuMjY1MyAyOC4yMzM3IDUxLjk4NCAyOC4yMzM3QzUzLjI2NzMgMjguMjMzNyA1NC4wOTIzIDI3LjQ3NzUgNTQuMzQ0NCAyNi4yODU4SDU3LjcxMzFDNTcuMjU0OCAyOS4xMDQ2IDU1LjEyMzYgMzAuODY5MSA1MS45MTUzIDMwLjg2OTFaIj48L3BhdGg+PC9zdmc+" alt="Code Metal"></a><a class="partner-logo" href="https://www.vastvision.io/" aria-label="VastVision"><img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSI0NTggODggMTI5NSAyMDAiIGNsYXNzPSJoLVsxM3B4XSB3LWF1dG8gdGV4dC13aGl0ZSIgZmlsbD0iY3VycmVudENvbG9yIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNNjQzLjczOCAxNDMuMDc3TDYxMC45MDYgMjIxLjY4N0w1NzkuNzU2IDE0My4wNzdINTMzLjA5NEw1ODYuNDc3IDI3MS44NjNINjMzLjM5N0w2ODYuOTEgMTQzLjA3N0g2NDMuNzM4Wk03NTMuODY1IDE0MS4wMTlDNzMzLjU3MSAxNDEuMDE5IDcxMS40NjggMTQ2LjE2NSA2OTYuNzMzIDE1NS45NDNMNzExLjk4NSAxODYuNTYzQzcyMC43NzUgMTc5LjYxNiA3MzQuNjA1IDE3NS4zNyA3NDcuMTQzIDE3NS4zN0M3NjUuMTEgMTc1LjM3IDc3My45IDE4Mi43MDQgNzc0LjY3NSAxOTUuODI3SDc0OC45NTNDNzA4Ljc1NCAxOTUuODI3IDY5MS4zMDQgMjEwLjQ5NCA2OTEuMzA0IDIzNC4yOTVDNjkxLjMwNCAyNTYuNjgyIDcwOC40OTYgMjc0LjA1IDczOS42NDYgMjc0LjA1Qzc1OC41MTggMjc0LjA1IDc3MS40NDQgMjY3Ljc0NiA3NzcuOTA3IDI1NS4yNjZWMjcxLjg2M0g4MjAuMzAzVjIwMC4zM0M4MjAuMTc0IDE1OS40MTcgNzk2LjAwMyAxNDEuMDE5IDc1My44NjUgMTQxLjAxOVpNNzUyLjE4NCAyNDUuNjE3Qzc0MS40NTYgMjQ1LjYxNyA3MzUuMjUyIDI0MC4wODUgNzM1LjI1MiAyMzIuNDk0QzczNS4yNTIgMjI0LjY0NiA3NDAuNTUxIDIxOS4zNzEgNzU1LjE1NyAyMTkuMzcxSDc3NC42NzVWMjMwLjU2NEM3NzEuMTg1IDI0MC43MjggNzYyLjI2NiAyNDUuNjE3IDc1Mi4xODQgMjQ1LjYxN1pNODk1LjkxOCAyNzQuMDVDOTM3LjkyNyAyNzQuMDUgOTYwLjAzIDI1NS41MjQgOTYwLjAzIDIzMS43MjJDOTYwLjAzIDE4MC42NDUgODgzLjc2OCAxOTkuODE1IDg4My43NjggMTgxLjkzMkM4ODMuNzY4IDE3Ny4xNzEgODg5LjE5NyAxNzIuOTI2IDkwNC41NzkgMTcyLjkyNkM5MTYuMDgyIDE3Mi45MjYgOTI5LjAwOCAxNzUuMjQxIDk0MS45MzQgMTgyLjQ0Nkw5NTUuNTA2IDE1MS44MjZDOTQyLjU4IDE0NC43NSA5MjIuNTQ1IDE0MC44OSA5MDQuMzIgMTQwLjg5Qzg2My43MzMgMTQwLjg5IDg0MS4yNDMgMTU5LjQxNyA4NDEuMjQzIDE4My42MDRDODQxLjI0MyAyMzUuMTk2IDkxNy43NjMgMjE1LjM4MyA5MTcuNzYzIDIzMi44OEM5MTcuNzYzIDIzOC4yODQgOTEyLjcyMiAyNDEuNjI5IDg5Ny40NjkgMjQxLjYyOUM4ODEuNyAyNDEuNjI5IDg2NC4yNSAyMzcuMTI2IDg1Mi4zNTkgMjI5LjY2NEw4MzguNjU3IDI2MC42N0M4NTEuMTk1IDI2OC41MTggODczLjk0NSAyNzQuMDUgODk1LjkxOCAyNzQuMDVaTTEwNTcuNzUgMjM1LjA2N0MxMDU0IDIzNy42NCAxMDQ4Ljk2IDIzOS4wNTYgMTA0My45MiAyMzkuMDU2QzEwMzUuNzcgMjM5LjA1NiAxMDMwLjM1IDIzMy43ODEgMTAzMC4zNSAyMjQuMjZWMTgxLjQxN0gxMDU5Ljk1VjE0Ny43MDlIMTAzMC4zNVYxMTQuMjU4SDk4NC44NDdWMTQ3LjcwOUg5NjUuOTc2VjE4MS40MTdIOTg0Ljg0N1YyMjQuNzc1Qzk4NC44NDcgMjU3Ljg0IDEwMDQuMjQgMjczLjkyMiAxMDM3LjQ1IDI3My45MjJDMTA0OS4zNSAyNzMuOTIyIDEwNjEuMTEgMjcxLjYwNiAxMDY4Ljk5IDI2Ni41ODhMMTA1Ny43NSAyMzUuMDY3Wk0xMTgzLjI2IDE0NS45MDdMMTEzOC43OSAyNDYuOTA0TDEwOTUuMjMgMTQ1LjkwN0gxMDcxLjMyTDExMjYuNzcgMjcxLjg2M0gxMTUwLjE3TDEyMDUuNjIgMTQ1LjkwN0gxMTgzLjI2Wk0xMjM4LjcxIDEyMS43MkMxMjQ3Ljg5IDEyMS43MiAxMjU0LjIyIDExNS4wMyAxMjU0LjIyIDEwNi41MzhDMTI1NC4yMiA5OC40MzI5IDEyNDcuNSA5MiAxMjM4LjcxIDkyQzEyMjkuOTIgOTIgMTIyMy4yIDk4LjY5MDIgMTIyMy4yIDEwNi45MjRDMTIyMy4yIDExNS4yODcgMTIyOS45MiAxMjEuNzIgMTIzOC43MSAxMjEuNzJaTTEyMjcuMzMgMjcxLjg2M0gxMjUwLjIxVjE0NS45MDdIMTIyNy4zM1YyNzEuODYzWk0xMzMwLjM1IDI3My4yNzhDMTM2NC4wOSAyNzMuMjc4IDEzODUuMDMgMjU4Ljc0IDEzODUuMDMgMjM2LjA5NkMxMzg1LjAzIDE4Ny4wNzggMTMwNC43NiAyMTEuMzk0IDEzMDQuNzYgMTgxLjU0NkMxMzA0Ljc2IDE3MS41MSAxMzE0LjU4IDE2NC4zMDYgMTMzNC42MiAxNjQuMzA2QzEzNDcuMDMgMTY0LjMwNiAxMzU5LjY5IDE2Ni44NzkgMTM3MS4yIDE3NC4zNDFMMTM4MS4wMiAxNTYuMzI5QzEzNzAuMDMgMTQ5LjI1MyAxMzUxLjQyIDE0NC44NzggMTMzNC44OCAxNDQuODc4QzEzMDIuNDMgMTQ0Ljg3OCAxMjgyLjAxIDE2MC4wNiAxMjgyLjAxIDE4Mi43MDRDMTI4Mi4wMSAyMzIuODggMTM2Mi4xNSAyMDguNDM1IDEzNjIuMTUgMjM2LjYxMUMxMzYyLjE1IDI0Ny4yOSAxMzUzLjIzIDI1My43MjMgMTMzMi4wMyAyNTMuNzIzQzEzMTUuNDkgMjUzLjcyMyAxMjk4LjMgMjQ4LjE5IDEyODcuNTcgMjQwLjU5OUwxMjc4IDI1OC42MTJDMTI4OC40NyAyNjYuODQ2IDEzMDkuMjggMjczLjI3OCAxMzMwLjM1IDI3My4yNzhaTTE0MjUuMjMgMTIxLjcyQzE0MzQuMjcgMTIxLjcyIDE0NDAuNzQgMTE1LjAzIDE0NDAuNzQgMTA2LjUzOEMxNDQwLjc0IDk4LjQzMjkgMTQzNC4wMiA5MiAxNDI1LjIzIDkyQzE0MTYuMzEgOTIgMTQwOS43MiA5OC42OTAyIDE0MDkuNzIgMTA2LjkyNEMxNDA5LjcyIDExNS4yODcgMTQxNi40NCAxMjEuNzIgMTQyNS4yMyAxMjEuNzJaTTE0MTMuNzIgMjcxLjg2M0gxNDM2LjczVjE0NS45MDdIMTQxMy43MlYyNzEuODYzWk0xNTM0LjcxIDI3My4yNzhDMTU3Mi43MSAyNzMuMjc4IDE2MDAuNSAyNDYuMzg5IDE2MDAuNSAyMDguOTVDMTYwMC41IDE3MS4zODIgMTU3Mi43MSAxNDQuNzUgMTUzNC43MSAxNDQuNzVDMTQ5Ni43IDE0NC43NSAxNDY4Ljc5IDE3MS4zODIgMTQ2OC43OSAyMDguOTVDMTQ2OC43OSAyNDYuNTE4IDE0OTYuODMgMjczLjI3OCAxNTM0LjcxIDI3My4yNzhaTTE1MzQuNzEgMjUzLjMzN0MxNTEwLjI4IDI1My4zMzcgMTQ5MS45MiAyMzUuNzEgMTQ5MS45MiAyMDguOTVDMTQ5MS45MiAxODIuMDYgMTUxMC4yOCAxNjQuNjkxIDE1MzQuNzEgMTY0LjY5MUMxNTU5LjE0IDE2NC42OTEgMTU3Ny4zNiAxODIuMDYgMTU3Ny4zNiAyMDguOTVDMTU3Ny4zNiAyMzUuNzEgMTU1OS4xNCAyNTMuMzM3IDE1MzQuNzEgMjUzLjMzN1pNMTcwMC4wMyAxNDQuNzVDMTY3OS44NiAxNDQuNzUgMTY2My43IDE1Mi4wODMgMTY1NC4yNyAxNjQuOTQ5VjE0NS45MDdIMTYzMi4zVjI3MS44NjNIMTY1NS4xN1YyMDcuMDJDMTY1NS4xNyAxNzkuNzQ0IDE2NzAuOTQgMTY1LjIwNiAxNjk1LjM3IDE2NS4yMDZDMTcxNy4wOSAxNjUuMjA2IDE3MjkuNSAxNzcuMyAxNzI5LjUgMjAyLjAwMlYyNzEuODYzSDE3NTIuNVYxOTkuNDI5QzE3NTIuNjMgMTYyLjM3NiAxNzMwLjc5IDE0NC43NSAxNzAwLjAzIDE0NC43NVoiPjwvcGF0aD48cGF0aCBkPSJNNTMzLjIyMSAxNDMuMDc2TDUxOC44NzMgMTA2LjY2Nkg0NjJMNDc2Ljk5NCAxNDMuMDc2SDUzMy4yMjFaIj48L3BhdGg+PC9zdmc+" alt="VastVision"></a><a class="partner-logo ots-logo" href="https://www.optechsolutions.us/" target="_blank" rel="noopener"><img src="./assets/partners/ots-logo.png" alt="Operational Technical Solutions" width="1438" height="1792" loading="lazy"></a><div class="partner-logo arena-logo"><img src="./assets/partners/arena-advantage-group-logo.svg" alt="Arena Advantage Group" loading="lazy"></div><a class="partner-logo tenaxiom-logo" href="https://www.tenaxiom.tech/" target="_blank" rel="noopener"><img src="./assets/partners/tenaxiom-technology-logo.png" alt="Tenaxiom Technology" width="960" height="217" loading="lazy"></a></div>
+    </section>
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="15.2" cy="16.6" rx="11.6" ry="10.6" transform="rotate(-18 15.2 16.6)"/><ellipse cx="17" cy="15.4" rx="9.4" ry="8.6" transform="rotate(-18 17 15.4)"/><rect class="lasso-wrap" x="3.2" y="16.4" width="6.4" height="4.6" rx="1.6" transform="rotate(-28 6.4 18.7)" fill="#0c1411"/><path d="M5.1 17.2l2.4 3.9" transform="rotate(-28 6.4 18.7)" stroke-width="1.5"/></svg> Moonshot Rodeo<span class="tm">™</span></p>
+        <p class="muted">Engineering innovation from the battlefield. A prototype showcase by <a class="text-link" href="https://arrowheadresearch.org">Arrowhead Research</a>.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p class="label">Event</p>
+        <a href="./#tracks">Ways to present</a>
+        <a href="./build-sprint/">Build sprint</a>
+        <a href="./#recap">2026 recap</a>
+        <a href="./#venue">Venue</a>
+        <a href="./#faq">FAQ</a>
+      </nav>
+      <div>
+        <p class="label">Contact</p>
+        <a href="mailto:moonshotrodeo@arrowheadresearch.org">moonshotrodeo@arrowheadresearch.org</a>
+      </div>
+    </div>
+    <p class="footer-legal">© 2026 Arrowhead Research. Moonshot Rodeo™.</p>
+  </div>
+</footer>
+<div class="sticky-cta" data-sticky-cta hidden>
+  <p><strong>Feb 4, 2027</strong><span>Alexandria, VA</span></p>
+  <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSf_Ubf0xR1-YBlCTn87MaXaGOxG4RZdPN51F5zK_tqhxJaBOA/viewform?usp=dialog" target="_blank" rel="noopener" data-cta="sticky-apply">Apply to present</a>
+</div>
+<script>
+document.documentElement.classList.add('js');
+
+// Mobile navigation
+const menu = document.querySelector('.menu-toggle');
+const nav = document.getElementById('site-nav');
+function setMenu(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', String(open));
+  menu.querySelector('.menu-text').textContent = open ? 'Close' : 'Menu';
+}
+menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
+});
+
+// Countdown to presentation day
+const countdown = document.querySelector('[data-countdown]');
+if (countdown) {
+  const target = new Date(countdown.dataset.countdown).getTime();
+  const units = { days: 864e5, hours: 36e5, minutes: 6e4 };
+  const tick = () => {
+    let remaining = Math.max(0, target - Date.now());
+    if (remaining === 0) { countdown.hidden = true; return; }
+    for (const [unit, size] of Object.entries(units)) {
+      const value = Math.floor(remaining / size);
+      remaining -= value * size;
+      countdown.querySelector(`[data-unit="${unit}"]`).textContent = unit === 'days' ? value : String(value).padStart(2, '0');
+    }
+  };
+  tick();
+  setInterval(tick, 30000);
+}
+
+// Sticky mobile CTA appears once the first call to action scrolls away
+const sticky = document.querySelector('[data-sticky-cta]');
+const firstCta = document.querySelector('.hero-actions');
+const closing = document.querySelector('.closing');
+if (sticky && firstCta && 'IntersectionObserver' in window) {
+  sticky.hidden = false;
+  let pastHero = false, atClosing = false;
+  const update = () => sticky.classList.toggle('is-visible', pastHero && !atClosing);
+  new IntersectionObserver(([entry]) => { pastHero = !entry.isIntersecting && entry.boundingClientRect.top < 0; update(); }).observe(firstCta);
+  if (closing) new IntersectionObserver(([entry]) => { atClosing = entry.isIntersecting; update(); }).observe(closing);
+}
+
+// Reveal content on scroll
+const revealables = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('is-in'); observer.unobserve(entry.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  revealables.forEach((element, index) => {
+    element.style.transitionDelay = `${(index % 4) * 70}ms`;
+    observer.observe(element);
+  });
+} else {
+  revealables.forEach(element => element.classList.add('is-in'));
+}
+
+// Highlight the active track in the build sprint sub-navigation
+const trackLinks = [...document.querySelectorAll('.track-nav a')];
+if (trackLinks.length && 'IntersectionObserver' in window) {
+  const byId = new Map(trackLinks.map(link => [link.hash.slice(1), link]));
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) trackLinks.forEach(link => link.classList.toggle('is-active', link === byId.get(entry.target.id)));
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  byId.forEach((_, id) => { const section = document.getElementById(id); if (section) observer.observe(section); });
+}
+
+// Lightweight engagement events for any analytics tag added later (e.g. gtag or dataLayer)
+document.addEventListener('click', event => {
+  const cta = event.target.closest('[data-cta]');
+  if (!cta) return;
+  const detail = { event: 'cta_click', cta: cta.dataset.cta, href: cta.href };
+  (window.dataLayer = window.dataLayer || []).push(detail);
+});
+
+</script>
+</body>
+</html>
