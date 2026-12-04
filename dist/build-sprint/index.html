@@ -175,7 +175,8 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .track-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .track-card:hover figure img{transform:scale(1.04)}
 .track-body{padding:24px 24px 28px;display:flex;flex-direction:column;flex:1}
-.track-body p:not(.track-tag){font-size:16px;flex:1}
+.track-body p:not(.track-tag){font-size:16px}
+.track-body>p:not(.track-tag),.track-description{flex:1}
 .track-tag{color:var(--signal)!important;margin:0 0 10px}
 .track-body h3{font-size:28px;font-weight:800;font-variation-settings:'wdth' 80;color:var(--on-dark)}
 .track-body .arrow-link{align-self:flex-start;margin-top:8px}
@@ -412,7 +413,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
       "@type": "Event",
       "@id": "https://arrowheadresearch.org/moonshot-rodeo/build-sprint/#event-sprint-2027",
       "name": "Moonshot Rodeo 2027 Build Sprint",
-      "description": "An optional build sprint with focused build time, shared tools, and expert advisors at BuildMo, leading into Moonshot Rodeo presentation day. Participants source and fund their own parts and components.",
+      "description": "An optional build sprint with focused build time, shared tools, and expert advisors at BuildMo, leading into Moonshot Rodeo presentation day. Plan to source and fund your own parts and components. If cost is a barrier, tell us what you need. We may be able to lend equipment we have on hand or help cover part of the cost.",
       "startDate": "2027-01-25",
       "endDate": "2027-02-03",
       "eventStatus": "https://schema.org/EventScheduled",
@@ -497,7 +498,10 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
         <p class="eyebrow">Track 01 · Build Sprint</p>
         <h2 id="sprint-title">Tools and advice for your project.</h2>
       </div>
-      <p class="section-intro">Discuss your project and which shared tools or advice would help as part of your application. Bring your own materials: participants source and fund their own parts and components. The sprint provides workspace, shared tools, and expert support.</p>
+      <div class="section-intro">
+        <p>Discuss your project and which shared tools or advice would help as part of your application. The sprint provides workspace, shared tools, and expert support.</p>
+        <p>Plan to source and fund your own parts and components. If cost is a barrier, tell us what you need. We may be able to lend equipment we have on hand or help cover part of the cost.</p>
+      </div>
     </div>
     <ul class="schedule" aria-label="Build sprint and presentation schedule">
       <li><span class="label">Build sprint</span><strong>January 25 – February 3, 2027</strong><span class="muted">BuildMo, 5380 Eisenhower Ave, Alexandria</span></li>

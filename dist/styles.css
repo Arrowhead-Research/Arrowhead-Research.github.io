@@ -148,7 +148,8 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .track-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .track-card:hover figure img{transform:scale(1.04)}
 .track-body{padding:24px 24px 28px;display:flex;flex-direction:column;flex:1}
-.track-body p:not(.track-tag){font-size:16px;flex:1}
+.track-body p:not(.track-tag){font-size:16px}
+.track-body>p:not(.track-tag),.track-description{flex:1}
 .track-tag{color:var(--signal)!important;margin:0 0 10px}
 .track-body h3{font-size:28px;font-weight:800;font-variation-settings:'wdth' 80;color:var(--on-dark)}
 .track-body .arrow-link{align-self:flex-start;margin-top:8px}
