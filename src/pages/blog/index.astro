@@ -7,7 +7,7 @@ import { getCollection } from "astro:content";
 const metadata = {
   title: "Blog",
   description:
-    "News, updates, and insights from Arrowhead Research — engineering, competitions, and the future of defense innovation.",
+    "Event recaps, technical articles, and news from Arrowhead Research.",
 };
 
 const posts = (await getCollection("blog"))
@@ -18,12 +18,12 @@ const posts = (await getCollection("blog"))
 <Layout {...metadata}>
   <Hero
     title="From the Field"
-    subtitle="Event recaps, technical write-ups, and lessons learned from the people doing the work."
-    compact
+    subtitle="Recaps and technical notes from Arrowhead Research members."
     videoSrc="/videos/banner_video_2.mp4"
+    poster="/images/homepage/banner-2-poster.webp"
   />
 
-  <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
+  <section class="px-4 py-16 sm:py-24">
     <div class="mx-auto max-w-7xl">
       {
         posts.length === 0 ? (

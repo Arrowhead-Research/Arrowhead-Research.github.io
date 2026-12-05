@@ -11,9 +11,7 @@ interface Props {
 const { post } = Astro.props;
 ---
 
-<article
-  class="hover-lift group overflow-hidden rounded-lg border border-gray-200 bg-white dark:border-gray-700 dark:bg-dark-gray-light"
->
+<article class="group overflow-hidden border-t border-[var(--notebook-line)]">
   {
     post.image && (
       <a href={`/blog/${post.slug}/`} class="block overflow-hidden">
@@ -34,7 +32,7 @@ const { post } = Astro.props;
       post.tags && post.tags.length > 0 && (
         <div class="mb-3 flex flex-wrap gap-2">
           {post.tags.map((tag) => (
-            <span class="rounded-full bg-jade-green/10 px-2.5 py-0.5 text-xs font-medium text-brand-text">
+            <span class="border border-[var(--notebook-line)] bg-[var(--notebook-tint)] px-2.5 py-0.5 text-xs font-medium text-brand-text">
               {tag}
             </span>
           ))}

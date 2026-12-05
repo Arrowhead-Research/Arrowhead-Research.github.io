@@ -1,25 +1,25 @@
 /* Moonshot Rodeo — field-briefing identity. Arrowhead green, signal amber, night ink. */
 :root{
   color-scheme:light;
-  --night:#0c1411;
-  --night-2:#14201b;
-  --night-line:#26352e;
-  --paper:#f7f6f1;
-  --tint:#eeede5;
+  --night:var(--notebook-paper, #fafaf6);
+  --night-2:var(--notebook-event-tint, #f6eedb);
+  --night-line:var(--notebook-line, #c6d0c4);
+  --paper:var(--notebook-paper, #fafaf6);
+  --tint:var(--notebook-tint, #edf3eb);
   --card:#ffffff;
-  --ink:#121a16;
-  --muted:#56625b;
-  --line:#d9d8ce;
-  --green:#2b8a50;
-  --green-deep:#1f6b3d;
+  --ink:var(--notebook-ink, #2d2e2d);
+  --muted:var(--notebook-muted, #545c55);
+  --line:var(--notebook-line, #c6d0c4);
+  --green:var(--notebook-jade, #2c8753);
+  --green-deep:var(--notebook-accent, #1f6b3f);
   --signal:#f2b705;
   --signal-hover:#ffc933;
-  --on-dark:#eef2ef;
-  --on-dark-muted:#a3b1a9;
-  --radius:14px;
-  --display:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
-  --body:'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --on-dark:var(--notebook-ink, #2d2e2d);
+  --on-dark-muted:var(--notebook-muted, #545c55);
+  --radius:2px;
+  --display:var(--notebook-display, system-ui);
+  --body:system-ui,sans-serif;
+  --mono:var(--notebook-mono, monospace);
   --header-h:68px;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -220,7 +220,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .involve-card .arrow-link{align-self:flex-start}
 .involve-card-primary{background:var(--signal);border-color:var(--signal)}
 .involve-card-primary p{color:rgba(12,20,17,.75)}
-.involve-card-primary .arrow-link{color:var(--night)}
+.involve-card-primary .arrow-link{color:var(--ink)}
 .involve-card-primary:hover{border-color:var(--night)}
 
 /* Venue */
@@ -389,3 +389,32 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .arena-logo img{height:82px}
 .tenaxiom-logo img{height:60px}
 @media(max-width:700px){.hero-partner-grid{grid-template-columns:1fr}.hero-partner-grid a{justify-content:flex-start}}
+
+/* Field-notes presentation for the event and sprint. */
+[data-notebook="moonshot"] .site-header,
+[data-notebook="moonshot"] .sticky-cta {background:var(--paper)}
+[data-notebook="moonshot"] .hero-inner {padding:0;max-width:none}
+[data-notebook="moonshot"] .hero-title {font-size:clamp(3rem,7vw,6.25rem);font-weight:650;line-height:.95;text-transform:none}
+[data-notebook="moonshot"] .hero-media {position:static;inset:auto;z-index:auto;margin:0}
+[data-notebook="moonshot"] .hero-media::after {content:none}
+[data-notebook="moonshot"] .hero-media img {height:auto;aspect-ratio:16/10;object-position:60% center}
+[data-notebook="moonshot"] .hero-media figcaption {padding:.625rem 0;border-bottom:1px solid var(--line)}
+[data-notebook="moonshot"] .countdown>div {background:var(--card);border-radius:var(--radius);backdrop-filter:none}
+[data-notebook="moonshot"] :is(.kicker,.page-title em,.section-dark .eyebrow,.schedule .label,.keynote .label,#hero-partners-title) {color:var(--notebook-event)}
+[data-notebook="moonshot"] :is(.btn,.sticky-cta,.track-nav a,.kicker) {border-radius:var(--radius)}
+[data-notebook="moonshot"] .btn-ghost {border-color:var(--green-deep)}
+[data-notebook="moonshot"] .hero-meta a {text-decoration-color:var(--green-deep)}
+[data-notebook="moonshot"] .closing {background:var(--notebook-event-tint)}
+[data-notebook="moonshot"] .section-dark {background:var(--tint)}
+[data-notebook="moonshot"] .section-dark .arrow-link {color:var(--green-deep)}
+[data-notebook="moonshot"] .pulse {animation:none}
+[data-notebook="moonshot"] .track-tag {color:var(--notebook-event)!important}
+[data-notebook="moonshot"] :is(.btn-primary,.skip,.step-num,.involve-card-primary) {color:var(--ink)}
+
+@media (min-width: 48rem) {
+  [data-notebook="moonshot"] .hero-media {align-self:start;margin-top:clamp(1.5rem,5vw,5rem)}
+}
+
+@media (min-width: 1050px) {
+  [data-notebook="moonshot"] #site-nav {gap:clamp(12px,1.45vw,23px);white-space:nowrap}
+}

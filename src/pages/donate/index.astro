@@ -1,0 +1,42 @@
+---
+import { Image } from "astro:assets";
+
+import PageIntro from "@/components/PageIntro.astro";
+import Layout from "@/layouts/Layout.astro";
+
+import workbench from "../../assets/homepage/black-relay-2026-workbench.webp";
+
+const metadata = {
+  title: "Donate",
+  description:
+    "Support Arrowhead Research and help service members practice engineering through hands-on projects.",
+};
+---
+
+<Layout {...metadata}>
+  <PageIntro
+    title="Donate"
+    description="Support hands-on engineering programs and mentorship for military service members."
+  >
+    <a
+      href="https://donorbox.org/arrowhead-research-inc"
+      class="mt-6 inline-flex bg-jade-green-dark px-5 py-3 font-semibold text-white hover:bg-jade-green-strong"
+    >
+      Give through Donorbox
+    </a>
+    <figure slot="media">
+      <Image
+        src={workbench}
+        alt="Black Relay participants work at computers around a shared workbench."
+        widths={[400, 800, 1200]}
+        sizes="(min-width: 768px) 50vw, 92vw"
+        fetchpriority="high"
+      />
+      <figcaption
+        class="notebook-label border-b border-[var(--notebook-line)] py-2"
+      >
+        Workbench / Black Relay 2026
+      </figcaption>
+    </figure>
+  </PageIntro>
+</Layout>

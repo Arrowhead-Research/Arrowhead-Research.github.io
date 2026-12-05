@@ -72,10 +72,11 @@
       href="assets/favicons/apple-touch-icon.png"
       sizes="180x180"
     />
+    <link rel="stylesheet" href="/field-notes/system.css" />
     <link rel="stylesheet" href="styles.css" />
     <script defer src="site.js"></script>
   </head>
-  <body>
+  <body class="field-notes" data-notebook="relay">
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" aria-label="Primary navigation">
       <div class="brand-group">
@@ -106,33 +107,29 @@
     </header>
 
     <main id="main">
-      <section id="top" class="title-hero">
-        <video
-          class="hero-video"
-          src="assets/videos/banner_video_1.mp4"
-          autoplay
-          loop
-          muted
-          playsinline
-          aria-hidden="true"
-        ></video>
-        <div class="hero-video-overlay" aria-hidden="true"></div>
-        <div class="section-shell title-hero-content">
-          <h1
-            class="typewriter-title"
-            aria-label="Black Relay 2026. Not your average hackathon."
-          >
-            <span class="type-line" data-type-text="Black Relay 2026"
-              >Black Relay 2026</span
-            >
-            <em class="type-line" data-type-text="Not your average hackathon..."
-              >Not your average hackathon...</em
-            >
-          </h1>
-          <p class="event-dates">
-            <time datetime="2026-08-15">August 15</time> to
-            <time datetime="2026-11-22">November 22, 2026</time>
-          </p>
+      <section id="top" class="notebook-grid relay-lead" aria-labelledby="relay-title">
+        <div class="notebook-lead">
+          <div>
+            <p class="notebook-label">Event archive</p>
+            <h1 id="relay-title">Black Relay 2026</h1>
+            <p class="relay-subtitle">Safehouse Systems</p>
+            <p class="notebook-label">
+              <time datetime="2026-08-15">August 15</time> to
+              <time datetime="2026-11-22">November 22, 2026</time>
+            </p>
+          </div>
+          <figure>
+            <video
+              src="assets/videos/banner_video_1.mp4"
+              poster="/images/homepage/black-relay-2026-poster.webp"
+              controls
+              preload="none"
+              muted
+              playsinline
+              aria-label="Black Relay workshop video"
+            ></video>
+            <figcaption class="notebook-label">Workshop video / Black Relay</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -180,11 +177,10 @@
           <ul>
             <li>Four-month technical build with an in-person field event</li>
             <li>
-              Designed for engineering talent in the military looking to
-              exercise their unique capabilities.
+              Open to military service members with technical skills.
             </li>
             <li>
-              No contracts or commitments. Participate in your spare time.
+              Participants worked in their spare time without a contract.
             </li>
           </ul>
           <div class="cta-row" aria-label="Primary calls to action">
@@ -229,7 +225,7 @@
 
       <section class="section-shell teams-intro" id="lanes">
         <p class="eyebrow">Team Breakdown</p>
-        <h2>Four teams, one integrated safehouse stack.</h2>
+        <h2>Four teams worked on the same safehouse system.</h2>
       </section>
 
       <section class="team-section team-fabrication">

@@ -21,7 +21,7 @@
   --color-slate-dark: #1a1b1a;
 
   /* Typography */
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: system-ui, sans-serif;
 }
 
 :root {
@@ -113,21 +113,7 @@ body {
   border: none;
 }
 
-/* Homepage notebook */
-.field-notes {
-  --notebook-paper: #fafaf6;
-  --notebook-ink: #2d2e2d;
-  --notebook-muted: #545c55;
-  --notebook-tint: #edf3eb;
-  --notebook-line: #c6d0c4;
-  --notebook-accent: #1f6b3f;
-  --notebook-grid: #2c875315;
-  background: var(--notebook-paper);
-  color: var(--notebook-ink);
-  font-family: system-ui, sans-serif;
-}
-
-.dark .field-notes {
+.dark :is(.field-notes, .notebook-chrome) {
   --notebook-paper: #252925;
   --notebook-ink: #f3f5ec;
   --notebook-muted: #ccd4c9;
@@ -135,26 +121,6 @@ body {
   --notebook-line: #58675a;
   --notebook-accent: #a3e3b5;
   --notebook-grid: #75d89c1c;
-}
-
-.notebook-grid {
-  background-image:
-    linear-gradient(var(--notebook-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--notebook-grid) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-.notebook-display {
-  font-family: "Space Grotesk Variable", system-ui, sans-serif;
-  font-weight: 600;
-}
-
-.notebook-label {
-  color: var(--notebook-accent);
-  font:
-    500 0.75rem/1.55 "IBM Plex Mono",
-    ui-monospace,
-    monospace;
 }
 
 .notebook-link {
@@ -180,4 +146,21 @@ body {
 
 .notebook-action:hover {
   background: #165631;
+}
+
+.field-notes :where(h1, h2, h3, h4) {
+  font-family: var(--notebook-display);
+}
+
+.field-notes :where(article, .hover-lift) {
+  box-shadow: none;
+}
+
+.field-notes .hover-lift:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.field-notes :where(article, section, aside) {
+  border-color: var(--notebook-line);
 }

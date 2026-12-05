@@ -14,7 +14,7 @@ const year = new Date().getFullYear();
 ---
 
 <footer
-  class="border-t border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-slate-dark"
+  class="notebook-chrome border-t border-[var(--notebook-line)] bg-[var(--notebook-tint)]"
 >
   <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
     <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -23,8 +23,7 @@ const year = new Date().getFullYear();
         <p
           class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400"
         >
-          Empowering military servicemembers to transform technical curiosity
-          into real-world capability.
+          An engineering nonprofit for military service members.
         </p>
         <div class="mt-4">
           <DonateButton />
@@ -32,11 +31,7 @@ const year = new Date().getFullYear();
       </div>
 
       <div>
-        <p
-          class="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400"
-        >
-          Navigate
-        </p>
+        <p class="notebook-label">Navigate</p>
         <ul class="mt-3 space-y-2">
           {
             FOOTER_NAV.map((link) => (
@@ -54,11 +49,7 @@ const year = new Date().getFullYear();
       </div>
 
       <div>
-        <p
-          class="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400"
-        >
-          Get in Touch
-        </p>
+        <p class="notebook-label">Get in Touch</p>
         <ul class="mt-3 space-y-2">
           <li>
             <a
@@ -73,7 +64,7 @@ const year = new Date().getFullYear();
     </div>
 
     <div class="mt-10 border-t border-gray-200 pt-6 dark:border-gray-800">
-      <p class="text-center text-xs text-gray-500 dark:text-gray-400">
+      <p class="text-center text-xs text-gray-600 dark:text-gray-400">
         &copy; {year} Arrowhead Research, Inc. All rights reserved. 501(c)(3) nonprofit
         organization.
       </p>

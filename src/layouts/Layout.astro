@@ -1,6 +1,4 @@
 ---
-import "@fontsource-variable/inter/wght.css";
-
 import Footer from "@/components/Footer.astro";
 import GoogleAnalytics from "@/components/GoogleAnalytics.astro";
 import Header from "@/components/Header.astro";
@@ -63,6 +61,7 @@ const image = new URL(ogImage, Astro.site);
       sizes="any"
     />
     <link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/field-notes/system.css" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <script is:inline>
       (() => {
@@ -90,7 +89,7 @@ const image = new URL(ogImage, Astro.site);
       Skip to content
     </a>
     <Header />
-    <main id="main-content" class="flex-1" tabindex="-1">
+    <main id="main-content" class="field-notes flex-1" tabindex="-1">
       <slot />
     </main>
     <Footer />

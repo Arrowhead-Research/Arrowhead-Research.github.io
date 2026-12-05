@@ -6,20 +6,20 @@ interface Props {
   title: string;
   description: string;
   image: ImageMetadata;
+  imageAlt?: string;
   href?: string;
 }
 
-const { title, description, image, href } = Astro.props;
+const { title, description, image, imageAlt, href } = Astro.props;
 ---
 
-<article
-  class="hover-lift group overflow-hidden rounded-lg border border-gray-200 bg-white dark:border-gray-700 dark:bg-dark-gray-light"
->
+<article class="group overflow-hidden border-t border-[var(--notebook-line)]">
   <div class="relative aspect-video overflow-hidden">
     <Image
       src={image}
-      alt={title}
-      widths={[320, 500]}
+      alt={imageAlt ?? title}
+      width={Math.min(800, image.width)}
+      widths={[320, Math.min(800, image.width)]}
       sizes="(min-width: 1280px) 608px, (min-width: 768px) calc((100vw - 4rem) / 2), calc(100vw - 2rem)"
       class="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
     />

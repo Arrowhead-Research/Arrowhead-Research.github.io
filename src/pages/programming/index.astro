@@ -1,6 +1,6 @@
 ---
-import blackRelayImage from "../../../public/images/black-relay.webp";
-import moonshotImage from "../../../public/images/moonshot-rodeo.webp";
+import blackRelayImage from "../../assets/homepage/black-relay-2026-assembly.webp";
+import moonshotImage from "../../../subsites/moonshot-rodeo/assets/photos/demo-floor-2026.webp";
 import competitionsImage from "../../../public/images/technical-competitions.webp";
 import writingImage from "../../../public/images/writing.webp";
 
@@ -18,27 +18,30 @@ const PROGRAMS = [
   {
     title: "Moonshot Rodeo",
     description:
-      "A high-intensity engineering sprint where teams of servicemembers design, build, and demonstrate functional prototypes in a compressed timeline. Participants tackle real-world defense challenges, working from concept through fabrication to live demonstration. Moonshot Rodeo pushes teams beyond their comfort zone and into the realm of rapid, mission-driven innovation.",
+      "Bring a prototype to the showcase and present it to an expert panel. An optional build sprint gives participants access to tools and advisors.",
     image: moonshotImage,
+    imageAlt:
+      "A presenter explains a prototype to two attendees at Moonshot Rodeo",
     href: "/moonshot-rodeo/",
   },
   {
     title: "Black Relay",
     description:
-      "Explore the archive of Black Relay, a multi-phase technical challenge that brought teams together for hardware fabrication, software development, systems integration, and live field testing.",
+      "Teams spent months building hardware and software, then put their systems through a live field test. The archive covers the 2026 event.",
     image: blackRelayImage,
+    imageAlt: "Hands tighten a fastener on a prototype frame at Black Relay",
     href: "/black-relay/",
   },
   {
     title: "Technical Competitions",
     description:
-      "Arrowhead Research fields teams at national and international technical competitions, from robotics challenges to cyber defense exercises. These events provide servicemembers with exposure to cutting-edge problems, peer networks, and the competitive pressure that accelerates learning. Competitions validate skills and build the confidence to tackle increasingly complex challenges.",
+      "Arrowhead Research enters teams in national and international events, including robotics and cybersecurity competitions. Members test their work and meet people in related fields.",
     image: competitionsImage,
   },
   {
     title: "Writing & Presenting",
     description:
-      "Technical talent means nothing if you can't communicate it. Our Writing & Presenting program helps servicemembers develop the skills to author technical papers, deliver conference presentations, and brief senior leaders. Participants learn to translate complex engineering concepts into clear, compelling narratives that drive decisions and influence outcomes.",
+      "Members practice writing technical papers, presenting at conferences, and briefing senior leaders.",
     image: writingImage,
   },
 ];
@@ -47,12 +50,12 @@ const PROGRAMS = [
 <Layout {...metadata}>
   <Hero
     title="Our Programs"
-    subtitle="Hands-on experiences that turn operators into engineers. No lectures. No theory. Real problems, real tools, real results."
-    compact
+    subtitle="Build and test a prototype, enter an engineering competition, or learn to present your work."
     videoSrc="/videos/banner_video_3.mp4"
+    poster="/images/homepage/banner-3-poster.webp"
   />
 
-  <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
+  <section class="px-4 py-16 sm:py-24">
     <div class="mx-auto max-w-7xl">
       <div class="grid gap-8 md:grid-cols-2">
         {
@@ -61,6 +64,7 @@ const PROGRAMS = [
               title={program.title}
               description={program.description}
               image={program.image}
+              imageAlt={program.imageAlt}
               href={program.href}
             />
           ))
@@ -70,24 +74,23 @@ const PROGRAMS = [
   </section>
 
   <section
-    class="border-t border-gray-200 bg-gray-50 px-4 py-16 text-center sm:py-20 dark:border-gray-800 dark:bg-dark-gray-light/30"
+    class="border-t border-gray-200 bg-[var(--notebook-tint)] px-4 py-16 text-center sm:py-20 dark:border-gray-800"
   >
     <div class="mx-auto max-w-2xl">
       <h2
         class="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl dark:text-white"
       >
-        Want to Participate?
+        Get involved
       </h2>
       <p class="mt-4 text-gray-600 dark:text-gray-400">
-        Whether you want to compete, mentor, or sponsor — we want to hear from
-        you. Our programs are open to active duty, guard, reserve, and veteran
-        servicemembers.
+        Contact us to compete, mentor a team, or sponsor an event. Our programs
+        are open to active duty, guard, reserve, and veteran servicemembers.
       </p>
       <div
         class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row"
       >
         <a
-          href="/contact/"
+          href="/get-involved/"
           class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
           Get Involved

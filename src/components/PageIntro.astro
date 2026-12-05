@@ -1,0 +1,27 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<header class="notebook-grid border-b border-[var(--notebook-line)]">
+  <div class="notebook-lead">
+    <div>
+      <h1
+        class="notebook-display text-[clamp(2.75rem,5.5vw,5.5rem)] leading-none tracking-[-0.055em]"
+      >
+        {title}
+      </h1>
+      <p
+        class="mt-5 max-w-[40ch] text-lg leading-relaxed text-[var(--notebook-muted)]"
+      >
+        {description}
+      </p>
+      <slot />
+    </div>
+    <slot name="media" />
+  </div>
+</header>

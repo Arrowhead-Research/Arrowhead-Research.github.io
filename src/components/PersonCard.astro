@@ -12,10 +12,10 @@ const { name, role, bio, image = "/images/placeholder.jpg" } = Astro.props;
 ---
 
 <article
-  class="hover-lift w-full max-w-sm overflow-hidden rounded-lg border border-gray-200 bg-white p-8 text-center dark:border-gray-700 dark:bg-dark-gray-light"
+  class="w-full max-w-sm overflow-hidden border-t border-[var(--notebook-line)] py-5"
 >
   <div
-    class="mx-auto h-40 w-40 overflow-hidden rounded-full border-4 border-jade-green/20"
+    class="aspect-square w-40 overflow-hidden border border-[var(--notebook-line)]"
   >
     <Image
       src={image}

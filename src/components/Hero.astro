@@ -1,80 +1,31 @@
 ---
+import PageIntro from "@/components/PageIntro.astro";
+
 interface Props {
   title: string;
-  subtitle?: string;
-  primaryCta?: { label: string; href: string };
-  secondaryCta?: { label: string; href: string };
-  compact?: boolean;
+  subtitle: string;
   videoSrc: string;
+  poster: string;
 }
 
-const {
-  title,
-  subtitle,
-  primaryCta,
-  secondaryCta,
-  compact = false,
-  videoSrc,
-} = Astro.props;
+const { title, subtitle, videoSrc, poster } = Astro.props;
 ---
 
-<section
-  class={`relative px-4 text-center text-white ${
-    compact ? "py-16 sm:py-20" : "py-20 sm:py-28 lg:py-36"
-  }`}
->
-  <video
-    src={videoSrc}
-    autoplay
-    loop
-    muted
-    playsinline
-    aria-hidden="true"
-    class="absolute inset-0 h-full w-full object-cover"></video>
-
-  <div
-    class="absolute inset-0 bg-gradient-to-b from-dark-gray/80 via-dark-gray/70 to-dark-gray/80"
-  >
-  </div>
-
-  <div class="relative mx-auto max-w-4xl">
-    <h1
-      class={`font-bold tracking-tight ${
-        compact
-          ? "text-3xl sm:text-4xl lg:text-5xl"
-          : "text-4xl sm:text-5xl lg:text-6xl"
-      }`}
+<PageIntro title={title} description={subtitle}>
+  <figure slot="media">
+    <video
+      src={videoSrc}
+      poster={poster}
+      controls
+      preload="none"
+      muted
+      playsinline
+      aria-label="Workshop video"
+      class="aspect-video w-full bg-dark-gray object-cover"></video>
+    <figcaption
+      class="notebook-label border-b border-[var(--notebook-line)] py-2"
     >
-      {title}
-    </h1>
-    {
-      subtitle && (
-        <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-gray-200 sm:text-xl">
-          {subtitle}
-        </p>
-      )
-    }
-    {
-      (primaryCta || secondaryCta) && (
-        <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          {primaryCta && (
-            <a
-              href={primaryCta.href}
-              class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition-all hover:bg-jade-green-strong hover:shadow-xl"
-            >
-              {primaryCta.label}
-            </a>
-          )}
-          {secondaryCta && (
-            <a
-              href={secondaryCta.href}
-              class="inline-flex items-center rounded-md border-2 border-white/30 bg-white/10 px-8 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-all hover:border-white/50 hover:bg-white/20"
-            >
-              {secondaryCta.label}
-            </a>
-          )}
-        </div>
-      )
-    }
-  </div>
-</section>
+      Workshop video
+    </figcaption>
+  </figure>
+</PageIntro>
