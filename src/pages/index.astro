@@ -1,56 +1,26 @@
 ---
-import TrophyIcon from "@/components/TrophyIcon.astro";
-import PenIcon from "@/components/PenIcon.astro";
-import AcademyIcon from "@/components/AcademyIcon.astro";
-import WrenchIcon from "@/components/WrenchIcon.astro";
+import { Image } from "astro:assets";
+
+import "@fontsource-variable/space-grotesk";
+import "@fontsource/ibm-plex-mono/latin-500.css";
+
+import HomepageFilm from "@/components/HomepageFilm.astro";
 import Layout from "@/layouts/Layout.astro";
-import DonateButton from "@/components/DonateButton.astro";
-import Hero from "@/components/Hero.astro";
 import { getOrganizationJsonLd } from "@/lib/metadata";
+
+import moonshotPhoto from "../../subsites/moonshot-rodeo/assets/photos/demo-floor-2026.webp";
+import relayPhoto from "../../subsites/black-relay/assets/black-relay-drive-images/068-img-546a9712800d-36.jpeg";
 
 const metadata = {
   title: "Engineering Nonprofit for Military Servicemembers",
   description:
-    "Arrowhead Research empowers military servicemembers to build, break, and deploy real-world technology. Hands-on engineering for those closest to the fight.",
+    "Arrowhead Research runs engineering sprints, prototype showcases, and field tests for military service members. Explore Moonshot Rodeo and Black Relay.",
 };
 
-const HERO_POSTER = "/videos/banner_video_1-poster.webp";
-
-const VERTICALS = [
-  {
-    title: "Engineering Sprints",
-    description:
-      "72 hours. Real constraints. Working prototypes. Teams design, fabricate, and demo systems that solve actual defense problems.",
-    icon: WrenchIcon,
-  },
-  {
-    title: "Academia & Industry",
-    description:
-      "Partnerships with universities, labs, and defense companies that turn operators into collaborators — not just consumers — of innovation.",
-    icon: AcademyIcon,
-  },
-  {
-    title: "Writing & Presenting",
-    description:
-      "Conference papers. Technical briefs. Lightning talks. We train servicemembers to translate complexity into clarity that moves decisions.",
-    icon: PenIcon,
-  },
-  {
-    title: "Fielding & Competition",
-    description:
-      "Black Relay. Moonshot Rodeo. National challenges. Prove your systems work under pressure, not just on a whiteboard.",
-    icon: TrophyIcon,
-  },
-];
-
-const STATS = [
-  { value: "4", label: "Core Programs" },
-  { value: "100%", label: "Hands-On" },
-  { value: "Veteran Owned", label: "Veteran Supported" },
-  { value: "501(c)(3)", label: "Nonprofit" },
-];
-
-const jsonLd = getOrganizationJsonLd(Astro.site!);
+const poster = "/videos/banner_video_1-poster.webp";
+const organization = getOrganizationJsonLd(Astro.site!);
+const quoteSource =
+  "https://www.linkedin.com/posts/yerilopez_its-always-great-to-work-with-good-people-activity-7426847191102742528-6nLk";
 ---
 
 <Layout {...metadata}>
@@ -58,197 +28,255 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
     slot="head"
     rel="preload"
     as="image"
-    href={HERO_POSTER}
+    href={poster}
     fetchpriority="high"
   />
   <script
     slot="head"
     type="application/ld+json"
     is:inline
-    set:html={JSON.stringify(jsonLd)}
+    set:html={JSON.stringify(organization)}
   />
 
-  <Hero
-    title="BUILD. BREAK. HACK. REPEAT."
-    subtitle="We give military servicemembers the tools, training, and community to engineer solutions at the speed of relevance."
-    primaryCta={{ label: "Get Involved", href: "/contact/" }}
-    secondaryCta={{ label: "See Our Programs", href: "/programming/" }}
-    videoSrc="/videos/banner_video_1.mp4"
-    responsiveVideo={{
-      poster: HERO_POSTER,
-      sources: [
-        {
-          src: "/videos/banner_video_1-mobile.webm",
-          type: 'video/webm; codecs="av01.0.01M.08"',
-          media: "(max-width: 767px)",
-        },
-        {
-          src: "/videos/banner_video_1-mobile.mp4",
-          type: "video/mp4",
-          media: "(max-width: 767px)",
-        },
-        {
-          src: "/videos/banner_video_1.webm",
-          type: 'video/webm; codecs="av01.0.05M.08"',
-        },
-      ],
-    }}
-  />
-
-  <section class="bg-slate-dark px-4 py-6 text-white">
-    <h2 class="mx-auto max-w-5xl text-center">
-      <a
-        href="/moonshot-rodeo/"
-        class="inline-flex flex-col items-center gap-x-4 gap-y-1 rounded-sm sm:flex-row"
+  <div class="field-notes">
+    <section class="notebook-grid border-b border-[var(--notebook-line)]">
+      <div
+        class="mx-auto max-w-[90rem] px-5 pt-6 pb-12 sm:px-10 lg:px-14 lg:pb-18"
       >
-        <span class="text-lg font-bold underline underline-offset-4"
-          >Moonshot Rodeo</span
+        <div
+          class="notebook-label flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-[var(--notebook-line)] pb-3"
         >
-        <span class="text-sm font-normal text-gray-300">
-          <time datetime="2027-02-04">Feb 4, 2027</time> · Alexandria, VA
-        </span>
-      </a>
-    </h2>
-  </section>
-
-  <section
-    class="border-y border-gray-200 bg-white dark:border-gray-800 dark:bg-dark-gray-light"
-  >
-    <div
-      class="mx-auto grid max-w-5xl grid-cols-2 gap-4 px-4 py-8 sm:grid-cols-4 sm:gap-8 sm:py-10"
-    >
-      {
-        STATS.map((stat) => (
-          <div class="text-center">
-            <p class="text-2xl font-bold text-brand-text sm:text-3xl">
-              {stat.value}
+          <span>Arrowhead Research / Field notes</span>
+          <span>Engineering nonprofit</span>
+        </div>
+        <div
+          class="grid items-center gap-8 pt-9 md:grid-cols-[0.86fr_1.14fr] lg:gap-12 lg:pt-14"
+        >
+          <div>
+            <h1
+              class="notebook-display text-[clamp(2.65rem,5.7vw,6.4rem)] leading-[0.94] tracking-[-0.065em]"
+            >
+              Build. Break.<br />Hack. Repeat.
+            </h1>
+            <p class="mt-5 max-w-[34ch] text-base leading-relaxed sm:text-lg">
+              We help military service members build prototypes and test them in
+              the field.
             </p>
-            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-gray-600 dark:text-gray-300">
-              {stat.label}
-            </p>
+            <div class="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2">
+              <a class="notebook-action" href="#events"
+                >Explore the events <span aria-hidden="true">↓</span></a
+              >
+              <a class="notebook-link py-2" href="/mission/"
+                >Our mission <span aria-hidden="true">↗</span></a
+              >
+            </div>
           </div>
-        ))
-      }
-    </div>
-  </section>
-
-  <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
-    <div class="mx-auto max-w-3xl">
-      <div class="text-center">
-        <hr class="accent-rule mx-auto mb-6" />
-        <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
-        >
-          The Operators Know the Problem.
-          <br />
-          <span class="text-gradient">We Help Them Build the Fix.</span>
-        </h2>
-        <p
-          class="mt-6 text-lg leading-relaxed text-gray-600 dark:text-gray-300"
-        >
-          The best solutions come from those closest to the fight. But military
-          servicemembers rarely get the engineering experience, mentorship, or
-          resources to turn their insights into deployable technology. Arrowhead
-          Research closes that gap — turning operators into engineers and ideas
-          into working systems.
-        </p>
-        <div class="mt-8">
-          <a
-            href="/mission/"
-            class="text-sm font-semibold text-brand-text underline underline-offset-4 transition-colors hover:text-brand-text-hover"
-          >
-            Read our full mission
-          </a>
+          <figure class="min-w-0">
+            <HomepageFilm poster={poster} />
+            <figcaption
+              class="notebook-label border-b border-[var(--notebook-line)] pt-3 pb-2"
+            >
+              Fig. 01 / Workshop footage
+            </figcaption>
+          </figure>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="bg-gray-50 px-4 py-16 sm:py-24 dark:bg-dark-gray-light/30">
-    <div class="mx-auto max-w-7xl">
-      <div class="text-center">
-        <hr class="accent-rule mx-auto mb-6" />
-        <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
-        >
-          What We Do
-        </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-gray-600 dark:text-gray-300">
-          Four verticals. One goal: build technically capable warfighters who
-          can operate at the intersection of technology and tactics.
-        </p>
-      </div>
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {
-          VERTICALS.map(({ icon: Icon, title, description }) => (
-            <div class="hover-lift group rounded-lg border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-dark-gray-light">
-              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-jade-green/10 text-brand-text transition-colors group-hover:bg-jade-green-dark group-hover:text-white">
-                <Icon class="h-6 w-6" />
-              </div>
-              <h3 class="mt-4 text-lg font-bold text-gray-900 dark:text-white">
-                {title}
-              </h3>
-              <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
-                {description}
-              </p>
-            </div>
-          ))
-        }
-      </div>
-      <div class="mt-10 text-center">
-        <a
-          href="/programming/"
-          class="inline-flex items-center rounded-md bg-jade-green-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
-        >
-          Explore All Programs
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
-    <div class="mx-auto max-w-5xl">
-      <div class="text-center">
-        <hr class="accent-rule mx-auto mb-6" />
-        <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
-        >
-          Built By Those Who Serve
-        </h2>
-        <p
-          class="mx-auto mt-4 max-w-2xl text-lg leading-8 text-gray-600 dark:text-gray-300"
-        >
-          Arrowhead Research is led by servicemembers and veterans who
-          understand the mission, the constraints, and the urgency of building
-          practical tools for national defense.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section
-    class="bg-dark-gray px-4 py-16 text-center sm:py-24 dark:bg-slate-dark"
-  >
-    <div class="mx-auto max-w-3xl">
-      <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-        Ready to Build Something That Matters?
-      </h2>
-      <p class="mt-4 text-lg text-gray-300">
-        Whether you&apos;re active duty, guard, reserve, or a veteran — if you
-        have technical curiosity and a bias for action, there&apos;s a place for
-        you here.
-      </p>
+    <aside
+      aria-label="Upcoming event"
+      class="border-b border-[var(--notebook-line)] bg-[var(--notebook-tint)]"
+    >
       <div
-        class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row"
+        class="mx-auto flex max-w-[90rem] flex-wrap items-center justify-between gap-x-8 gap-y-3 px-5 py-4 sm:px-10 lg:px-14"
       >
-        <a
-          href="/contact/"
-          class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
-        >
-          Get Involved
-        </a>
-        <DonateButton variant="inline" />
+        <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+          <span class="notebook-label">Next event</span>
+          <a href="/moonshot-rodeo/" class="notebook-link font-semibold"
+            >Moonshot Rodeo <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <p class="notebook-label">
+          <time datetime="2027-02-04">Feb 4, 2027</time> · Alexandria, VA
+        </p>
       </div>
-    </div>
-  </section>
+    </aside>
+
+    <section id="events" aria-labelledby="events-title">
+      <div
+        class="mx-auto grid max-w-[90rem] items-end gap-4 px-5 pt-14 pb-8 sm:px-10 md:grid-cols-[1.3fr_0.7fr] lg:px-14 lg:pt-22"
+      >
+        <div>
+          <p class="notebook-label">Program archive</p>
+          <h2
+            id="events-title"
+            class="notebook-display mt-2 text-4xl tracking-[-0.055em] sm:text-6xl"
+          >
+            What we built
+          </h2>
+        </div>
+        <p class="max-w-[42ch] leading-relaxed text-[var(--notebook-muted)]">
+          Moonshot Rodeo brings prototypes in front of an expert panel. Black
+          Relay gives teams time to build a system and then test it in the
+          field.
+        </p>
+      </div>
+
+      <article aria-labelledby="moonshot-title">
+        <figure>
+          <Image
+            src={moonshotPhoto}
+            alt="A presenter explains a prototype to two attendees at Moonshot Rodeo 2026"
+            widths={[480, 800, 1200, 1600]}
+            sizes="100vw"
+            class="aspect-[16/10] w-full object-cover object-center md:aspect-[2.8]"
+          />
+          <figcaption
+            class="notebook-label mx-auto max-w-[90rem] px-5 pt-3 sm:px-10 lg:px-14"
+          >
+            Fig. 02 / The Moonshot Rodeo demo floor
+          </figcaption>
+        </figure>
+        <div
+          class="mx-auto grid max-w-[90rem] gap-4 px-5 pt-6 pb-10 sm:px-10 md:grid-cols-[1fr_0.85fr] md:gap-12 lg:px-14 lg:pb-14"
+        >
+          <div>
+            <p class="notebook-label">
+              <time datetime="2026-02-06">Feb 6, 2026</time> · Alexandria, VA
+            </p>
+            <h3
+              id="moonshot-title"
+              class="notebook-display mt-2 text-3xl tracking-[-0.045em] sm:text-5xl"
+            >
+              Moonshot Rodeo
+            </h3>
+          </div>
+          <div class="space-y-3">
+            <p class="max-w-[48ch] leading-relaxed">
+              Builders pitched seven prototypes at Virginia Tech Alexandria
+              Campus and took questions from an expert panel.
+            </p>
+            <a
+              class="notebook-link inline-block py-1"
+              href="/moonshot-rodeo/#recap"
+              >Read the Moonshot Rodeo recap <span aria-hidden="true">↗</span
+              ></a
+            >
+          </div>
+        </div>
+      </article>
+
+      <div
+        class="mx-auto grid max-w-[90rem] gap-9 px-5 pb-14 sm:px-10 md:grid-cols-[1.16fr_0.84fr] lg:gap-14 lg:px-14"
+      >
+        <article
+          class="border-t border-[var(--notebook-line)] pt-5"
+          aria-labelledby="relay-2025-title"
+        >
+          <figure>
+            <Image
+              src={relayPhoto}
+              alt="A presenter stands by a table of electronics and a large map display at Black Relay"
+              widths={[480, 720, 1024]}
+              sizes="(min-width: 1440px) 734px, (min-width: 768px) 54vw, 100vw"
+              class="aspect-[16/9] w-full object-cover"
+            />
+            <figcaption class="notebook-label mt-2">
+              Fig. 03 / Black Relay 2025
+            </figcaption>
+          </figure>
+          <p class="notebook-label mt-5">
+            <time datetime="2025-11-13">Nov 13</time>–<time
+              datetime="2025-11-16">16, 2025</time
+            > · Southern Pines, NC
+          </p>
+          <h3
+            id="relay-2025-title"
+            class="notebook-display mt-2 text-3xl tracking-[-0.045em] sm:text-4xl"
+          >
+            Black Relay 2025
+          </h3>
+          <p class="mt-3 max-w-[52ch] leading-relaxed">
+            A 100-day sprint ended with a field test in Southern Pines. The team
+            published 23,000 lines of open-source code.
+          </p>
+          <a
+            class="notebook-link mt-3 inline-block py-1"
+            href="https://github.com/Black-Relay"
+            >Browse the code on GitHub <span aria-hidden="true">↗</span></a
+          >
+        </article>
+
+        <article
+          class="border-t border-[var(--notebook-line)] pt-5 md:mt-12"
+          aria-labelledby="relay-2026-title"
+        >
+          <figure>
+            <div
+              class="notebook-grid notebook-label grid aspect-[16/9] place-content-center border border-dashed border-[var(--notebook-line)] px-5 text-center"
+            >
+              2026 field event photo pending
+            </div>
+          </figure>
+          <p class="notebook-label mt-5">
+            <time datetime="2026-11-19">Nov 19</time>–<time
+              datetime="2026-11-22">22, 2026</time
+            > · Southern Pines, NC
+          </p>
+          <h3
+            id="relay-2026-title"
+            class="notebook-display mt-2 text-3xl tracking-[-0.045em] sm:text-4xl"
+          >
+            Black Relay 2026
+          </h3>
+          <p class="mt-3 max-w-[48ch] leading-relaxed">
+            Sixteen service members worked in four teams on portable safehouse
+            systems and brought their work to the November field event.
+          </p>
+          <a class="notebook-link mt-3 inline-block py-1" href="/black-relay/"
+            >Open the Black Relay archive <span aria-hidden="true">↗</span></a
+          >
+        </article>
+      </div>
+    </section>
+
+    <figure
+      class="border-y border-[var(--notebook-line)] bg-[var(--notebook-tint)]"
+    >
+      <div class="mx-auto max-w-[90rem] px-5 py-10 sm:px-10 lg:px-14 lg:py-14">
+        <blockquote
+          cite={quoteSource}
+          class="notebook-display max-w-[32ch] border-l-2 border-jade-green pl-5 text-2xl leading-tight tracking-[-0.035em] sm:pl-8 sm:text-4xl"
+        >
+          “We believe strongly in the Arrowhead Mission: keep service member
+          technical skills strong to benefit the Department of War while
+          simultaneously laying the groundwork for a successful career into the
+          civilian tech sector.”
+        </blockquote>
+        <figcaption class="notebook-label mt-5 pl-5 sm:pl-8">
+          <a class="notebook-link" href={quoteSource}
+            >Yeri Lopez, IronGate Capital Advisors <span aria-hidden="true"
+              >↗</span
+            ></a
+          >
+        </figcaption>
+      </div>
+    </figure>
+
+    <section
+      class="mx-auto flex max-w-[90rem] flex-wrap items-end justify-between gap-5 px-5 py-11 sm:px-10 lg:px-14 lg:py-14"
+    >
+      <div>
+        <h2 class="notebook-display text-3xl tracking-[-0.05em] sm:text-5xl">
+          Get involved
+        </h2>
+        <p class="mt-2 max-w-[52ch] leading-relaxed">
+          Contact us to join a build, mentor a team, or support an event.
+        </p>
+      </div>
+      <a class="notebook-action" href="/contact/"
+        >Contact Arrowhead <span aria-hidden="true">↗</span></a
+      >
+    </section>
+  </div>
 </Layout>
