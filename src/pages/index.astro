@@ -4,6 +4,8 @@ import { Image } from "astro:assets";
 import "@fontsource-variable/space-grotesk";
 import "@fontsource/ibm-plex-mono/latin-500.css";
 
+import relayAssembly from "@/assets/homepage/black-relay-2026-assembly.webp";
+import relayWorkbench from "@/assets/homepage/black-relay-2026-workbench.webp";
 import HomepageFilm from "@/components/HomepageFilm.astro";
 import Layout from "@/layouts/Layout.astro";
 import { getOrganizationJsonLd } from "@/lib/metadata";
@@ -17,7 +19,7 @@ const metadata = {
     "Arrowhead Research runs engineering sprints, prototype showcases, and field tests for military service members. Explore Moonshot Rodeo and Black Relay.",
 };
 
-const poster = "/videos/banner_video_1-poster.webp";
+const poster = "/images/homepage/black-relay-2026-poster.webp";
 const organization = getOrganizationJsonLd(Astro.site!);
 const quoteSource =
   "https://www.linkedin.com/posts/yerilopez_its-always-great-to-work-with-good-people-activity-7426847191102742528-6nLk";
@@ -76,7 +78,8 @@ const quoteSource =
             <figcaption
               class="notebook-label border-b border-[var(--notebook-line)] pt-3 pb-2"
             >
-              Fig. 01 / Workshop footage
+              Fig. 01 / Workshop video · Still: Black Relay 2026 team at
+              workstations
             </figcaption>
           </figure>
         </div>
@@ -212,11 +215,16 @@ const quoteSource =
           aria-labelledby="relay-2026-title"
         >
           <figure>
-            <div
-              class="notebook-grid notebook-label grid aspect-[16/9] place-content-center border border-dashed border-[var(--notebook-line)] px-5 text-center"
-            >
-              2026 field event photo pending
-            </div>
+            <Image
+              src={relayAssembly}
+              alt="Hands tighten a fastener on a prototype frame with a screwdriver"
+              widths={[400, 640, 960, 1200]}
+              sizes="(min-width: 1440px) 520px, (min-width: 768px) 42vw, calc(100vw - 40px)"
+              class="aspect-[16/9] w-full object-cover"
+            />
+            <figcaption class="notebook-label mt-2">
+              Fig. 04 / Assembly at Black Relay 2026
+            </figcaption>
           </figure>
           <p class="notebook-label mt-5">
             <time datetime="2026-11-19">Nov 19</time>–<time
@@ -239,6 +247,21 @@ const quoteSource =
         </article>
       </div>
     </section>
+
+    <figure>
+      <Image
+        src={relayWorkbench}
+        alt="A compact device with two antennas sits among laptops and cables on a Black Relay workbench"
+        widths={[480, 800, 1200, 1600]}
+        sizes="100vw"
+        class="aspect-[16/9] w-full object-cover object-center md:aspect-[3/1]"
+      />
+      <figcaption
+        class="notebook-label mx-auto max-w-[90rem] px-5 py-3 sm:px-10 lg:px-14"
+      >
+        Fig. 05 / Black Relay 2026 workbench
+      </figcaption>
+    </figure>
 
     <figure
       class="border-y border-[var(--notebook-line)] bg-[var(--notebook-tint)]"
