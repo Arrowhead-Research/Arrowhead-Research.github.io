@@ -16,7 +16,7 @@ const { title, description, href } = Astro.props;
       <p class="text-sm font-semibold uppercase tracking-wider text-white/80">
         Upcoming Event
       </p>
-      <h2 class="text-2xl font-bold tracking-tight">{title}</h2>
+      <h2 class="text-2xl tracking-tight">{title}</h2>
       <p class="mt-1 text-sm text-white/90">{description}</p>
       {
         Astro.slots.has("signupNotice") && (
@@ -28,7 +28,7 @@ const { title, description, href } = Astro.props;
     </div>
     <a
       href={href}
-      class="inline-flex shrink-0 items-center rounded-md bg-white px-5 py-3 text-sm font-semibold text-jade-green-dark transition-colors hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-jade-green"
+      class="inline-flex shrink-0 items-center rounded-md bg-white px-5 py-3 text-sm font-semibold text-jade-green-dark transition-colors hover:bg-paper focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-jade-green"
     >
       Learn more
     </a>
