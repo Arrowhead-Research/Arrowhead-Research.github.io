@@ -19,7 +19,7 @@ const { pathname } = Astro.url;
 ---
 
 <header
-  class="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur-sm dark:border-gray-800 dark:bg-dark-gray/95"
+  class="sticky top-0 z-50 border-b border-stone bg-white/95 backdrop-blur-sm dark:border-slate dark:bg-dark-gray/95"
 >
   <div
     class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8"
@@ -45,7 +45,7 @@ const { pathname } = Astro.url;
               class={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
                 isActive
                   ? "text-brand-text"
-                  : "text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"
+                  : "text-slate hover:text-dark-gray dark:text-stone dark:hover:text-white"
               }`}
             >
               {link.label}
@@ -65,7 +65,7 @@ const { pathname } = Astro.url;
         id="menu-toggle"
         type="button"
         aria-controls="mobile-navigation"
-        class="group rounded-md p-2 text-gray-700 transition-colors hover:bg-gray-100 md:hidden dark:text-gray-300 dark:hover:bg-dark-gray-light"
+        class="group rounded-md p-2 text-dark-gray transition-colors hover:bg-paper md:hidden dark:text-stone dark:hover:bg-dark-gray-light"
         aria-label="Toggle navigation menu"
         aria-expanded="false"
       >
@@ -76,7 +76,7 @@ const { pathname } = Astro.url;
   </div>
 
   <nav
-    class="border-t border-gray-200 bg-white px-4 pb-4 pt-2 md:hidden dark:border-gray-800 dark:bg-dark-gray"
+    class="border-t border-stone bg-white px-4 pb-4 pt-2 md:hidden dark:border-slate dark:bg-dark-gray"
     aria-label="Mobile navigation"
     id="mobile-navigation"
     hidden
@@ -102,8 +102,8 @@ const { pathname } = Astro.url;
                 aria-current={isActive ? "page" : undefined}
                 class={`block rounded-md px-3 py-2.5 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-jade-green/10 text-brand-text"
-                    : "text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-dark-gray-light"
+                    ? "bg-jade-mist dark:bg-jade-green/10 text-brand-text"
+                    : "text-dark-gray hover:bg-paper dark:text-stone dark:hover:bg-dark-gray-light"
                 }`}
               >
                 {link.label}
@@ -112,7 +112,7 @@ const { pathname } = Astro.url;
           );
         })
       }
-      <li class="mt-3 border-t border-gray-200 pt-3 dark:border-gray-700">
+      <li class="mt-3 border-t border-stone pt-3 dark:border-slate">
         <DonateButton />
       </li>
     </ul>
