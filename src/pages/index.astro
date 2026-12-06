@@ -9,7 +9,7 @@ import Hero from "@/components/Hero.astro";
 import { getOrganizationJsonLd } from "@/lib/metadata";
 
 const metadata = {
-  title: "Engineering Nonprofit for Military Servicemembers",
+  title: "Engineering nonprofit for military servicemembers",
   description:
     "Arrowhead Research empowers military servicemembers to build, break, and deploy real-world technology. Hands-on engineering for those closest to the fight.",
 };
@@ -18,36 +18,29 @@ const HERO_POSTER = "/videos/banner_video_1-poster.webp";
 
 const VERTICALS = [
   {
-    title: "Engineering Sprints",
+    title: "Engineering sprints",
     description:
       "72 hours. Real constraints. Working prototypes. Teams design, fabricate, and demo systems that solve actual defense problems.",
     icon: WrenchIcon,
   },
   {
-    title: "Academia & Industry",
+    title: "Academia & industry",
     description:
       "Partnerships with universities, labs, and defense companies that turn operators into collaborators — not just consumers — of innovation.",
     icon: AcademyIcon,
   },
   {
-    title: "Writing & Presenting",
+    title: "Writing & presenting",
     description:
       "Conference papers. Technical briefs. Lightning talks. We train servicemembers to translate complexity into clarity that moves decisions.",
     icon: PenIcon,
   },
   {
-    title: "Fielding & Competition",
+    title: "Fielding & competition",
     description:
       "Black Relay. Moonshot Rodeo. National challenges. Prove your systems work under pressure, not just on a whiteboard.",
     icon: TrophyIcon,
   },
-];
-
-const STATS = [
-  { value: "4", label: "Core Programs" },
-  { value: "100%", label: "Hands-On" },
-  { value: "Veteran Owned", label: "Veteran Supported" },
-  { value: "501(c)(3)", label: "Nonprofit" },
 ];
 
 const jsonLd = getOrganizationJsonLd(Astro.site!);
@@ -69,10 +62,10 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
   />
 
   <Hero
-    title="BUILD. BREAK. HACK. REPEAT."
+    title="Build. Break. Hack. Repeat."
     subtitle="We give military servicemembers the tools, training, and community to engineer solutions at the speed of relevance."
-    primaryCta={{ label: "Get Involved", href: "/contact/" }}
-    secondaryCta={{ label: "See Our Programs", href: "/programming/" }}
+    primaryCta={{ label: "Get involved", href: "/contact/" }}
+    secondaryCta={{ label: "See our programs", href: "/programming/" }}
     videoSrc="/videos/banner_video_1.mp4"
     responsiveVideo={{
       poster: HERO_POSTER,
@@ -95,41 +88,18 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
     }}
   />
 
-  <section class="bg-slate-dark px-4 py-6 text-white">
+  <section class="bg-dark-gray px-4 py-6 text-white">
     <h2 class="mx-auto max-w-5xl text-center">
       <a
         href="/moonshot-rodeo/"
         class="inline-flex flex-col items-center gap-x-4 gap-y-1 rounded-sm sm:flex-row"
       >
-        <span class="text-lg font-bold underline underline-offset-4"
-          >Moonshot Rodeo</span
-        >
-        <span class="text-sm font-normal text-gray-300">
-          <time datetime="2027-02-04">Feb 4, 2027</time> · Alexandria, VA
+        <span class="text-lg underline underline-offset-4">Moonshot Rodeo</span>
+        <span class="font-sans text-sm font-normal text-stone">
+          <time datetime="2027-02-04">February 4, 2027</time> · Alexandria, VA
         </span>
       </a>
     </h2>
-  </section>
-
-  <section
-    class="border-y border-gray-200 bg-white dark:border-gray-800 dark:bg-dark-gray-light"
-  >
-    <div
-      class="mx-auto grid max-w-5xl grid-cols-2 gap-4 px-4 py-8 sm:grid-cols-4 sm:gap-8 sm:py-10"
-    >
-      {
-        STATS.map((stat) => (
-          <div class="text-center">
-            <p class="text-2xl font-bold text-brand-text sm:text-3xl">
-              {stat.value}
-            </p>
-            <p class="mt-1 text-xs font-medium uppercase tracking-wider text-gray-600 dark:text-gray-300">
-              {stat.label}
-            </p>
-          </div>
-        ))
-      }
-    </div>
   </section>
 
   <section class="px-4 py-16 sm:py-24 dark:bg-dark-gray">
@@ -137,15 +107,13 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       <div class="text-center">
         <hr class="accent-rule mx-auto mb-6" />
         <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+          class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
         >
-          The Operators Know the Problem.
+          The operators know the problem.
           <br />
-          <span class="text-gradient">We Help Them Build the Fix.</span>
+          <span class="text-brand-text">We help them build the fix.</span>
         </h2>
-        <p
-          class="mt-6 text-lg leading-relaxed text-gray-600 dark:text-gray-300"
-        >
+        <p class="mt-6 text-lg leading-relaxed text-slate dark:text-stone">
           The best solutions come from those closest to the fight. But military
           servicemembers rarely get the engineering experience, mentorship, or
           resources to turn their insights into deployable technology. Arrowhead
@@ -164,16 +132,16 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
     </div>
   </section>
 
-  <section class="bg-gray-50 px-4 py-16 sm:py-24 dark:bg-dark-gray-light/30">
+  <section class="bg-paper px-4 py-16 sm:py-24 dark:bg-dark-gray-light/30">
     <div class="mx-auto max-w-7xl">
       <div class="text-center">
         <hr class="accent-rule mx-auto mb-6" />
         <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+          class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
         >
-          What We Do
+          What we do
         </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-gray-600 dark:text-gray-300">
+        <p class="mx-auto mt-4 max-w-2xl text-slate dark:text-stone">
           Four verticals. One goal: build technically capable warfighters who
           can operate at the intersection of technology and tactics.
         </p>
@@ -181,14 +149,14 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {
           VERTICALS.map(({ icon: Icon, title, description }) => (
-            <div class="hover-lift group rounded-lg border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-dark-gray-light">
-              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-jade-green/10 text-brand-text transition-colors group-hover:bg-jade-green-dark group-hover:text-white">
+            <div class="hover-lift group rounded-lg border border-stone bg-white p-6 dark:border-slate dark:bg-dark-gray">
+              <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-jade-mist dark:bg-jade-green/10 text-brand-text transition-colors group-hover:bg-jade-green-dark group-hover:text-white">
                 <Icon class="h-6 w-6" />
               </div>
-              <h3 class="mt-4 text-lg font-bold text-gray-900 dark:text-white">
+              <h3 class="mt-4 text-lg text-dark-gray dark:text-white">
                 {title}
               </h3>
-              <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
+              <p class="mt-2 text-sm leading-relaxed text-slate dark:text-stone">
                 {description}
               </p>
             </div>
@@ -200,7 +168,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
           href="/programming/"
           class="inline-flex items-center rounded-md bg-jade-green-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
-          Explore All Programs
+          Explore all programs
         </a>
       </div>
     </div>
@@ -211,12 +179,12 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       <div class="text-center">
         <hr class="accent-rule mx-auto mb-6" />
         <h2
-          class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+          class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
         >
-          Built By Those Who Serve
+          Built by those who serve
         </h2>
         <p
-          class="mx-auto mt-4 max-w-2xl text-lg leading-8 text-gray-600 dark:text-gray-300"
+          class="mx-auto mt-4 max-w-2xl text-lg leading-8 text-slate dark:text-stone"
         >
           Arrowhead Research is led by servicemembers and veterans who
           understand the mission, the constraints, and the urgency of building
@@ -227,13 +195,13 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
   </section>
 
   <section
-    class="bg-dark-gray px-4 py-16 text-center sm:py-24 dark:bg-slate-dark"
+    class="bg-dark-gray px-4 py-16 text-center sm:py-24 dark:bg-dark-gray"
   >
     <div class="mx-auto max-w-3xl">
-      <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-        Ready to Build Something That Matters?
+      <h2 class="text-3xl tracking-tight text-white sm:text-4xl">
+        Ready to build something that matters?
       </h2>
-      <p class="mt-4 text-lg text-gray-300">
+      <p class="mt-4 text-lg text-stone">
         Whether you&apos;re active duty, guard, reserve, or a veteran — if you
         have technical curiosity and a bias for action, there&apos;s a place for
         you here.
@@ -245,7 +213,7 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
           href="/contact/"
           class="inline-flex items-center rounded-md bg-jade-green-dark px-8 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
-          Get Involved
+          Get involved
         </a>
         <DonateButton variant="inline" />
       </div>
