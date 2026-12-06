@@ -42,7 +42,7 @@ const { pathname } = Astro.url;
             <a
               href={link.href}
               aria-current={isActive ? "page" : undefined}
-              class={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
+              class={`rounded-md px-2 py-2 text-sm font-medium transition-colors lg:px-3 ${
                 isActive
                   ? "text-brand-text"
                   : "text-slate hover:text-dark-gray dark:text-stone dark:hover:text-white"
