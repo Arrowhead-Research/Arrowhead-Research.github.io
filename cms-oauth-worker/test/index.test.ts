@@ -45,6 +45,7 @@ test("/auth redirects to GitHub with the callback URL, scope, and a state cookie
     "https://cms-oauth.example.workers.dev/callback",
   );
   assert.equal(location.searchParams.get("scope"), "public_repo");
+  assert.ok(state);
   assert.match(state, /^[0-9a-f]{32}$/);
   assert.equal(cookie, `decap_oauth_state=${state}`);
 });
@@ -165,7 +166,7 @@ test("a message cannot close the callback script tag", async () => {
   const html = await (
     await get(`/callback?code=x&state=${state}`, { Cookie: cookie })
   ).text();
-  assert.equal(html.match(/<\/script>/g).length, 1);
+  assert.equal(html.match(/<\/script>/g)?.length, 1);
 });
 
 test("other paths and methods are rejected", async () => {
