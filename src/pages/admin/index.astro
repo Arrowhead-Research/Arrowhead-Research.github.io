@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Blog editor | Arrowhead Research</title>
+    <link rel="icon" href="/images/favicon/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <script
+      is:inline
+      src="https://unpkg.com/decap-cms@3.19.0/dist/decap-cms.js"
+      integrity="sha384-MAdObDadoqoePDQvPhzv1agDE3KloGTIeks4xnidQUtcLLejonvqG0S6cAMuNa2D"
+      crossorigin="anonymous"></script>
+    <script>
+      interface BlogPreviewProps {
+        entry: { getIn(path: string[]): string | undefined };
+        widgetFor(name: string): unknown;
+      }
+
+      const { CMS, h } = window as Window & {
+        CMS?: {
+          registerPreviewStyle(url: string): void;
+          registerPreviewTemplate(
+            name: string,
+            template: (props: BlogPreviewProps) => unknown,
+          ): void;
+        };
+        h?: (
+          tag: string,
+          props: { className: string },
+          ...children: unknown[]
+        ) => unknown;
+      };
+
+      CMS?.registerPreviewStyle("/admin/preview.css");
+      if (CMS && h)
+        CMS.registerPreviewTemplate("blog", ({ entry, widgetFor }) =>
+          h(
+            "article",
+            {
+              className: "mx-auto max-w-3xl bg-white px-6 py-10 text-gray-900",
+            },
+            h(
+              "h1",
+              { className: "text-4xl font-bold tracking-tight" },
+              entry.getIn(["data", "title"]),
+            ),
+            h(
+              "p",
+              { className: "my-4 text-gray-600" },
+              entry.getIn(["data", "author"]),
+            ),
+            entry.getIn(["data", "image"]) && widgetFor("image"),
+            h(
+              "div",
+              {
+                className:
+                  "prose prose-lg max-w-none prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-gray-900 prose-p:text-gray-600 prose-li:text-gray-600 prose-strong:text-gray-900 prose-a:text-brand-text prose-a:underline prose-a:underline-offset-2 hover:prose-a:text-brand-text-hover",
+              },
+              widgetFor("body"),
+            ),
+          ),
+        );
+    </script>
+  </body>
+</html>
