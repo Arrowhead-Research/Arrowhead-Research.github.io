@@ -3,8 +3,7 @@ backend:
   repo: Arrowhead-Research/Arrowhead-Research.github.io
   branch: main
   auth_scope: public_repo
-  # TODO: Replace <ARROWHEAD_WORKERS_SUBDOMAIN> after deploying the OAuth Worker.
-  base_url: https://cms-oauth.<ARROWHEAD_WORKERS_SUBDOMAIN>.workers.dev
+  base_url: https://cms-oauth.arrowhead-research.workers.dev
   auth_endpoint: auth
   open_authoring: false
 
