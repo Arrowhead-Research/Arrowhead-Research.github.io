@@ -95,20 +95,81 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
     }}
   />
 
-  <section class="bg-slate-dark px-4 py-6 text-white">
-    <h2 class="mx-auto max-w-5xl text-center">
-      <a
-        href="/moonshot-rodeo/"
-        class="inline-flex flex-col items-center gap-x-4 gap-y-1 rounded-sm sm:flex-row"
+  <section aria-labelledby="moonshot-promo-title" class="px-4 py-6 sm:px-8">
+    <a
+      href="/moonshot-rodeo/"
+      class="group relative isolate mx-auto flex max-w-6xl flex-col items-start justify-center gap-5 overflow-hidden rounded-2xl bg-[#0c1411] px-5 py-8 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-jade-green sm:min-h-61 sm:px-10 sm:py-10"
+    >
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
       >
-        <span class="text-lg font-bold underline underline-offset-4"
-          >Moonshot Rodeo</span
+        <div
+          class="absolute -inset-x-20 -inset-y-24 -rotate-12 bg-[linear-gradient(115deg,#0c1411_28%,#1f6b3d_61%,#2b8a50_71%,#f2b705_73%,#14201b_76%)] opacity-80 motion-safe:animate-[pulse_2s_ease-in-out]"
         >
-        <span class="text-sm font-normal text-gray-300">
+        </div>
+        <div
+          class="absolute inset-0 bg-linear-to-r from-[#0c1411] via-[#0c1411]/85 to-transparent"
+        >
+        </div>
+      </div>
+      <div class="flex flex-col gap-3">
+        <p class="text-xs font-bold tracking-widest text-[#f2b705] uppercase">
+          Next event
+        </p>
+        <h2
+          id="moonshot-promo-title"
+          class="flex items-center gap-2.5 text-3xl leading-none font-extrabold tracking-tight uppercase sm:text-6xl"
+        >
+          <svg
+            viewBox="0 0 32 32"
+            aria-hidden="true"
+            focusable="false"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="size-[1em] shrink-0 text-[#f2b705]"
+          >
+            <ellipse
+              cx="15.2"
+              cy="16.6"
+              rx="11.6"
+              ry="10.6"
+              transform="rotate(-18 15.2 16.6)"></ellipse>
+            <ellipse
+              cx="17"
+              cy="15.4"
+              rx="9.4"
+              ry="8.6"
+              transform="rotate(-18 17 15.4)"></ellipse>
+            <rect
+              x="3.2"
+              y="16.4"
+              width="6.4"
+              height="4.6"
+              rx="1.6"
+              transform="rotate(-28 6.4 18.7)"
+              fill="#0c1411"></rect>
+            <path
+              d="M5.1 17.2l2.4 3.9"
+              transform="rotate(-28 6.4 18.7)"
+              stroke-width="1.5"></path>
+          </svg>
+          Moonshot Rodeo
+        </h2>
+        <p class="text-sm font-medium text-[#eef2ef] sm:text-base">
           <time datetime="2027-02-04">Feb 4, 2027</time> · Alexandria, VA
-        </span>
-      </a>
-    </h2>
+        </p>
+      </div>
+      <span
+        aria-hidden="true"
+        class="inline-flex min-h-11 items-center gap-3 rounded-full bg-[#f2b705] px-4 py-2 text-sm font-bold text-[#121a16] group-hover:bg-[#ffc933]"
+      >
+        Explore Moonshot Rodeo <span>→</span>
+      </span>
+    </a>
   </section>
 
   <section
