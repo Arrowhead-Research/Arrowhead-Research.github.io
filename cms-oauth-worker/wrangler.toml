@@ -1,0 +1,14 @@
+# Cloudflare Worker that signs Decap CMS users in with GitHub.
+# Deploy steps and secrets: see docs/cms-setup.md.
+name = "cms-oauth"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[vars]
+# Origins that may receive a GitHub token. Add http://localhost:4321 to test
+# the CMS against a local `npm run dev`.
+ALLOWED_ORIGINS = "https://arrowheadresearch.org, https://*.arrowhead-site-7zd.pages.dev"
+
+# GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET are Worker secrets, set with
+# `npx wrangler secret put`. Never put them in this file.

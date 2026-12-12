@@ -1,0 +1,14 @@
+{
+  "name": "cms-oauth",
+  "private": true,
+  "type": "module",
+  "description": "GitHub OAuth proxy for Decap CMS on arrowheadresearch.org",
+  "scripts": {
+    "test": "node --experimental-strip-types --test",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
