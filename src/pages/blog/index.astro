@@ -17,7 +17,7 @@ const posts = (await getCollection("blog"))
 
 <Layout {...metadata}>
   <Hero
-    title="From the Field"
+    title="From the field"
     subtitle="Event recaps, technical write-ups, and lessons learned from the people doing the work."
     compact
     videoSrc="/videos/banner_video_2.mp4"
@@ -28,7 +28,7 @@ const posts = (await getCollection("blog"))
       {
         posts.length === 0 ? (
           <div class="text-center">
-            <p class="text-gray-600 dark:text-gray-400">
+            <p class="text-slate dark:text-stone">
               No posts yet. Check back soon.
             </p>
             <a

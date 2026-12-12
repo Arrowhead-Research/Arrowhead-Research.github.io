@@ -10,22 +10,22 @@ const metadata = {
 
 const APPROACH_ITEMS = [
   {
-    title: "Engineering Sprints",
+    title: "Engineering sprints",
     description:
       "Rapid prototyping events where teams design, build, and demo working systems under real constraints. No slideshows — working hardware.",
   },
   {
-    title: "Academic & Industry Partnerships",
+    title: "Academic & industry partnerships",
     description:
       "Direct engagement with universities, defense labs, and industry leaders. We create pathways, not brochures.",
   },
   {
-    title: "Writing & Presenting",
+    title: "Writing & presenting",
     description:
       "Conference papers, technical briefs, lightning talks. We train servicemembers to communicate with the clarity their ideas deserve.",
   },
   {
-    title: "Fielding & Competition",
+    title: "Fielding & competition",
     description:
       "Black Relay, Moonshot Rodeo, national challenges. Systems get tested under pressure — the only validation that counts.",
   },
@@ -34,7 +34,7 @@ const APPROACH_ITEMS = [
 
 <Layout {...metadata}>
   <Hero
-    title="Our Mission"
+    title="Our mission"
     subtitle="Bridge the gap between those who operate and those who innovate."
     compact
     videoSrc="/videos/banner_video_2.mp4"
@@ -44,12 +44,12 @@ const APPROACH_ITEMS = [
     <div class="mx-auto max-w-3xl">
       <hr class="accent-rule mb-6" />
       <h2
-        class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+        class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
       >
-        The Problem
+        The problem
       </h2>
       <div
-        class="mt-6 space-y-5 text-lg leading-relaxed text-gray-600 dark:text-gray-300"
+        class="mt-6 space-y-5 text-lg leading-relaxed text-slate dark:text-stone"
       >
         <p>
           The people closest to the problem rarely get the opportunity to solve
@@ -67,7 +67,7 @@ const APPROACH_ITEMS = [
           Emerging technologies advance faster than bureaucracies can acquire.
           The nation needs people who can prototype, test, and field solutions
           at the speed of relevance.{" "}
-          <strong class="text-gray-900 dark:text-white">
+          <strong class="text-dark-gray dark:text-white">
             Those people are already serving.
           </strong>{" "}
           They just need the tools, training, and community to unlock their potential.
@@ -76,15 +76,15 @@ const APPROACH_ITEMS = [
     </div>
   </section>
 
-  <section class="bg-gray-50 px-4 py-16 sm:py-24 dark:bg-dark-gray-light/30">
+  <section class="bg-paper px-4 py-16 sm:py-24 dark:bg-dark-gray-light/30">
     <div class="mx-auto max-w-3xl">
       <hr class="accent-rule mb-6" />
       <h2
-        class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+        class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
       >
-        Our Approach
+        Our approach
       </h2>
-      <p class="mt-6 text-lg leading-relaxed text-gray-600 dark:text-gray-300">
+      <p class="mt-6 text-lg leading-relaxed text-slate dark:text-stone">
         Arrowhead Research provides hands-on engineering experience, mentorship,
         and access to real technical challenges. We don&apos;t wait for
         permission — we build, test, and iterate. Our programs cover every phase
@@ -94,15 +94,13 @@ const APPROACH_ITEMS = [
       <div class="mt-10 space-y-6">
         {
           APPROACH_ITEMS.map((item, i) => (
-            <div class="flex gap-4 rounded-lg border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-dark-gray-light">
+            <div class="flex gap-4 rounded-lg border border-stone bg-white p-5 dark:border-slate dark:bg-dark-gray-light">
               <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-jade-green-dark text-sm font-bold text-white">
                 {i + 1}
               </div>
               <div>
-                <h3 class="font-bold text-gray-900 dark:text-white">
-                  {item.title}
-                </h3>
-                <p class="mt-1 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                <h3 class="text-dark-gray dark:text-white">{item.title}</h3>
+                <p class="mt-1 text-sm leading-relaxed text-slate dark:text-stone">
                   {item.description}
                 </p>
               </div>
@@ -117,12 +115,12 @@ const APPROACH_ITEMS = [
     <div class="mx-auto max-w-3xl">
       <hr class="accent-rule mb-6" />
       <h2
-        class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white"
+        class="text-3xl tracking-tight text-dark-gray sm:text-4xl dark:text-white"
       >
-        The Outcome
+        The outcome
       </h2>
       <div
-        class="mt-6 space-y-5 text-lg leading-relaxed text-gray-600 dark:text-gray-300"
+        class="mt-6 space-y-5 text-lg leading-relaxed text-slate dark:text-stone"
       >
         <p>
           We partner with universities, defense organizations, and industry
@@ -141,13 +139,13 @@ const APPROACH_ITEMS = [
           href="/programming/"
           class="inline-flex items-center justify-center rounded-md bg-jade-green-dark px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-jade-green-strong"
         >
-          See Our Programs
+          See our programs
         </a>
         <a
           href="/contact/"
-          class="inline-flex items-center justify-center rounded-md border-2 border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition-colors hover:border-jade-green hover:text-brand-text-hover dark:border-gray-600 dark:text-gray-300 dark:hover:border-jade-green"
+          class="inline-flex items-center justify-center rounded-md border-2 border-stone px-6 py-3 text-sm font-semibold text-dark-gray transition-colors hover:border-jade-green hover:text-brand-text-hover dark:border-slate dark:text-stone dark:hover:border-jade-green"
         >
-          Get in Touch
+          Get in touch
         </a>
       </div>
     </div>
