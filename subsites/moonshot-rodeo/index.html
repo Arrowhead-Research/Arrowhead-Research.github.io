@@ -105,7 +105,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .brand-name{font:800 19px/1 var(--display);font-variation-settings:'wdth' 80;letter-spacing:-.01em;text-transform:uppercase}
 .brand-by{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--on-dark-muted);padding-left:12px;margin-left:2px;border-left:1px solid var(--night-line)}
 .brand-by img{width:120px;height:auto}
-#site-nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+#site-nav{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:500;white-space:nowrap}
 #site-nav a:not(.btn){text-decoration:none;color:var(--on-dark-muted);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
 #site-nav a:not(.btn):hover,#site-nav a[aria-current=page]{color:var(--on-dark);border-color:var(--signal)}
 .menu-toggle{display:none;align-items:center;gap:10px;background:transparent;border:1px solid var(--night-line);color:var(--on-dark);border-radius:999px;padding:9px 16px;font:600 14px var(--body);cursor:pointer}
@@ -348,22 +348,25 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
 .js .reveal.is-in{opacity:1;transform:none}
 
 /* Responsive */
-@media (max-width:1100px){
-  .benefit-grid{grid-template-columns:repeat(2,1fr)}
-  .equipment-grid{grid-template-columns:repeat(3,1fr)}
-  #site-nav{gap:18px;font-size:14px}
+@media (max-width:1239px){
+  #site-nav{font-size:14px}
   .brand-by img{width:95px}
   .brand-by{padding-left:6px}
   .brand-name{font-size:16px}
 }
-@media (max-width:900px){
+@media (max-width:1100px){
+  .benefit-grid{grid-template-columns:repeat(2,1fr)}
+  .equipment-grid{grid-template-columns:repeat(3,1fr)}
   :root{--header-h:62px}
-  .wrap,.header-inner{padding-left:20px;padding-right:20px}
+  .header-inner{padding-left:20px;padding-right:20px}
   .menu-toggle{display:inline-flex}
-  #site-nav{position:fixed;top:var(--header-h);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 24px;background:var(--night);border-bottom:1px solid var(--night-line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;font-size:18px}
+  #site-nav{position:fixed;top:var(--header-h);left:0;right:0;max-height:calc(100dvh - var(--header-h));overflow-y:auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 24px;background:var(--night);border-bottom:1px solid var(--night-line);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;font-size:18px}
   #site-nav.open{opacity:1;transform:none;visibility:visible}
   #site-nav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--night-line)}
   #site-nav .nav-cta{margin-top:18px;min-height:52px;font-size:17px}
+}
+@media (max-width:900px){
+  .wrap{padding-left:20px;padding-right:20px}
   .hero-media{inset:0}
   .hero-media::after{background:linear-gradient(180deg,rgba(12,20,17,.55) 0%,rgba(12,20,17,.82) 45%,var(--night) 100%)}
   .facts-grid{grid-template-columns:1fr 1fr}
@@ -545,6 +548,7 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
       <a href="./#why">Why present</a>
       <a href="./#tracks">Ways to present</a>
       <a href="./build-sprint/">Build sprint</a>
+      <a href="./#attend">Attend / Sponsor</a>
       <a href="./#recap">2026 recap</a>
       <a href="./#faq">FAQ</a>
       <a href="/programming/">Programs</a>
@@ -760,11 +764,24 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
         <p>Offer technical feedback and help presenters explain their engineering decisions.</p>
         <span class="arrow-link">Connect as a mentor <span aria-hidden="true">→</span></span>
       </a>
-      <a class="involve-card reveal" href="mailto:moonshotrodeo@arrowheadresearch.org?subject=Moonshot%20Rodeo%20Partnership" data-cta="involve-partner">
+      <a class="involve-card reveal" href="#attend" data-cta="involve-partner">
         <h3>Become a partner</h3>
         <p>Ask how your organization can support the event or connect presenters with research opportunities.</p>
         <span class="arrow-link">Explore a partnership <span aria-hidden="true">→</span></span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="attend" aria-labelledby="attend-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="attend-title">Attend or sponsor</h2>
+      <p class="section-intro">Tickets are $40 for general admission, $20 for students, and free for military and government attendees. Sponsorships start at $500.</p>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://donorbox.org/events/989537" target="_blank" rel="noopener">Get tickets or sponsor <span aria-hidden="true">→</span></a>
+      <a class="arrow-link" href="./moonshot-rodeo-2027-sponsorship.pdf" target="_blank" rel="noopener">Sponsorship one-pager (PDF, ~1.0 MB)</a>
     </div>
   </div>
 </section>
@@ -833,6 +850,8 @@ address{font-style:normal;font-size:19px;line-height:1.5;margin:0 0 18px}
         <p class="label">Event</p>
         <a href="./#tracks">Ways to present</a>
         <a href="./build-sprint/">Build sprint</a>
+        <a href="https://donorbox.org/events/989537" target="_blank" rel="noopener">Get tickets or sponsor</a>
+        <a href="./moonshot-rodeo-2027-sponsorship.pdf" target="_blank" rel="noopener">Sponsorship one-pager (PDF)</a>
         <a href="./#recap">2026 recap</a>
         <a href="./#venue">Venue</a>
         <a href="./#faq">FAQ</a>
