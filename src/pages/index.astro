@@ -68,6 +68,33 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
     set:html={JSON.stringify(jsonLd)}
   />
 
+  <Hero
+    title="BUILD. BREAK. HACK. REPEAT."
+    subtitle="We give military servicemembers the tools, training, and community to engineer solutions at the speed of relevance."
+    primaryCta={{ label: "Get Involved", href: "/contact/" }}
+    secondaryCta={{ label: "See Our Programs", href: "/programming/" }}
+    videoSrc="/videos/banner_video_1.mp4"
+    responsiveVideo={{
+      poster: HERO_POSTER,
+      sources: [
+        {
+          src: "/videos/banner_video_1-mobile.webm",
+          type: 'video/webm; codecs="av01.0.01M.08"',
+          media: "(max-width: 767px)",
+        },
+        {
+          src: "/videos/banner_video_1-mobile.mp4",
+          type: "video/mp4",
+          media: "(max-width: 767px)",
+        },
+        {
+          src: "/videos/banner_video_1.webm",
+          type: 'video/webm; codecs="av01.0.05M.08"',
+        },
+      ],
+    }}
+  />
+
   <section
     aria-label="Next event"
     class="border-b border-jade-green/25 bg-jade-green/5 dark:border-jade-green/30 dark:bg-dark-gray-light"
@@ -125,33 +152,6 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
       </span>
     </a>
   </section>
-
-  <Hero
-    title="BUILD. BREAK. HACK. REPEAT."
-    subtitle="We give military servicemembers the tools, training, and community to engineer solutions at the speed of relevance."
-    primaryCta={{ label: "Get Involved", href: "/contact/" }}
-    secondaryCta={{ label: "See Our Programs", href: "/programming/" }}
-    videoSrc="/videos/banner_video_1.mp4"
-    responsiveVideo={{
-      poster: HERO_POSTER,
-      sources: [
-        {
-          src: "/videos/banner_video_1-mobile.webm",
-          type: 'video/webm; codecs="av01.0.01M.08"',
-          media: "(max-width: 767px)",
-        },
-        {
-          src: "/videos/banner_video_1-mobile.mp4",
-          type: "video/mp4",
-          media: "(max-width: 767px)",
-        },
-        {
-          src: "/videos/banner_video_1.webm",
-          type: 'video/webm; codecs="av01.0.05M.08"',
-        },
-      ],
-    }}
-  />
 
   <section
     class="border-y border-gray-200 bg-white dark:border-gray-800 dark:bg-dark-gray-light"
