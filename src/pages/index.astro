@@ -96,61 +96,33 @@ const jsonLd = getOrganizationJsonLd(Astro.site!);
   />
 
   <section
-    aria-label="Next event"
-    class="border-b border-jade-green/25 bg-jade-green/5 dark:border-jade-green/30 dark:bg-dark-gray-light"
+    aria-labelledby="moonshot-promo-title"
+    class="bg-jade-green-dark px-4 py-4 text-white"
   >
-    <a
-      href="/moonshot-rodeo/"
-      aria-labelledby="moonshot-promo-title"
-      aria-describedby="moonshot-promo-date"
-      class="group mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-jade-green/10 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-jade-green sm:px-6 lg:px-8"
+    <div
+      class="mx-auto flex max-w-5xl flex-col items-start justify-between gap-4 sm:flex-row sm:items-center"
     >
-      <div
-        class="flex min-w-0 flex-col gap-0.5 border-s-2 border-jade-green ps-3 sm:flex-row sm:items-baseline sm:gap-x-4"
-      >
-        <p
-          class="shrink-0 text-xs font-bold tracking-wider text-brand-text uppercase"
-        >
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-wider text-white/80">
           Next event
         </p>
-        <div
-          class="flex flex-col gap-y-0.5 sm:flex-row sm:items-baseline sm:gap-x-3"
-        >
-          <p
-            id="moonshot-promo-title"
-            class="text-lg leading-tight font-bold text-gray-900 dark:text-white sm:text-xl"
-          >
-            Moonshot Rodeo 2027
-          </p>
-          <p
-            id="moonshot-promo-date"
-            class="text-sm text-gray-600 dark:text-gray-300"
-          >
-            <time datetime="2027-02-04">Feb 4</time> · Alexandria, VA
-          </p>
-        </div>
+        <h2 id="moonshot-promo-title" class="text-2xl font-bold tracking-tight">
+          Moonshot Rodeo 2027 <span aria-hidden="true">·</span>
+          <em><time datetime="2027-02-04">February 4</time></em>
+        </h2>
+        <p class="mt-1 text-sm text-white/90">
+          Join Arrowhead Research in Alexandria, VA, to see what servicemembers
+          are building.
+        </p>
       </div>
-      <span
-        aria-hidden="true"
-        class="flex shrink-0 items-center gap-2 text-sm font-semibold text-brand-text"
+      <a
+        href="/moonshot-rodeo/"
+        aria-label="Learn more about Moonshot Rodeo"
+        class="inline-flex shrink-0 items-center rounded-md bg-white px-5 py-3 text-sm font-semibold text-jade-green-dark transition-colors hover:bg-gray-100 focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-jade-green-dark"
       >
-        <span class="hidden underline underline-offset-4 sm:inline">
-          Explore the Rodeo
-        </span>
-        <span
-          class="grid size-9 place-items-center rounded-full border border-current bg-jade-green/5 group-hover:bg-jade-green/10"
-        >
-          <svg viewBox="0 0 20 20" fill="none" class="size-5">
-            <path
-              d="M4 10h11m-5-5 5 5-5 5"
-              stroke="currentColor"
-              stroke-width="1.5"
-              stroke-linecap="round"
-              stroke-linejoin="round"></path>
-          </svg>
-        </span>
-      </span>
-    </a>
+        Learn more
+      </a>
+    </div>
   </section>
 
   <section
