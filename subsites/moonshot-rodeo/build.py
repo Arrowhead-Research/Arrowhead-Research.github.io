@@ -5,7 +5,7 @@ live in dist/styles.css and dist/script.js. The output is written to dist/ and
 mirrored to the repository root, which GitHub Pages serves.
 """
 from pathlib import Path
-from shutil import copytree
+from shutil import copyfile, copytree
 from urllib.parse import quote, quote_plus
 import base64
 import html
@@ -35,6 +35,7 @@ PAGES = [
 for folder in ['panel', 'partners', 'tracks', 'photos', 'social', 'brand']:
     copytree(f'assets/{folder}', f'dist/assets/{folder}', dirs_exist_ok=True)
 copytree('vendor', 'dist/vendor', dirs_exist_ok=True)
+copyfile('moonshot-rodeo-2027-sponsorship.pdf', 'dist/moonshot-rodeo-2027-sponsorship.pdf')
 
 partial = lambda name: Path(f'src/partials/{name}.html').read_text().strip()
 
